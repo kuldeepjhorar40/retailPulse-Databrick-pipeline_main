@@ -1,0 +1,184 @@
+{
+  "tables": [
+    {
+      "table": "customers",
+      "bronze_rows": 1236,
+      "silver_rows": 1200,
+      "rejected_rows": 36,
+      "reject_rate_pct": 2.91,
+      "reconciled": true
+    },
+    {
+      "table": "products",
+      "bronze_rows": 1020,
+      "silver_rows": 987,
+      "rejected_rows": 33,
+      "reject_rate_pct": 3.24,
+      "reconciled": true
+    },
+    {
+      "table": "orders",
+      "bronze_rows": 5100,
+      "silver_rows": 4787,
+      "rejected_rows": 313,
+      "reject_rate_pct": 6.14,
+      "reconciled": true
+    },
+    {
+      "table": "payments",
+      "bronze_rows": 5405,
+      "silver_rows": 5040,
+      "rejected_rows": 365,
+      "reject_rate_pct": 6.75,
+      "reconciled": true
+    },
+    {
+      "table": "deliveries",
+      "bronze_rows": 4491,
+      "silver_rows": 4186,
+      "rejected_rows": 305,
+      "reject_rate_pct": 6.79,
+      "reconciled": true
+    },
+    {
+      "table": "website_events",
+      "bronze_rows": 12240,
+      "silver_rows": 11916,
+      "rejected_rows": 324,
+      "reject_rate_pct": 2.65,
+      "reconciled": true
+    }
+  ],
+  "all_tables_reconciled": true,
+  "reject_reasons": [
+    {
+      "table_name": "customers",
+      "reject_reason": "DUPLICATE_KEY",
+      "count": 36
+    },
+    {
+      "table_name": "deliveries",
+      "reject_reason": "ORDER_NOT_IN_SILVER",
+      "count": 193
+    },
+    {
+      "table_name": "deliveries",
+      "reject_reason": "DUPLICATE_KEY",
+      "count": 66
+    },
+    {
+      "table_name": "deliveries",
+      "reject_reason": "DELIVERED_BEFORE_SHIPPED",
+      "count": 46
+    },
+    {
+      "table_name": "orders",
+      "reject_reason": "DUPLICATE_KEY",
+      "count": 100
+    },
+    {
+      "table_name": "orders",
+      "reject_reason": "CUSTOMER_NOT_IN_SILVER",
+      "count": 54
+    },
+    {
+      "table_name": "orders",
+      "reject_reason": "ORDER_DATE_AFTER_AS_OF_DATE",
+      "count": 35
+    },
+    {
+      "table_name": "orders",
+      "reject_reason": "NON_POSITIVE_AMOUNT",
+      "count": 34
+    },
+    {
+      "table_name": "orders",
+      "reject_reason": "PRODUCT_NOT_IN_SILVER",
+      "count": 30
+    },
+    {
+      "table_name": "orders",
+      "reject_reason": "NULL_CUSTOMER_ID",
+      "count": 27
+    },
+    {
+      "table_name": "orders",
+      "reject_reason": "INVALID_QUANTITY",
+      "count": 19
+    },
+    {
+      "table_name": "orders",
+      "reject_reason": "NON_NUMERIC_AMOUNT",
+      "count": 14
+    },
+    {
+      "table_name": "payments",
+      "reject_reason": "ORDER_NOT_IN_SILVER",
+      "count": 263
+    },
+    {
+      "table_name": "payments",
+      "reject_reason": "DUPLICATE_KEY",
+      "count": 79
+    },
+    {
+      "table_name": "payments",
+      "reject_reason": "NON_POSITIVE_AMOUNT",
+      "count": 23
+    },
+    {
+      "table_name": "products",
+      "reject_reason": "DUPLICATE_KEY",
+      "count": 20
+    },
+    {
+      "table_name": "products",
+      "reject_reason": "INVALID_PRICE",
+      "count": 13
+    },
+    {
+      "table_name": "website_events",
+      "reject_reason": "DUPLICATE_KEY",
+      "count": 240
+    },
+    {
+      "table_name": "website_events",
+      "reject_reason": "NULL_SESSION_ID",
+      "count": 61
+    },
+    {
+      "table_name": "website_events",
+      "reject_reason": "INVALID_EVENT_TS",
+      "count": 23
+    }
+  ],
+  "customer_email_status": {
+    "missing": 18,
+    "invalid_format": 53,
+    "valid": 1129
+  },
+  "silver_null_counts": {
+    "customers": {
+      "email": 71,
+      "phone": 58
+    },
+    "products": {},
+    "orders": {},
+    "payments": {},
+    "deliveries": {
+      "delivered_date": 16,
+      "delivery_days": 16,
+      "delay_days": 16,
+      "is_late": 16
+    },
+    "website_events": {
+      "customer_id": 3528,
+      "product_id": 5006
+    }
+  },
+  "notes": [
+    "bronze_rows = silver_rows + rejected_rows for every table (nothing silently dropped).",
+    "Invalid/missing customer emails are NULLed and flagged (email_status), not rejected.",
+    "*_NOT_IN_SILVER rejects are foreign-key failures, including cascades from upstream rejects."
+  ]
+}

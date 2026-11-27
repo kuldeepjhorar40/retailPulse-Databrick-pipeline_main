@@ -1,0 +1,99 @@
+{
+  "started_utc": "2026-11-27T11:15:38+00:00",
+  "stages": {
+    "bronze": {
+      "status": "ok",
+      "seconds": 43.5,
+      "rows": {
+        "customers": 1236,
+        "products": 1020,
+        "orders": 5100,
+        "payments": 5405,
+        "deliveries": 4491,
+        "website_events": 12240
+      }
+    },
+    "silver": {
+      "status": "ok",
+      "seconds": 43.3,
+      "quality": {
+        "all_reconciled": true,
+        "tables": [
+          {
+            "table": "customers",
+            "bronze_rows": 1236,
+            "silver_rows": 1200,
+            "rejected_rows": 36,
+            "reject_rate_pct": 2.91,
+            "reconciled": true
+          },
+          {
+            "table": "products",
+            "bronze_rows": 1020,
+            "silver_rows": 987,
+            "rejected_rows": 33,
+            "reject_rate_pct": 3.24,
+            "reconciled": true
+          },
+          {
+            "table": "orders",
+            "bronze_rows": 5100,
+            "silver_rows": 4787,
+            "rejected_rows": 313,
+            "reject_rate_pct": 6.14,
+            "reconciled": true
+          },
+          {
+            "table": "payments",
+            "bronze_rows": 5405,
+            "silver_rows": 5040,
+            "rejected_rows": 365,
+            "reject_rate_pct": 6.75,
+            "reconciled": true
+          },
+          {
+            "table": "deliveries",
+            "bronze_rows": 4491,
+            "silver_rows": 4186,
+            "rejected_rows": 305,
+            "reject_rate_pct": 6.79,
+            "reconciled": true
+          },
+          {
+            "table": "website_events",
+            "bronze_rows": 12240,
+            "silver_rows": 11916,
+            "rejected_rows": 324,
+            "reject_rate_pct": 2.65,
+            "reconciled": true
+          }
+        ]
+      }
+    },
+    "gold": {
+      "status": "ok",
+      "seconds": 28.5,
+      "rows": {
+        "monthly_revenue": 18,
+        "product_performance": 822,
+        "customer_summary": 1200,
+        "payment_analytics": 125,
+        "delivery_performance": 113,
+        "customer_retention": 171,
+        "order_trends": 36
+      }
+    },
+    "reports": {
+      "status": "ok",
+      "seconds": 12.3,
+      "files": {
+        "csv": 12,
+        "charts": 5,
+        "excel": 1
+      }
+    }
+  },
+  "status": "success",
+  "storage_format": "delta",
+  "total_seconds": 161.3
+}

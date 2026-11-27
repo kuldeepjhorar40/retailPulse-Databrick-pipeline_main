@@ -1,0 +1,11 @@
+metric,value
+Total revenue (INR),15341861.56
+Revenue-generating orders,3886.0
+Total valid orders,4787.0
+Average order value (INR),3947.98
+Customers,1200.0
+Customers with purchases,1048.0
+Repeat customers,818.0
+Payment attempts,5040.0
+Payment success rate %,73.39
+Delivery on-time rate %,53.31

@@ -1,0 +1,4 @@
+segment,customers,buyers,total_revenue,avg_lifetime_value,repeat_customers,repeat_rate_pct
+New,182,158,2472342.86,13584.3,116,73.42
+Premium,310,258,3996024.33,12890.4,200,77.52
+Regular,708,632,8873494.37,12533.18,502,79.43

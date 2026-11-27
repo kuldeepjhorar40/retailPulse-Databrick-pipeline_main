@@ -1,0 +1,1201 @@
+customer_id,customer_name,email,city,state,segment,signup_date,total_orders,revenue_orders,cancelled_orders,lifetime_value,avg_order_value,first_order_date,last_order_date,recency_days,is_repeat_customer,value_tier
+C00004,Harpreet Khanna,harpreet.khanna4@yahoo.com,Bengaluru,Karnataka,Regular,2024-08-26,54,45,4,251891.04,5597.58,2024-08-26,2025-06-14,16.0,True,Top 25%
+C00973,Mehak Sethi,mehak.sethi973@gmail.com,Bengaluru,Karnataka,New,2023-02-27,5,5,0,243224.23,48644.85,2024-01-14,2024-12-14,198.0,True,Top 25%
+C00821,Harpreet Singh,harpreet.singh821@outlook.com,Chennai,Tamil Nadu,Regular,2023-08-17,2,2,0,151977.44,75988.72,2024-01-20,2024-03-04,483.0,True,Top 25%
+C00582,Meera Kapoor,meera.kapoor582@outlook.com,Bengaluru,Karnataka,Regular,2025-02-04,40,28,7,136683.89,4881.57,2025-02-09,2025-06-29,1.0,True,Top 25%
+C00911,Harpreet Sethi,harpreet.sethi911@rediffmail.com,Bengaluru,Karnataka,Regular,2024-10-16,12,11,1,132977.75,12088.89,2024-10-31,2025-06-05,25.0,True,Top 25%
+C00452,Vivaan Singh,vivaan.singh452@hotmail.com,Bengaluru,Karnataka,Regular,2024-07-19,19,17,2,128679.31,7569.37,2024-08-11,2025-06-29,1.0,True,Top 25%
+C00947,Manish Bansal,manish.bansal947@rediffmail.com,Delhi,Delhi,Premium,2024-05-24,3,3,0,125504.24,41834.75,2025-01-02,2025-03-25,97.0,True,Top 25%
+C00197,Neha Joshi,neha.joshi197@outlook.com,Ahmedabad,Gujarat,Premium,2023-12-13,10,10,0,117858.5,11785.85,2024-01-08,2025-06-19,11.0,True,Top 25%
+C00416,Divya Verma,divya.verma416@rediffmail.com,Hyderabad,Telangana,New,2024-12-21,3,3,0,115085.49,38361.83,2025-01-09,2025-06-28,2.0,True,Top 25%
+C00561,Amit Singh,amit.singh561@hotmail.com,Noida,Uttar Pradesh,Premium,2024-04-09,27,24,2,113101.1,4712.55,2024-04-11,2025-06-23,7.0,True,Top 25%
+C00441,Pooja Mehta,pooja.mehta441@rediffmail.com,Amritsar,Punjab,New,2023-07-08,68,55,6,110086.78,2001.58,2024-01-05,2025-06-30,0.0,True,Top 25%
+C01001,Vivaan Iyer,vivaan.iyer1001@hotmail.com,Noida,Uttar Pradesh,New,2025-04-14,4,4,0,109108.42,27277.11,2025-04-18,2025-05-27,34.0,True,Top 25%
+C00459,Sahil Bansal,sahil.bansal459@rediffmail.com,Jaipur,Rajasthan,Premium,2024-01-29,9,8,1,109055.3,13631.91,2024-04-15,2025-06-04,26.0,True,Top 25%
+C01183,Divya Verma,,Kolkata,West Bengal,Premium,2024-05-26,5,4,1,103448.14,25862.04,2024-10-29,2025-02-03,147.0,True,Top 25%
+C00282,Tanvi Bansal,tanvi.bansal282@rediffmail.com,Chennai,Tamil Nadu,Premium,2023-06-15,33,29,4,98977.65,3413.02,2024-01-15,2025-05-26,35.0,True,Top 25%
+C00721,Neha Bansal,neha.bansal721@hotmail.com,Lucknow,Uttar Pradesh,Premium,2024-03-07,4,4,0,97803.88,24450.97,2024-07-11,2025-04-14,77.0,True,Top 25%
+C00827,Harpreet Sandhu,harpreet.sandhu827@yahoo.com,Ludhiana,Punjab,Regular,2023-05-11,15,13,2,95709.46,7362.27,2024-01-09,2025-05-22,39.0,True,Top 25%
+C00483,Deepak Sandhu,deepak.sandhu483@hotmail.com,Jaipur,Rajasthan,Regular,2024-10-10,13,11,2,94629.96,8602.72,2024-10-19,2025-06-12,18.0,True,Top 25%
+C01047,Rahul Patel,rahul.patel1047@gmail.com,Kolkata,West Bengal,Premium,2024-08-08,17,16,0,93314.67,5832.17,2024-08-19,2025-05-23,38.0,True,Top 25%
+C00234,Sahil Reddy,sahil.reddy234@hotmail.com,Ahmedabad,Gujarat,New,2024-07-28,29,24,4,93284.16,3886.84,2024-07-31,2025-06-26,4.0,True,Top 25%
+C00845,Pooja Kaur,pooja.kaur845@hotmail.com,Amritsar,Punjab,Regular,2024-08-22,37,30,5,88740.75,2958.03,2024-08-23,2025-06-29,1.0,True,Top 25%
+C00247,Kavya Mehta,kavya.mehta247@hotmail.com,Amritsar,Punjab,Regular,2024-12-21,23,18,5,80772.42,4487.36,2024-12-29,2025-05-01,60.0,True,Top 25%
+C00975,Amit Bhatia,amit.bhatia975@gmail.com,Noida,Uttar Pradesh,Premium,2025-03-07,8,6,2,80060.54,13343.42,2025-03-09,2025-06-14,16.0,True,Top 25%
+C01139,Harpreet Sethi,harpreet.sethi1139@hotmail.com,Bengaluru,Karnataka,Premium,2024-11-22,32,23,4,78674.65,3420.64,2024-12-04,2025-06-25,5.0,True,Top 25%
+C00674,Jaspreet Iyer,jaspreet.iyer674@hotmail.com,Bengaluru,Karnataka,Regular,2023-12-24,13,12,0,78218.07,6518.17,2024-01-24,2025-06-13,17.0,True,Top 25%
+C00047,Vivaan Sethi,vivaan.sethi47@rediffmail.com,Hyderabad,Telangana,Regular,2025-05-23,5,5,0,77713.95,15542.79,2025-05-27,2025-06-16,14.0,True,Top 25%
+C01123,Mehak Nair,mehak.nair1123@rediffmail.com,Lucknow,Uttar Pradesh,Premium,2023-03-04,14,12,0,77419.78,6451.65,2024-01-26,2025-04-23,68.0,True,Top 25%
+C00775,Sneha Singh,sneha.singh775@yahoo.com,Pune,Maharashtra,Premium,2023-08-07,5,5,0,77120.57,15424.11,2024-03-11,2025-06-18,12.0,True,Top 25%
+C00271,Sneha Gupta,sneha.gupta271@gmail.com,Kolkata,West Bengal,Regular,2024-07-26,11,10,0,74671.04,7467.1,2024-09-09,2025-06-19,11.0,True,Top 25%
+C00895,Harpreet Khanna,harpreet.khanna895@outlook.com,Amritsar,Punjab,Premium,2023-11-29,34,30,3,74634.02,2487.8,2024-01-03,2025-06-25,5.0,True,Top 25%
+C01190,Ritu Khanna,ritu.khanna1190@yahoo.com,Amritsar,Punjab,Regular,2023-01-30,8,8,0,73368.61,9171.08,2024-01-19,2025-03-20,102.0,True,Top 25%
+C00689,Vivaan Sethi,vivaan.sethi689@rediffmail.com,Kolkata,West Bengal,New,2024-04-28,16,13,1,73367.66,5643.67,2024-05-31,2025-06-28,2.0,True,Top 25%
+C00078,Manish Patel,manish.patel78@hotmail.com,Pune,Maharashtra,New,2024-11-11,17,16,1,73012.23,4563.26,2024-11-16,2025-06-20,10.0,True,Top 25%
+C01178,Karan Gill,karan.gill1178@rediffmail.com,Delhi,Delhi,Regular,2023-05-17,7,6,0,71645.86,11940.98,2024-03-23,2025-03-24,98.0,True,Top 25%
+C00082,Divya Sethi,divya.sethi82@hotmail.com,Mumbai,Maharashtra,Regular,2025-05-03,12,10,2,71583.2,7158.32,2025-05-03,2025-06-16,14.0,True,Top 25%
+C00366,Isha Chopra,isha.chopra366@yahoo.com,Bengaluru,Karnataka,Regular,2024-12-08,2,2,0,70745.59,35372.8,2025-02-25,2025-04-30,61.0,True,Top 25%
+C00534,Meera Verma,meera.verma534@gmail.com,Ludhiana,Punjab,Premium,2025-03-13,12,11,0,70302.03,6391.09,2025-03-13,2025-06-22,8.0,True,Top 25%
+C00801,Anjali Joshi,anjali.joshi801@outlook.com,Hyderabad,Telangana,Regular,2024-11-06,7,5,0,68518.85,13703.77,2024-11-22,2025-06-01,29.0,True,Top 25%
+C00002,Arjun Khanna,arjun.khanna2@rediffmail.com,Chandigarh,Chandigarh,Regular,2023-02-02,5,5,0,67381.39,13476.28,2024-08-07,2025-04-20,71.0,True,Top 25%
+C00792,Rohan Bansal,rohan.bansal792@rediffmail.com,Ahmedabad,Gujarat,Regular,2024-10-11,19,16,3,65940.57,4121.29,2024-11-29,2025-06-16,14.0,True,Top 25%
+C00943,Varun Bhatia,varun.bhatia943@rediffmail.com,Noida,Uttar Pradesh,Regular,2023-03-12,16,12,2,65755.34,5479.61,2024-02-13,2025-02-03,147.0,True,Top 25%
+C00381,Meera Joshi,meera.joshi381@yahoo.com,Hyderabad,Telangana,Regular,2023-10-22,8,6,1,65636.6,10939.43,2024-07-03,2025-03-02,120.0,True,Top 25%
+C00143,Aditya Mehta,aditya.mehta143@yahoo.com,Delhi,Delhi,Regular,2023-03-18,7,6,0,64875.44,10812.57,2024-01-03,2025-05-25,36.0,True,Top 25%
+C00294,Nikhil Bhatia,nikhil.bhatia294@gmail.com,Hyderabad,Telangana,New,2025-05-06,8,8,0,63938.48,7992.31,2025-05-13,2025-06-30,0.0,True,Top 25%
+C00736,Aarav Singh,,Ahmedabad,Gujarat,Regular,2024-10-14,2,2,0,62803.28,31401.64,2025-02-06,2025-03-05,117.0,True,Top 25%
+C00213,Manish Patel,manish.patel213@yahoo.com,Unknown,West Bengal,Regular,2023-08-27,4,3,1,62554.22,20851.41,2024-02-26,2024-10-18,255.0,True,Top 25%
+C00847,Gurpreet Bansal,gurpreet.bansal847@yahoo.com,Ahmedabad,Gujarat,Premium,2024-07-19,12,11,1,62495.92,5681.45,2024-07-23,2025-06-14,16.0,True,Top 25%
+C00650,Deepak Iyer,deepak.iyer650@hotmail.com,Chennai,Tamil Nadu,Premium,2023-01-13,2,2,0,61927.8,30963.9,2024-06-09,2024-09-05,298.0,True,Top 25%
+C00133,Varun Patel,varun.patel133@yahoo.com,Mumbai,Maharashtra,Regular,2023-07-03,3,3,0,60574.58,20191.53,2024-04-16,2024-08-31,303.0,True,Top 25%
+C00666,Neha Malhotra,neha.malhotra666@hotmail.com,Gurugram,Haryana,Premium,2024-02-11,8,8,0,59635.65,7454.46,2024-02-18,2025-03-22,100.0,True,Top 25%
+C00519,Varun Singh,varun.singh519@gmail.com,Hyderabad,Telangana,Regular,2025-04-11,4,3,1,59601.13,19867.04,2025-04-16,2025-06-18,12.0,True,Top 25%
+C00454,Harpreet Chopra,,Kolkata,West Bengal,New,2024-06-24,20,17,3,59059.62,3474.1,2024-06-30,2025-06-23,7.0,True,Top 25%
+C00457,Ritu Chopra,ritu.chopra457@yahoo.com,Unknown,Punjab,Premium,2023-05-28,29,23,3,55560.93,2415.69,2024-01-16,2025-06-15,15.0,True,Top 25%
+C00882,Isha Chopra,isha.chopra882@gmail.com,Lucknow,Uttar Pradesh,Regular,2024-11-21,28,21,4,53056.14,2526.48,2024-11-21,2025-06-12,18.0,True,Top 25%
+C00249,Aarav Gill,aarav.gill249@gmail.com,Noida,Uttar Pradesh,Regular,2023-11-17,8,8,0,52785.3,6598.16,2024-03-17,2025-05-16,45.0,True,Top 25%
+C01076,Arjun Sharma,arjun.sharma1076@rediffmail.com,Kolkata,West Bengal,Regular,2023-04-15,1,1,0,52697.7,52697.7,2024-11-30,2024-11-30,212.0,False,Top 25%
+C00552,Riya Bansal,riya.bansal552@yahoo.com,Chandigarh,Chandigarh,Regular,2024-10-15,3,2,0,52375.08,26187.54,2025-04-30,2025-06-12,18.0,True,Top 25%
+C00740,Tanvi Reddy,tanvi.reddy740@outlook.com,Ludhiana,Punjab,Premium,2025-04-29,6,4,0,51713.07,12928.27,2025-05-05,2025-06-28,2.0,True,Top 25%
+C00020,Arjun Gupta,arjun.gupta20@yahoo.com,Jaipur,Rajasthan,Regular,2024-11-27,7,5,2,50781.17,10156.23,2025-01-08,2025-05-14,47.0,True,Top 25%
+C00328,Aditya Nair,aditya.nair328@hotmail.com,Bengaluru,Karnataka,Premium,2024-02-25,8,8,0,50220.8,6277.6,2024-02-25,2025-03-04,118.0,True,Top 25%
+C00710,Arjun Joshi,arjun.joshi710@rediffmail.com,Delhi,Delhi,Regular,2025-03-07,13,12,1,50182.88,4181.91,2025-03-15,2025-06-18,12.0,True,Top 25%
+C00955,Nikhil Verma,nikhil.verma955@rediffmail.com,Gurugram,Haryana,Regular,2024-06-25,16,12,3,50060.21,4171.68,2024-06-28,2025-06-23,7.0,True,Top 25%
+C00189,Priya Nair,priya.nair189@hotmail.com,Ludhiana,Punjab,Regular,2023-01-09,18,14,2,49763.54,3554.54,2024-01-16,2025-05-22,39.0,True,Top 25%
+C00527,Riya Gupta,riya.gupta527@outlook.com,Kolkata,West Bengal,Regular,2024-02-29,20,18,0,48355.93,2686.44,2024-06-04,2025-06-30,0.0,True,Top 25%
+C00701,Simran Chopra,simran.chopra701@yahoo.com,Bengaluru,Karnataka,Regular,2024-05-16,15,14,1,48201.15,3442.94,2024-05-23,2025-05-07,54.0,True,Top 25%
+C01084,Nikhil Gill,nikhil.gill1084@hotmail.com,Chandigarh,Chandigarh,Premium,2024-12-01,13,12,1,47871.73,3989.31,2024-12-01,2025-06-30,0.0,True,Top 25%
+C01087,Gurpreet Chopra,,Ahmedabad,Gujarat,Regular,2024-05-14,5,5,0,47818.11,9563.62,2024-06-21,2025-06-04,26.0,True,Top 25%
+C00530,Tanvi Singh,tanvi.singh530@hotmail.com,Lucknow,Uttar Pradesh,Premium,2024-11-11,16,15,0,47511.6,3167.44,2024-11-17,2025-06-13,17.0,True,Top 25%
+C00818,Riya Gill,riya.gill818@gmail.com,Noida,Uttar Pradesh,Regular,2024-10-26,45,38,4,46362.95,1220.08,2024-10-26,2025-06-27,3.0,True,Top 25%
+C01121,Riya Sethi,riya.sethi1121@outlook.com,Lucknow,Uttar Pradesh,New,2023-12-28,1,1,0,45152.61,45152.61,2025-03-27,2025-03-27,95.0,False,Top 25%
+C00431,Ritu Sharma,ritu.sharma431@yahoo.com,Delhi,Delhi,Premium,2023-05-01,3,3,0,44373.88,14791.29,2024-03-07,2024-12-02,210.0,True,Top 25%
+C00237,Ritu Chopra,ritu.chopra237@gmail.com,Pune,Maharashtra,Regular,2023-05-27,6,3,1,43337.96,14445.99,2024-03-02,2025-02-23,127.0,True,Top 25%
+C00410,Ritu Bansal,ritu.bansal410@gmail.com,Bengaluru,Karnataka,New,2024-11-08,12,11,1,42930.67,3902.79,2024-12-18,2025-06-01,29.0,True,Top 25%
+C00063,Jaspreet Gupta,jaspreet.gupta63@gmail.com,Chennai,Tamil Nadu,Regular,2024-01-14,8,6,0,42854.44,7142.41,2024-06-26,2025-05-12,49.0,True,Top 25%
+C00102,Sneha Sandhu,sneha.sandhu102@rediffmail.com,Chennai,Tamil Nadu,New,2024-09-09,4,3,0,42579.31,14193.1,2024-11-20,2025-05-17,44.0,True,Top 25%
+C00820,Manish Sethi,manish.sethi820@hotmail.com,Amritsar,Punjab,Regular,2024-01-23,5,5,0,41438.97,8287.79,2024-03-08,2025-06-27,3.0,True,Top 25%
+C00927,Aditya Khanna,aditya.khanna927@yahoo.com,Hyderabad,Telangana,Regular,2025-05-11,14,13,1,41034.85,3156.53,2025-05-11,2025-06-15,15.0,True,Top 25%
+C00132,Neha Sethi,neha.sethi132@rediffmail.com,Ahmedabad,Gujarat,New,2023-10-17,6,5,0,40477.4,8095.48,2024-02-25,2025-06-24,6.0,True,Top 25%
+C00787,Kavya Bansal,kavya.bansal787@hotmail.com,Hyderabad,Telangana,Regular,2023-11-20,10,8,0,39416.91,4927.11,2024-01-22,2025-04-10,81.0,True,Top 25%
+C00221,Riya Bansal,riya.bansal221@gmail.com,Bengaluru,Karnataka,New,2024-12-30,10,8,2,39369.48,4921.19,2025-01-02,2025-06-29,1.0,True,Top 25%
+C00193,Gurpreet Gupta,gurpreet.gupta193@gmail.com,Jaipur,Rajasthan,Premium,2024-10-04,10,10,0,39317.27,3931.73,2024-10-05,2025-06-28,2.0,True,Top 25%
+C00861,Jaspreet Singh,jaspreet.singh861@gmail.com,Noida,Uttar Pradesh,Premium,2023-10-19,9,7,1,39201.06,5600.15,2024-06-12,2025-06-17,13.0,True,Top 25%
+C00523,Karan Chopra,karan.chopra523@outlook.com,Lucknow,Uttar Pradesh,Regular,2024-08-09,10,7,1,39093.46,5584.78,2024-08-19,2025-06-07,23.0,True,Top 25%
+C00884,Neha Reddy,neha.reddy884@hotmail.com,Mumbai,Maharashtra,Regular,2023-12-18,3,3,0,38986.21,12995.4,2024-10-26,2025-04-06,85.0,True,Top 25%
+C00654,Neha Bansal,neha.bansal654@hotmail.com,Jaipur,Rajasthan,Regular,2024-09-15,8,8,0,38867.72,4858.47,2024-10-06,2025-05-24,37.0,True,Top 25%
+C00174,Anjali Kaur,anjali.kaur174@hotmail.com,Gurugram,Haryana,New,2024-06-22,2,2,0,38538.95,19269.48,2025-01-06,2025-03-10,112.0,True,Top 25%
+C00238,Sneha Singh,sneha.singh238@gmail.com,Amritsar,Punjab,Regular,2025-02-03,14,12,1,38523.29,3210.27,2025-02-14,2025-06-24,6.0,True,Top 25%
+C00629,Priya Sharma,priya.sharma629@outlook.com,Pune,Maharashtra,Regular,2023-03-17,2,2,0,38516.29,19258.15,2025-02-03,2025-04-27,64.0,True,Top 25%
+C01187,Nikhil Gupta,nikhil.gupta1187@hotmail.com,Jaipur,Rajasthan,Regular,2023-06-30,5,5,0,38430.94,7686.19,2024-01-24,2025-06-06,24.0,True,Top 25%
+C00025,Priya Kapoor,priya.kapoor25@yahoo.com,Kolkata,West Bengal,Premium,2024-01-18,6,6,0,37801.78,6300.3,2024-03-07,2025-03-21,101.0,True,Top 25%
+C00298,Nikhil Kapoor,nikhil.kapoor298@gmail.com,Chennai,Tamil Nadu,Regular,2024-04-26,7,7,0,37691.05,5384.44,2024-08-27,2025-05-27,34.0,True,Top 25%
+C00050,Divya Verma,divya.verma50@gmail.com,Kolkata,West Bengal,Regular,2024-11-04,7,6,1,37637.27,6272.88,2024-11-06,2025-06-04,26.0,True,Top 25%
+C01020,Mehak Chopra,mehak.chopra1020@rediffmail.com,Bengaluru,Karnataka,Regular,2024-08-08,3,3,0,37180.94,12393.65,2024-10-01,2025-03-16,106.0,True,Top 25%
+C00739,Divya Joshi,divya.joshi739@outlook.com,Lucknow,Uttar Pradesh,Regular,2024-04-08,5,4,1,37156.92,9289.23,2024-07-08,2025-06-07,23.0,True,Top 25%
+C01118,Meera Bhatia,,Chandigarh,Chandigarh,Premium,2024-10-07,7,4,2,37125.45,9281.36,2025-01-18,2025-05-23,38.0,True,Top 25%
+C00767,Harpreet Malhotra,harpreet.malhotra767@rediffmail.com,Ahmedabad,Gujarat,Premium,2025-01-26,10,9,1,36987.01,4109.67,2025-02-15,2025-05-19,42.0,True,Top 25%
+C00992,Rohan Sharma,rohan.sharma992@rediffmail.com,Bengaluru,Karnataka,Regular,2024-11-10,1,1,0,36978.98,36978.98,2025-04-07,2025-04-07,84.0,False,Top 25%
+C00578,Amit Gupta,amit.gupta578@hotmail.com,Ludhiana,Punjab,Regular,2023-08-27,4,4,0,36589.31,9147.33,2024-05-02,2025-03-11,111.0,True,Top 25%
+C00156,Jaspreet Joshi,jaspreet.joshi156@hotmail.com,Mumbai,Maharashtra,Regular,2025-02-17,13,13,0,36197.03,2784.39,2025-02-25,2025-06-16,14.0,True,Top 25%
+C00007,Pooja Malhotra,pooja.malhotra7@outlook.com,Kolkata,West Bengal,Premium,2023-02-14,4,2,0,36126.73,18063.37,2024-03-09,2025-06-12,18.0,True,Top 25%
+C00752,Priya Gill,priya.gill752@yahoo.com,Ahmedabad,Gujarat,Premium,2024-02-27,8,6,1,36085.59,6014.26,2024-06-29,2025-04-12,79.0,True,Top 25%
+C00569,Arjun Reddy,arjun.reddy569@rediffmail.com,Lucknow,Uttar Pradesh,New,2023-02-15,4,4,0,35950.82,8987.71,2024-04-26,2024-11-09,233.0,True,Top 25%
+C00023,Tanvi Chopra,tanvi.chopra23@outlook.com,Chandigarh,Chandigarh,Regular,2023-06-11,5,4,0,35732.44,8933.11,2024-04-29,2025-05-21,40.0,True,Top 25%
+C00402,Rahul Sethi,rahul.sethi402@yahoo.com,Chennai,Tamil Nadu,New,2023-12-02,16,14,1,35307.96,2522.0,2024-03-27,2025-04-19,72.0,True,Top 25%
+C00066,Arjun Malhotra,arjun.malhotra66@rediffmail.com,Ahmedabad,Gujarat,New,2024-02-21,12,9,0,35194.18,3910.46,2024-02-22,2025-06-28,2.0,True,Top 25%
+C00653,Arjun Nair,arjun.nair653@rediffmail.com,Gurugram,Haryana,New,2023-12-19,14,9,4,35066.32,3896.26,2024-01-16,2025-06-29,1.0,True,Top 25%
+C00939,Nikhil Malhotra,nikhil.malhotra939@hotmail.com,Ahmedabad,Gujarat,Regular,2023-07-17,12,10,1,35058.59,3505.86,2024-04-13,2025-06-24,6.0,True,Top 25%
+C00296,Priya Sandhu,priya.sandhu296@rediffmail.com,Ludhiana,Punjab,Regular,2023-09-04,3,3,0,34817.68,11605.89,2024-01-14,2025-03-01,121.0,True,Top 25%
+C01148,Neha Sandhu,neha.sandhu1148@outlook.com,Lucknow,Uttar Pradesh,Premium,2023-06-15,9,8,1,34614.32,4326.79,2024-04-30,2025-02-12,138.0,True,Top 25%
+C00536,Kavya Patel,kavya.patel536@yahoo.com,Lucknow,Uttar Pradesh,Regular,2024-10-27,6,4,1,34286.41,8571.6,2024-11-16,2025-06-09,21.0,True,Top 25%
+C00728,Simran Kapoor,simran.kapoor728@rediffmail.com,Lucknow,Uttar Pradesh,Premium,2024-03-19,3,3,0,34279.26,11426.42,2024-04-11,2024-11-21,221.0,True,Top 25%
+C00877,Vivaan Joshi,vivaan.joshi877@rediffmail.com,Pune,Maharashtra,New,2024-05-19,6,4,2,34224.85,8556.21,2024-06-25,2025-04-07,84.0,True,Top 25%
+C00061,Anjali Gupta,anjali.gupta61@outlook.com,Jaipur,Rajasthan,Regular,2025-01-29,6,4,1,33986.01,8496.5,2025-03-17,2025-06-28,2.0,True,Top 25%
+C00779,Nikhil Kaur,nikhil.kaur779@outlook.com,Bengaluru,Karnataka,Regular,2025-01-11,8,5,2,33865.67,6773.13,2025-01-11,2025-06-26,4.0,True,Top 25%
+C00147,Harpreet Gupta,harpreet.gupta147@outlook.com,Noida,Uttar Pradesh,Regular,2023-05-26,11,7,4,33824.98,4832.14,2024-01-06,2025-03-01,121.0,True,Top 25%
+C00956,Aditya Nair,aditya.nair956@yahoo.com,Chandigarh,Chandigarh,Regular,2023-04-10,5,4,1,33561.94,8390.49,2024-02-14,2025-06-02,28.0,True,Top 25%
+C00196,Manish Malhotra,manish.malhotra196@rediffmail.com,Chennai,Tamil Nadu,Premium,2023-10-07,7,7,0,32857.67,4693.95,2024-09-20,2025-05-21,40.0,True,Top 25%
+C01000,Gurpreet Malhotra,gurpreet.malhotra1000@outlook.com,Pune,Maharashtra,Regular,2024-05-28,9,7,1,32557.33,4651.05,2024-07-08,2025-02-26,124.0,True,Top 25%
+C00706,Jaspreet Kaur,jaspreet.kaur706@hotmail.com,Bengaluru,Karnataka,Regular,2023-05-07,10,8,1,32080.36,4010.05,2024-03-07,2025-04-06,85.0,True,Top 25%
+C00451,Jaspreet Reddy,jaspreet.reddy451@gmail.com,Mumbai,Maharashtra,Premium,2025-05-28,9,6,2,31809.19,5301.53,2025-06-05,2025-06-26,4.0,True,Top 25%
+C00013,Divya Mehta,divya.mehta13@yahoo.com,Chennai,Tamil Nadu,Regular,2024-04-18,9,7,0,31727.01,4532.43,2024-07-26,2025-06-16,14.0,True,Top 25%
+C00477,Isha Chopra,isha.chopra477@rediffmail.com,Bengaluru,Karnataka,Regular,2023-11-04,3,3,0,31392.12,10464.04,2024-05-03,2025-05-30,31.0,True,Top 25%
+C00417,Amit Verma,amit.verma417@hotmail.com,Bengaluru,Karnataka,Regular,2024-07-06,23,18,4,31346.71,1741.48,2024-07-08,2025-06-18,12.0,True,Top 25%
+C01180,Aarav Mehta,aarav.mehta1180@gmail.com,Noida,Uttar Pradesh,Regular,2024-10-29,8,6,1,31260.81,5210.14,2024-11-18,2025-06-15,15.0,True,Top 25%
+C00574,Sneha Singh,sneha.singh574@hotmail.com,Noida,Uttar Pradesh,Premium,2023-10-17,2,2,0,31230.09,15615.05,2024-02-10,2025-04-04,87.0,True,Top 25%
+C00777,Manish Sharma,manish.sharma777@outlook.com,Chandigarh,Chandigarh,New,2023-09-04,3,1,1,31230.09,31230.09,2024-01-18,2024-10-11,262.0,False,Top 25%
+C00161,Isha Joshi,isha.joshi161@gmail.com,Chandigarh,Chandigarh,Premium,2024-09-15,1,1,0,31013.93,31013.93,2024-11-10,2024-11-10,232.0,False,Top 25%
+C00350,Meera Joshi,meera.joshi350@rediffmail.com,Mumbai,Maharashtra,Regular,2025-05-17,3,3,0,30481.08,10160.36,2025-06-03,2025-06-15,15.0,True,Top 25%
+C00726,Aditya Iyer,aditya.iyer726@outlook.com,Jaipur,Rajasthan,New,2024-12-22,4,3,1,30061.68,10020.56,2025-04-12,2025-06-05,25.0,True,Top 25%
+C00051,Simran Chopra,simran.chopra51@outlook.com,Noida,Uttar Pradesh,Premium,2024-11-16,9,9,0,29904.92,3322.77,2024-11-22,2025-06-19,11.0,True,Top 25%
+C00462,Sneha Chopra,sneha.chopra462@outlook.com,Ludhiana,Punjab,Regular,2024-04-06,7,6,1,29828.46,4971.41,2024-05-01,2025-06-22,8.0,True,Top 25%
+C00400,Nikhil Singh,nikhil.singh400@hotmail.com,Chennai,Tamil Nadu,Regular,2024-12-21,10,8,1,29796.42,3724.55,2025-01-23,2025-06-27,3.0,True,Top 25%
+C00699,Priya Gupta,priya.gupta699@hotmail.com,Chandigarh,Chandigarh,Regular,2024-08-25,10,7,2,29738.94,4248.42,2024-10-25,2025-05-19,42.0,True,Top 25%
+C00734,Sahil Gill,sahil.gill734@hotmail.com,Chandigarh,Chandigarh,Regular,2023-11-20,7,7,0,29721.01,4245.86,2024-01-19,2025-06-26,4.0,True,Top 25%
+C00018,Manish Iyer,manish.iyer18@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2024-08-20,14,8,3,29689.14,3711.14,2024-09-09,2025-06-14,16.0,True,Top 25%
+C01193,Amit Kaur,amit.kaur1193@hotmail.com,Delhi,Delhi,Regular,2023-07-24,9,9,0,29512.75,3279.19,2024-01-31,2025-05-03,58.0,True,Top 25%
+C00117,Pooja Singh,pooja.singh117@outlook.com,Chennai,Tamil Nadu,Regular,2025-05-19,2,2,0,29447.96,14723.98,2025-05-19,2025-06-27,3.0,True,Top 25%
+C00343,Sneha Gupta,sneha.gupta343@outlook.com,Ahmedabad,Gujarat,Regular,2024-07-29,4,2,0,29277.4,14638.7,2024-10-27,2025-06-09,21.0,True,Top 25%
+C00934,Neha Sethi,neha.sethi934@hotmail.com,Chandigarh,Chandigarh,Regular,2023-09-06,13,10,2,28766.44,2876.64,2024-02-06,2025-06-02,28.0,True,Top 25%
+C01106,Jaspreet Sethi,jaspreet.sethi1106@outlook.com,Bengaluru,Karnataka,Regular,2024-01-27,9,7,2,28651.74,4093.11,2024-01-29,2025-04-17,74.0,True,Top 25%
+C00757,Manish Joshi,manish.joshi757@rediffmail.com,Kolkata,West Bengal,Regular,2024-12-28,6,6,0,28537.61,4756.27,2025-01-23,2025-04-14,77.0,True,Top 25%
+C01186,Simran Reddy,simran.reddy1186@yahoo.com,Hyderabad,Telangana,Regular,2023-02-24,2,2,0,28289.35,14144.68,2024-07-19,2025-05-15,46.0,True,Top 25%
+C00587,Isha Gill,isha.gill587@hotmail.com,Pune,Maharashtra,Regular,2024-07-02,9,7,0,28096.47,4013.78,2024-09-05,2025-06-19,11.0,True,Top 25%
+C00322,Aditya Gill,aditya.gill322@hotmail.com,Amritsar,Punjab,Premium,2025-04-09,3,3,0,27667.79,9222.6,2025-04-14,2025-05-24,37.0,True,Top 25%
+C01091,Manish Gill,manish.gill1091@rediffmail.com,Bengaluru,Karnataka,Premium,2023-09-02,4,2,1,27654.2,13827.1,2024-01-11,2025-03-18,104.0,True,Top 25%
+C00411,Rohan Malhotra,rohan.malhotra411@yahoo.com,Chandigarh,Chandigarh,Regular,2024-02-07,2,2,0,27549.63,13774.82,2024-08-25,2024-10-27,246.0,True,Top 25%
+C00683,Jaspreet Reddy,jaspreet.reddy683@rediffmail.com,Jaipur,Rajasthan,Regular,2025-03-14,4,4,0,27517.16,6879.29,2025-03-21,2025-06-14,16.0,True,Top 25%
+C01057,Divya Sharma,divya.sharma1057@yahoo.com,Gurugram,Haryana,Premium,2023-12-05,14,12,2,27423.6,2285.3,2024-02-26,2025-05-29,32.0,True,Top 25%
+C00759,Aarav Bansal,aarav.bansal759@gmail.com,Amritsar,Punjab,Regular,2023-02-27,9,8,1,27285.51,3410.69,2024-01-09,2025-06-03,27.0,True,Top 25%
+C00597,Deepak Chopra,deepak.chopra597@gmail.com,Chandigarh,Chandigarh,Regular,2023-02-21,7,7,0,27094.6,3870.66,2024-02-02,2025-04-12,79.0,True,Top 25%
+C00255,Rahul Malhotra,rahul.malhotra255@yahoo.com,Pune,Maharashtra,Regular,2023-04-16,4,4,0,27049.62,6762.41,2024-01-19,2025-06-20,10.0,True,Top 25%
+C01194,Amit Singh,amit.singh1194@rediffmail.com,Hyderabad,Telangana,New,2023-02-25,2,2,0,26966.95,13483.48,2024-11-02,2025-03-08,114.0,True,Top 25%
+C00191,Meera Nair,meera.nair191@yahoo.com,Ahmedabad,Gujarat,Regular,2025-04-01,4,4,0,26830.68,6707.67,2025-04-21,2025-06-19,11.0,True,Top 25%
+C00835,Ritu Kapoor,ritu.kapoor835@hotmail.com,Jaipur,Rajasthan,Premium,2023-06-03,3,3,0,26544.04,8848.01,2024-08-17,2025-06-24,6.0,True,Top 25%
+C00577,Pooja Sethi,pooja.sethi577@yahoo.com,Hyderabad,Telangana,Premium,2024-07-13,4,4,0,26292.7,6573.18,2024-09-01,2025-05-16,45.0,True,Top 25%
+C00398,Jaspreet Khanna,jaspreet.khanna398@hotmail.com,Noida,Uttar Pradesh,Premium,2024-07-04,4,3,0,26202.58,8734.19,2024-07-23,2025-05-19,42.0,True,Top 25%
+C01129,Nikhil Reddy,nikhil.reddy1129@yahoo.com,Hyderabad,Telangana,New,2024-06-24,4,2,1,25936.65,12968.33,2024-10-13,2025-03-06,116.0,True,Top 25%
+C00558,Divya Gupta,divya.gupta558@gmail.com,Mumbai,Maharashtra,Regular,2023-03-22,4,3,1,25925.9,8641.97,2024-01-07,2025-05-17,44.0,True,Top 25%
+C00664,Sahil Sharma,sahil.sharma664@yahoo.com,Amritsar,Punjab,Regular,2025-05-02,4,3,1,25755.64,8585.21,2025-05-02,2025-05-13,48.0,True,Top 25%
+C00403,Isha Kaur,isha.kaur403@yahoo.com,Jaipur,Rajasthan,Regular,2024-08-20,1,1,0,25727.52,25727.52,2024-10-02,2024-10-02,271.0,False,Top 25%
+C00024,Mehak Iyer,mehak.iyer24@yahoo.com,Chennai,Tamil Nadu,New,2023-04-19,4,4,0,25613.08,6403.27,2024-01-07,2025-04-27,64.0,True,Top 25%
+C00661,Isha Patel,isha.patel661@hotmail.com,Noida,Uttar Pradesh,Premium,2024-05-11,8,7,1,25544.54,3649.22,2024-05-23,2025-05-30,31.0,True,Top 25%
+C00341,Vivaan Mehta,,Hyderabad,Telangana,Regular,2024-04-20,4,3,1,25511.48,8503.83,2024-05-23,2025-05-17,44.0,True,Top 25%
+C00500,Gurpreet Sandhu,gurpreet.sandhu500@gmail.com,Bengaluru,Karnataka,New,2024-09-20,10,6,4,25457.8,4242.97,2024-10-25,2025-04-20,71.0,True,Top 25%
+C00356,Simran Verma,simran.verma356@gmail.com,Ludhiana,Punjab,Regular,2024-12-31,6,6,0,25424.54,4237.42,2025-01-24,2025-05-19,42.0,True,Top 25%
+C00844,Aarav Bansal,aarav.bansal844@yahoo.com,Jaipur,Rajasthan,Regular,2025-04-03,7,3,0,25379.53,8459.84,2025-04-07,2025-06-08,22.0,True,Top 25%
+C00006,Rohan Patel,rohan.patel6@outlook.com,Ahmedabad,Gujarat,Regular,2023-04-05,6,6,0,25300.34,4216.72,2024-01-22,2025-02-12,138.0,True,Top 25%
+C00084,Isha Gill,,Jaipur,Rajasthan,Premium,2024-04-29,4,4,0,25208.55,6302.14,2024-06-23,2025-04-08,83.0,True,Top 25%
+C01108,Sneha Malhotra,sneha.malhotra1108@hotmail.com,Gurugram,Haryana,New,2023-10-23,6,5,0,25101.34,5020.27,2024-04-04,2025-06-18,12.0,True,Top 25%
+C00763,Manish Bansal,,Delhi,Delhi,Premium,2025-03-26,3,3,0,24113.29,8037.76,2025-05-01,2025-06-11,19.0,True,Top 25%
+C00387,Meera Gupta,meera.gupta387@rediffmail.com,Gurugram,Haryana,Regular,2023-10-07,11,7,3,24025.07,3432.15,2024-01-25,2025-06-10,20.0,True,Top 25%
+C00936,Tanvi Singh,tanvi.singh936@yahoo.com,Delhi,Delhi,Premium,2023-04-04,5,5,0,23993.27,4798.65,2024-08-10,2025-01-31,150.0,True,Top 25%
+C00058,Meera Kaur,meera.kaur58@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2023-10-06,10,8,1,23941.34,2992.67,2024-01-21,2025-06-01,29.0,True,Top 25%
+C00257,Karan Joshi,karan.joshi257@rediffmail.com,Hyderabad,Telangana,Regular,2024-08-16,4,4,0,23872.86,5968.22,2024-08-30,2025-05-11,50.0,True,Top 25%
+C00762,Arjun Bhatia,arjun.bhatia762@rediffmail.com,Gurugram,Haryana,Premium,2023-08-18,5,5,0,23757.48,4751.5,2024-01-13,2025-04-08,83.0,True,Top 25%
+C01159,Varun Joshi,varun.joshi1159@rediffmail.com,Chandigarh,Chandigarh,Regular,2024-01-03,7,6,0,23602.8,3933.8,2024-04-06,2025-05-20,41.0,True,Top 25%
+C00758,Mehak Khanna,mehak.khanna758@hotmail.com,Mumbai,Maharashtra,Regular,2023-01-14,3,3,0,23301.18,7767.06,2024-10-17,2025-02-28,122.0,True,Top 25%
+C00873,Rahul Joshi,rahul.joshi873@yahoo.com,Lucknow,Uttar Pradesh,Regular,2025-01-23,5,5,0,23225.12,4645.02,2025-03-01,2025-05-26,35.0,True,Top 25%
+C00794,Vivaan Sharma,vivaan.sharma794@rediffmail.com,Kolkata,West Bengal,Regular,2024-07-04,4,3,1,23046.76,7682.25,2024-08-31,2025-01-18,163.0,True,Top 25%
+C00153,Karan Joshi,karan.joshi153@hotmail.com,Chennai,Tamil Nadu,Regular,2023-10-12,10,6,2,23031.72,3838.62,2024-01-14,2025-04-02,89.0,True,Top 25%
+C00430,Mehak Khanna,mehak.khanna430@hotmail.com,Delhi,Delhi,Regular,2023-12-07,10,8,2,22801.53,2850.19,2024-02-23,2025-06-05,25.0,True,Top 25%
+C00621,Jaspreet Sethi,jaspreet.sethi621@rediffmail.com,Bengaluru,Karnataka,Premium,2023-07-06,5,5,0,22674.08,4534.82,2024-03-07,2025-04-30,61.0,True,Top 25%
+C00212,Amit Gupta,amit.gupta212@rediffmail.com,Ahmedabad,Gujarat,Premium,2023-03-12,6,4,1,22628.69,5657.17,2024-04-18,2025-01-12,169.0,True,Top 25%
+C00539,Tanvi Reddy,tanvi.reddy539@gmail.com,Bengaluru,Karnataka,Regular,2023-04-08,3,3,0,22520.69,7506.9,2024-05-15,2024-09-18,285.0,True,Top 25%
+C00828,Karan Gupta,,Jaipur,Rajasthan,Regular,2024-08-09,2,2,0,22456.1,11228.05,2025-05-22,2025-06-02,28.0,True,Top 25%
+C00068,Nikhil Mehta,nikhil.mehta68@hotmail.com,Unknown,Uttar Pradesh,Premium,2023-07-03,9,8,1,22325.4,2790.68,2024-02-26,2025-04-20,71.0,True,Top 25%
+C00637,Harpreet Nair,harpreet.nair637@hotmail.com,Chandigarh,Chandigarh,Regular,2023-04-29,2,2,0,22272.37,11136.19,2024-06-24,2025-06-18,12.0,True,Top 25%
+C00902,Mehak Reddy,mehak.reddy902@outlook.com,Jaipur,Rajasthan,Premium,2024-12-18,7,5,2,22168.95,4433.79,2025-01-28,2025-06-08,22.0,True,Top 25%
+C00447,Mehak Iyer,mehak.iyer447@outlook.com,Chennai,Tamil Nadu,Premium,2024-05-29,2,2,0,22067.91,11033.96,2024-06-29,2024-12-05,207.0,True,Top 25%
+C00896,Riya Gill,riya.gill896@gmail.com,Noida,Uttar Pradesh,Regular,2024-09-20,9,7,2,22027.37,3146.77,2024-10-16,2025-04-24,67.0,True,Top 25%
+C00723,Deepak Mehta,deepak.mehta723@hotmail.com,Chandigarh,Chandigarh,Regular,2024-08-27,6,6,0,21981.93,3663.66,2024-09-13,2025-05-30,31.0,True,Top 25%
+C00295,Divya Khanna,divya.khanna295@rediffmail.com,Ludhiana,Punjab,Premium,2023-09-05,6,5,0,21826.74,4365.35,2024-03-26,2025-05-30,31.0,True,Top 25%
+C00675,Rahul Gill,rahul.gill675@rediffmail.com,Mumbai,Maharashtra,Regular,2024-09-30,9,8,0,21761.74,2720.22,2024-10-08,2025-05-21,40.0,True,Top 25%
+C00121,Sahil Iyer,sahil.iyer121@yahoo.com,Pune,Maharashtra,Regular,2023-03-30,12,11,1,21756.63,1977.88,2024-02-12,2025-06-07,23.0,True,Top 25%
+C00114,Sahil Bansal,sahil.bansal114@yahoo.com,Bengaluru,Karnataka,Premium,2024-08-29,5,4,1,21703.23,5425.81,2024-11-22,2025-06-09,21.0,True,Top 25%
+C00822,Pooja Malhotra,pooja.malhotra822@hotmail.com,Hyderabad,Telangana,Regular,2024-09-10,6,6,0,21589.65,3598.28,2024-09-13,2025-06-03,27.0,True,Top 25%
+C00319,Neha Reddy,neha.reddy319@gmail.com,Chandigarh,Chandigarh,Regular,2023-07-10,6,6,0,21467.73,3577.96,2024-01-08,2025-02-02,148.0,True,Top 25%
+C00631,Divya Joshi,divya.joshi631@gmail.com,Lucknow,Uttar Pradesh,Regular,2024-10-31,3,3,0,21467.53,7155.84,2024-12-05,2025-03-05,117.0,True,Top 25%
+C00773,Pooja Singh,pooja.singh773@outlook.com,Ahmedabad,Gujarat,New,2023-08-14,3,3,0,21282.58,7094.19,2024-04-21,2025-02-15,135.0,True,Top 25%
+C00963,Varun Chopra,varun.chopra963@yahoo.com,Kolkata,West Bengal,Regular,2024-07-12,3,2,1,21111.18,10555.59,2024-10-25,2025-06-11,19.0,True,Top 25%
+C00565,Neha Kaur,neha.kaur565@gmail.com,Ahmedabad,Gujarat,Regular,2025-04-06,4,3,0,20876.78,6958.93,2025-04-06,2025-06-26,4.0,True,Top 25%
+C01009,Varun Gupta,varun.gupta1009@gmail.com,Lucknow,Uttar Pradesh,New,2023-11-23,5,4,1,20701.99,5175.5,2024-04-22,2025-03-07,115.0,True,Top 25%
+C00305,Manish Joshi,manish.joshi305@gmail.com,Mumbai,Maharashtra,Regular,2024-10-24,3,2,1,20694.13,10347.07,2024-10-27,2025-01-10,171.0,True,Top 25%
+C00670,Karan Sethi,karan.sethi670@yahoo.com,Ahmedabad,Gujarat,Premium,2023-08-15,5,4,1,20514.33,5128.58,2024-08-13,2025-04-07,84.0,True,Top 25%
+C00856,Vivaan Mehta,vivaan.mehta856@hotmail.com,Jaipur,Rajasthan,Regular,2023-01-11,11,8,3,20423.67,2552.96,2024-01-31,2025-06-20,10.0,True,Top 25%
+C00498,Mehak Reddy,mehak.reddy498@yahoo.com,Chennai,Tamil Nadu,Regular,2023-06-13,11,8,2,20321.74,2540.22,2024-02-20,2025-02-18,132.0,True,Top 25%
+C01072,Divya Singh,divya.singh1072@hotmail.com,Pune,Maharashtra,Regular,2023-02-17,4,3,0,20247.38,6749.13,2024-03-10,2024-08-08,326.0,True,Top 25%
+C01028,Karan Gill,karan.gill1028@yahoo.com,Kolkata,West Bengal,Regular,2024-04-10,13,9,2,20171.96,2241.33,2024-09-08,2025-06-03,27.0,True,Top 25%
+C00107,Anjali Patel,anjali.patel107@outlook.com,Unknown,Telangana,New,2025-02-18,3,3,0,20157.27,6719.09,2025-03-28,2025-06-30,0.0,True,Top 25%
+C00883,Sahil Kaur,,Pune,Maharashtra,Regular,2023-09-23,7,6,1,20043.64,3340.61,2024-05-26,2025-02-22,128.0,True,Top 25%
+C00077,Rahul Iyer,rahul.iyer77@hotmail.com,Ludhiana,Punjab,New,2024-06-16,2,2,0,19967.72,9983.86,2024-11-14,2025-05-23,38.0,True,Top 25%
+C00089,Jaspreet Bansal,jaspreet.bansal89@hotmail.com,Unknown,Telangana,Premium,2023-06-01,7,5,2,19938.71,3987.74,2024-07-31,2025-05-23,38.0,True,Top 25%
+C01043,Divya Sethi,divya.sethi1043@rediffmail.com,Ahmedabad,Gujarat,Premium,2024-04-11,6,5,1,19889.42,3977.88,2024-04-14,2024-12-12,200.0,True,Top 25%
+C00266,Amit Gill,amit.gill266@rediffmail.com,Hyderabad,Telangana,Regular,2024-09-16,5,5,0,19808.33,3961.67,2024-10-05,2025-06-04,26.0,True,Top 25%
+C00474,Aditya Malhotra,aditya.malhotra474@yahoo.com,Unknown,Maharashtra,Regular,2024-10-02,1,1,0,19739.81,19739.81,2025-01-30,2025-01-30,151.0,False,Top 25%
+C00333,Ritu Reddy,ritu.reddy333@rediffmail.com,Pune,Maharashtra,Premium,2023-10-18,9,8,1,19677.36,2459.67,2024-01-03,2025-04-02,89.0,True,Top 25%
+C00276,Tanvi Khanna,tanvi.khanna276@rediffmail.com,Gurugram,Haryana,Regular,2024-11-08,7,5,1,19572.96,3914.59,2024-12-03,2025-05-08,53.0,True,Top 25%
+C00804,Mehak Sandhu,mehak.sandhu804@outlook.com,Mumbai,Maharashtra,Premium,2024-11-26,3,3,0,19357.92,6452.64,2025-02-22,2025-06-20,10.0,True,Top 25%
+C00748,Ritu Sandhu,ritu.sandhu748@rediffmail.com,Gurugram,Haryana,Premium,2024-06-04,6,4,1,19259.34,4814.84,2024-06-06,2025-06-20,10.0,True,Top 25%
+C00544,Tanvi Gupta,tanvi.gupta544@yahoo.com,Jaipur,Rajasthan,Regular,2024-06-27,5,5,0,19231.78,3846.36,2024-09-14,2025-05-26,35.0,True,Top 25%
+C00026,Manish Kapoor,manish.kapoor26@gmail.com,Unknown,Uttar Pradesh,Regular,2023-11-28,6,5,0,19231.07,3846.21,2024-04-24,2025-04-05,86.0,True,Top 25%
+C01029,Anjali Mehta,anjali.mehta1029@gmail.com,Lucknow,Uttar Pradesh,Premium,2023-04-27,7,7,0,19222.5,2746.07,2024-04-11,2025-04-28,63.0,True,Top 25%
+C00974,Anjali Malhotra,anjali.malhotra974@hotmail.com,Noida,Uttar Pradesh,New,2023-05-04,4,4,0,19186.76,4796.69,2024-10-05,2025-05-05,56.0,True,Top 25%
+C00798,Vivaan Khanna,vivaan.khanna798@rediffmail.com,Hyderabad,Telangana,Premium,2023-10-25,4,3,0,18987.73,6329.24,2024-03-08,2025-06-07,23.0,True,Top 25%
+C00704,Pooja Verma,pooja.verma704@outlook.com,Unknown,Karnataka,Premium,2024-07-01,8,7,1,18815.05,2687.86,2024-07-17,2025-05-09,52.0,True,Top 25%
+C00980,Riya Sethi,riya.sethi980@gmail.com,Lucknow,Uttar Pradesh,Regular,2024-02-13,7,5,0,18704.18,3740.84,2024-05-16,2025-03-19,103.0,True,Top 25%
+C00846,Deepak Khanna,deepak.khanna846@rediffmail.com,Bengaluru,Karnataka,Regular,2024-09-18,8,6,0,18689.24,3114.87,2024-11-11,2025-06-28,2.0,True,Top 25%
+C00316,Rohan Singh,rohan.singh316@outlook.com,Delhi,Delhi,New,2024-01-28,2,1,0,18677.66,18677.66,2024-03-12,2025-05-15,46.0,False,Top 25%
+C00338,Tanvi Sethi,tanvi.sethi338@yahoo.com,Mumbai,Maharashtra,Regular,2024-08-08,3,3,0,18484.62,6161.54,2024-10-12,2025-01-23,158.0,True,Top 25%
+C00287,Ritu Sharma,ritu.sharma287@gmail.com,Bengaluru,Karnataka,Regular,2024-05-29,5,4,0,18343.69,4585.92,2024-11-19,2025-06-29,1.0,True,Top 25%
+C01174,Aditya Patel,aditya.patel1174@outlook.com,Bengaluru,Karnataka,New,2025-05-05,9,7,2,18340.96,2620.14,2025-05-06,2025-06-30,0.0,True,Top 25%
+C01157,Riya Joshi,riya.joshi1157@hotmail.com,Bengaluru,Karnataka,Premium,2025-01-15,4,4,0,18336.29,4584.07,2025-01-19,2025-06-23,7.0,True,Top 25%
+C01073,Tanvi Nair,tanvi.nair1073@rediffmail.com,Ludhiana,Punjab,Premium,2023-11-16,6,5,0,18329.04,3665.81,2024-02-28,2025-05-29,32.0,True,Top 25%
+C00408,Vivaan Singh,vivaan.singh408@hotmail.com,Noida,Uttar Pradesh,Regular,2023-10-21,3,2,0,18265.86,9132.93,2024-08-10,2025-02-16,134.0,True,Top 25%
+C01060,Isha Sandhu,isha.sandhu1060@gmail.com,Unknown,Uttar Pradesh,Regular,2024-06-17,3,3,0,18136.79,6045.6,2024-08-07,2025-01-27,154.0,True,Top 25%
+C01010,Kavya Sandhu,kavya.sandhu1010@hotmail.com,Mumbai,Maharashtra,New,2025-04-21,2,2,0,18009.26,9004.63,2025-05-20,2025-06-21,9.0,True,Top 25%
+C00040,Rahul Khanna,rahul.khanna40@yahoo.com,Hyderabad,Telangana,Regular,2023-07-07,11,11,0,18008.75,1637.16,2024-01-31,2025-06-30,0.0,True,Top 25%
+C00986,Priya Mehta,priya.mehta986@rediffmail.com,Pune,Maharashtra,Regular,2025-04-02,4,4,0,17979.91,4494.98,2025-04-15,2025-06-15,15.0,True,Top 25%
+C00413,Isha Khanna,isha.khanna413@rediffmail.com,Bengaluru,Karnataka,Regular,2025-04-23,5,4,1,17966.16,4491.54,2025-04-24,2025-06-29,1.0,True,Top 25%
+C00045,Mehak Khanna,mehak.khanna45@hotmail.com,Jaipur,Rajasthan,Regular,2023-07-14,5,5,0,17869.21,3573.84,2024-06-05,2025-02-12,138.0,True,Top 25%
+C01170,Rohan Joshi,rohan.joshi1170@gmail.com,Jaipur,Rajasthan,Regular,2024-09-25,7,7,0,17853.42,2550.49,2024-10-11,2025-03-07,115.0,True,Top 25%
+C01098,Vivaan Singh,vivaan.singh1098@yahoo.com,Delhi,Delhi,New,2024-08-17,5,4,0,17842.53,4460.63,2024-08-23,2025-06-05,25.0,True,Top 25%
+C00138,Harpreet Verma,harpreet.verma138@yahoo.com,Amritsar,Punjab,New,2024-07-30,2,2,0,17780.5,8890.25,2024-11-20,2024-12-29,183.0,True,Top 25%
+C00872,Rahul Sethi,rahul.sethi872@yahoo.com,Unknown,Maharashtra,New,2024-11-30,4,4,0,17745.35,4436.34,2025-02-04,2025-04-30,61.0,True,Top 25%
+C00931,Karan Verma,karan.verma931@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2023-05-06,5,4,1,17512.17,4378.04,2024-07-01,2025-04-29,62.0,True,Top 25%
+C00968,Sahil Gupta,sahil.gupta968@gmail.com,Chandigarh,Chandigarh,Regular,2023-12-31,3,3,0,17406.22,5802.07,2024-06-30,2025-03-27,95.0,True,Top 25%
+C00194,Priya Gill,priya.gill194@rediffmail.com,Ludhiana,Punjab,Regular,2025-01-19,2,1,0,17264.84,17264.84,2025-04-22,2025-05-29,32.0,False,Top 25%
+C00201,Sahil Bansal,sahil.bansal201@outlook.com,Gurugram,Haryana,Regular,2024-11-22,3,3,0,17248.15,5749.38,2025-01-26,2025-05-31,30.0,True,Top 25%
+C00129,Pooja Sandhu,,Lucknow,Uttar Pradesh,Premium,2023-12-27,7,6,1,17151.37,2858.56,2024-08-18,2025-04-19,72.0,True,Top 25%
+C00504,Simran Chopra,simran.chopra504@hotmail.com,Kolkata,West Bengal,Regular,2024-02-06,3,3,0,17063.14,5687.71,2024-03-17,2024-08-14,320.0,True,Top 25%
+C01124,Sahil Mehta,sahil.mehta1124@gmail.com,Kolkata,West Bengal,Premium,2023-10-26,8,6,0,17048.92,2841.49,2024-01-14,2025-05-10,51.0,True,Top 25%
+C00751,Sneha Sandhu,sneha.sandhu751@yahoo.com,Kolkata,West Bengal,New,2024-02-12,3,3,0,16889.77,5629.92,2024-03-30,2025-03-30,92.0,True,Top 25%
+C00275,Rohan Gupta,rohan.gupta275@outlook.com,Chandigarh,Chandigarh,Regular,2025-03-18,6,6,0,16830.88,2805.15,2025-03-31,2025-06-26,4.0,True,Top 25%
+C00572,Ritu Chopra,ritu.chopra572@gmail.com,Mumbai,Maharashtra,Regular,2024-01-17,3,3,0,16739.99,5580.0,2024-07-08,2025-05-29,32.0,True,Top 25%
+C01113,Varun Gill,varun.gill1113@outlook.com,Bengaluru,Karnataka,Regular,2023-07-10,6,6,0,16730.52,2788.42,2024-01-17,2025-06-27,3.0,True,Top 25%
+C00928,Sneha Sharma,sneha.sharma928@yahoo.com,Chandigarh,Chandigarh,New,2025-02-28,4,4,0,16674.65,4168.66,2025-03-15,2025-06-26,4.0,True,Top 25%
+C00914,Simran Gupta,simran.gupta914@outlook.com,Pune,Maharashtra,Regular,2024-07-01,8,7,0,16672.99,2381.86,2024-08-07,2025-06-17,13.0,True,Top 25%
+C00377,Manish Iyer,manish.iyer377@gmail.com,Amritsar,Punjab,Regular,2025-01-28,2,2,0,16633.14,8316.57,2025-02-22,2025-03-10,112.0,True,Top 25%
+C00958,Sahil Mehta,sahil.mehta958@rediffmail.com,Chennai,Tamil Nadu,Regular,2025-02-03,4,3,1,16556.28,5518.76,2025-03-04,2025-06-03,27.0,True,Top 25%
+C00696,Kavya Joshi,kavya.joshi696@gmail.com,Bengaluru,Karnataka,Regular,2024-06-30,5,4,0,16503.25,4125.81,2024-08-12,2025-06-22,8.0,True,Top 25%
+C01027,Meera Khanna,meera.khanna1027@hotmail.com,Unknown,Punjab,Regular,2023-11-28,2,2,0,16496.26,8248.13,2024-02-26,2024-09-06,297.0,True,Top 25%
+C00921,Karan Gupta,karan.gupta921@gmail.com,Mumbai,Maharashtra,Premium,2024-04-11,7,6,1,16490.97,2748.5,2024-04-12,2025-06-12,18.0,True,Top 25%
+C00718,Vivaan Sharma,vivaan.sharma718@yahoo.com,Gurugram,Haryana,Regular,2024-10-24,4,3,0,16467.18,5489.06,2024-12-13,2025-06-25,5.0,True,Upper-mid
+C01039,Varun Patel,varun.patel1039@yahoo.com,Ludhiana,Punjab,Premium,2023-02-26,3,3,0,16442.73,5480.91,2024-02-18,2024-06-04,391.0,True,Upper-mid
+C00948,Rohan Bhatia,rohan.bhatia948@outlook.com,Mumbai,Maharashtra,Regular,2024-10-18,2,1,1,16401.29,16401.29,2025-02-26,2025-04-10,81.0,False,Upper-mid
+C00339,Harpreet Sharma,harpreet.sharma339@rediffmail.com,Hyderabad,Telangana,New,2024-10-19,4,3,1,16292.33,5430.78,2024-11-04,2025-04-19,72.0,True,Upper-mid
+C00532,Varun Patel,varun.patel532@outlook.com,Hyderabad,Telangana,Regular,2025-04-28,2,2,0,16279.85,8139.93,2025-06-05,2025-06-15,15.0,True,Upper-mid
+C01191,Arjun Singh,arjun.singh1191@yahoo.com,Noida,Uttar Pradesh,Regular,2024-03-31,4,2,2,16269.41,8134.71,2024-07-13,2025-03-17,105.0,True,Upper-mid
+C00971,Mehak Chopra,mehak.chopra971@hotmail.com,Ahmedabad,Gujarat,Premium,2024-05-14,3,2,0,16208.83,8104.42,2024-06-09,2025-06-29,1.0,True,Upper-mid
+C00591,Pooja Bansal,pooja.bansal591@gmail.com,Chennai,Tamil Nadu,Regular,2023-11-03,10,7,2,16190.69,2312.96,2024-02-20,2025-06-24,6.0,True,Upper-mid
+C00677,Priya Nair,priya.nair677@gmail.com,Jaipur,Rajasthan,Regular,2023-03-07,6,5,0,15972.36,3194.47,2024-01-26,2025-03-31,91.0,True,Upper-mid
+C01083,Tanvi Khanna,tanvi.khanna1083@hotmail.com,Chandigarh,Chandigarh,Regular,2023-05-15,3,2,0,15971.88,7985.94,2024-01-31,2025-03-22,100.0,True,Upper-mid
+C00070,Arjun Bansal,,Gurugram,Haryana,Regular,2024-04-26,5,5,0,15895.15,3179.03,2024-08-04,2025-06-01,29.0,True,Upper-mid
+C01042,Karan Mehta,karan.mehta1042@outlook.com,Jaipur,Rajasthan,Premium,2024-11-07,7,6,0,15889.07,2648.18,2024-12-07,2025-05-03,58.0,True,Upper-mid
+C00154,Sahil Sandhu,sahil.sandhu154@hotmail.com,Jaipur,Rajasthan,Regular,2024-04-26,4,4,0,15860.59,3965.15,2024-07-13,2025-04-16,75.0,True,Upper-mid
+C01019,Kavya Bansal,kavya.bansal1019@gmail.com,Ahmedabad,Gujarat,Premium,2025-01-22,4,3,0,15784.56,5261.52,2025-01-22,2025-04-28,63.0,True,Upper-mid
+C00127,Riya Gill,riya.gill127@gmail.com,Ahmedabad,Gujarat,Regular,2023-10-29,3,1,2,15778.64,15778.64,2024-03-17,2025-04-04,87.0,False,Upper-mid
+C00012,Pooja Malhotra,pooja.malhotra12@outlook.com,Delhi,Delhi,Premium,2024-11-30,4,3,1,15573.02,5191.01,2025-04-19,2025-06-16,14.0,True,Upper-mid
+C00870,Aarav Iyer,aarav.iyer870@outlook.com,Delhi,Delhi,Premium,2024-02-13,8,8,0,15421.4,1927.68,2024-02-21,2025-02-17,133.0,True,Upper-mid
+C00122,Isha Reddy,isha.reddy122@hotmail.com,Ahmedabad,Gujarat,Premium,2024-09-16,3,3,0,15370.74,5123.58,2024-10-17,2025-04-17,74.0,True,Upper-mid
+C00510,Karan Khanna,karan.khanna510@hotmail.com,Amritsar,Punjab,Regular,2023-05-24,3,3,0,15360.31,5120.1,2024-04-04,2024-12-14,198.0,True,Upper-mid
+C00220,Gurpreet Kapoor,gurpreet.kapoor220@hotmail.com,Mumbai,Maharashtra,Regular,2023-02-01,9,6,2,15234.65,2539.11,2024-03-25,2025-03-13,109.0,True,Upper-mid
+C00816,Pooja Verma,,Delhi,Delhi,Regular,2023-03-06,3,2,1,15199.87,7599.94,2024-01-17,2024-05-10,416.0,True,Upper-mid
+C00049,Deepak Reddy,deepak.reddy49@gmail.com,Bengaluru,Karnataka,Regular,2024-08-06,5,4,1,15176.48,3794.12,2025-01-28,2025-04-22,69.0,True,Upper-mid
+C00199,Sneha Khanna,sneha.khanna199@gmail.com,Pune,Maharashtra,Regular,2024-02-09,3,3,0,15090.9,5030.3,2024-10-18,2025-01-22,159.0,True,Upper-mid
+C00797,Neha Patel,neha.patel797@yahoo.com,Chandigarh,Chandigarh,Regular,2025-03-29,4,4,0,15025.34,3756.34,2025-04-10,2025-06-08,22.0,True,Upper-mid
+C00501,Isha Sethi,isha.sethi501@hotmail.com,Bengaluru,Karnataka,Regular,2024-12-22,1,1,0,15024.72,15024.72,2025-04-24,2025-04-24,67.0,False,Upper-mid
+C00370,Anjali Khanna,anjali.khanna370@outlook.com,Pune,Maharashtra,Regular,2024-05-10,5,4,1,15002.56,3750.64,2024-09-18,2025-05-24,37.0,True,Upper-mid
+C00369,Riya Kapoor,riya.kapoor369@outlook.com,Bengaluru,Karnataka,New,2024-04-15,5,4,0,14940.37,3735.09,2024-05-12,2025-05-22,39.0,True,Upper-mid
+C00060,Ritu Verma,ritu.verma60@hotmail.com,Chandigarh,Chandigarh,Regular,2023-10-11,8,7,0,14937.32,2133.9,2024-01-31,2025-06-09,21.0,True,Upper-mid
+C01101,Meera Chopra,meera.chopra1101@rediffmail.com,Mumbai,Maharashtra,Regular,2024-11-26,2,2,0,14924.38,7462.19,2024-11-28,2025-06-27,3.0,True,Upper-mid
+C00437,Mehak Gupta,mehak.gupta437@outlook.com,Ludhiana,Punjab,Regular,2024-08-21,6,5,1,14788.86,2957.77,2025-01-20,2025-05-14,47.0,True,Upper-mid
+C01032,Karan Chopra,karan.chopra1032@yahoo.com,Kolkata,West Bengal,Regular,2023-05-29,5,5,0,14758.1,2951.62,2024-03-22,2025-05-26,35.0,True,Upper-mid
+C00011,Arjun Bansal,arjun.bansal11@hotmail.com,Mumbai,Maharashtra,Regular,2025-05-04,4,3,1,14755.6,4918.53,2025-05-10,2025-06-15,15.0,True,Upper-mid
+C01182,Harpreet Iyer,harpreet.iyer1182@hotmail.com,Chennai,Tamil Nadu,New,2023-09-02,4,4,0,14749.16,3687.29,2024-02-10,2025-03-09,113.0,True,Upper-mid
+C01169,Manish Gupta,manish.gupta1169@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2023-03-15,4,4,0,14744.68,3686.17,2024-01-28,2025-06-22,8.0,True,Upper-mid
+C00810,Rahul Verma,rahul.verma810@outlook.com,Chennai,Tamil Nadu,Regular,2024-07-06,3,3,0,14654.47,4884.82,2024-08-07,2025-01-12,169.0,True,Upper-mid
+C00829,Karan Iyer,karan.iyer829@yahoo.com,Noida,Uttar Pradesh,Regular,2024-02-20,5,5,0,14550.37,2910.07,2024-07-28,2025-05-24,37.0,True,Upper-mid
+C00887,Sahil Reddy,sahil.reddy887@gmail.com,Gurugram,Haryana,Premium,2023-10-04,5,3,1,14451.79,4817.26,2024-08-20,2025-05-18,43.0,True,Upper-mid
+C00949,Arjun Kapoor,,Jaipur,Rajasthan,New,2025-05-05,2,2,0,14427.05,7213.53,2025-05-16,2025-05-23,38.0,True,Upper-mid
+C00823,Meera Gupta,meera.gupta823@yahoo.com,Hyderabad,Telangana,Regular,2023-03-20,2,2,0,14380.32,7190.16,2024-08-10,2025-04-13,78.0,True,Upper-mid
+C00445,Pooja Verma,pooja.verma445@rediffmail.com,Kolkata,West Bengal,Premium,2024-05-09,2,2,0,14379.76,7189.88,2024-09-06,2025-04-03,88.0,True,Upper-mid
+C00518,Arjun Reddy,arjun.reddy518@gmail.com,Mumbai,Maharashtra,Regular,2023-09-27,4,4,0,14336.52,3584.13,2024-03-06,2025-06-16,14.0,True,Upper-mid
+C00307,Kavya Bansal,kavya.bansal307@hotmail.com,Lucknow,Uttar Pradesh,Regular,2024-01-31,5,5,0,14284.16,2856.83,2024-03-15,2025-05-14,47.0,True,Upper-mid
+C00252,Pooja Singh,pooja.singh252@gmail.com,Bengaluru,Karnataka,Regular,2024-03-22,3,3,0,14264.87,4754.96,2024-08-09,2025-01-27,154.0,True,Upper-mid
+C00134,Jaspreet Khanna,jaspreet.khanna134@outlook.com,Amritsar,Punjab,Regular,2023-02-25,2,1,0,14142.58,14142.58,2024-06-12,2024-09-11,292.0,False,Upper-mid
+C01147,Neha Nair,neha.nair1147@gmail.com,Hyderabad,Telangana,New,2024-04-09,5,5,0,14107.5,2821.5,2024-04-18,2025-05-04,57.0,True,Upper-mid
+C00159,Vivaan Patel,,Chennai,Tamil Nadu,Regular,2025-02-13,2,1,1,14066.52,14066.52,2025-02-28,2025-04-09,82.0,False,Upper-mid
+C00478,Jaspreet Patel,jaspreet.patel478@outlook.com,Hyderabad,Telangana,New,2024-02-12,4,3,0,14020.2,4673.4,2024-03-20,2024-11-21,221.0,True,Upper-mid
+C00513,Kavya Joshi,kavya.joshi513@hotmail.com,Bengaluru,Karnataka,Regular,2023-06-21,2,2,0,13916.77,6958.39,2024-06-27,2025-01-31,150.0,True,Upper-mid
+C01058,Ritu Joshi,ritu.joshi1058@hotmail.com,Noida,Uttar Pradesh,Premium,2023-02-06,7,7,0,13817.57,1973.94,2024-06-12,2025-01-22,159.0,True,Upper-mid
+C00175,Aarav Gupta,aarav.gupta175@yahoo.com,Bengaluru,Karnataka,Premium,2024-04-25,7,6,1,13804.61,2300.77,2024-04-25,2025-05-28,33.0,True,Upper-mid
+C01090,Varun Kaur,varun.kaur1090@rediffmail.com,Pune,Maharashtra,Premium,2023-03-14,2,2,0,13716.76,6858.38,2024-10-23,2025-01-01,180.0,True,Upper-mid
+C00355,Anjali Khanna,,Pune,Maharashtra,Regular,2024-09-08,7,6,1,13708.23,2284.71,2024-09-17,2025-06-07,23.0,True,Upper-mid
+C00644,Amit Joshi,amit.joshi644@gmail.com,Mumbai,Maharashtra,Premium,2025-05-24,3,3,0,13687.84,4562.61,2025-06-19,2025-06-28,2.0,True,Upper-mid
+C00397,Rohan Joshi,rohan.joshi397@hotmail.com,Amritsar,Punjab,Regular,2024-09-12,3,2,1,13649.84,6824.92,2025-02-18,2025-06-10,20.0,True,Upper-mid
+C00920,Priya Khanna,priya.khanna920@outlook.com,Ahmedabad,Gujarat,New,2023-07-12,3,2,0,13636.96,6818.48,2024-04-15,2025-05-15,46.0,True,Upper-mid
+C00929,Amit Verma,amit.verma929@hotmail.com,Delhi,Delhi,Regular,2025-02-28,2,1,0,13630.14,13630.14,2025-04-20,2025-05-08,53.0,False,Upper-mid
+C00210,Sneha Iyer,sneha.iyer210@gmail.com,Delhi,Delhi,Regular,2025-04-23,1,1,0,13625.41,13625.41,2025-05-13,2025-05-13,48.0,False,Upper-mid
+C00776,Anjali Malhotra,anjali.malhotra776@yahoo.com,Mumbai,Maharashtra,Regular,2024-09-25,3,3,0,13601.22,4533.74,2024-09-26,2024-11-05,237.0,True,Upper-mid
+C01070,Varun Kapoor,varun.kapoor1070@yahoo.com,Jaipur,Rajasthan,Regular,2025-01-11,3,3,0,13594.7,4531.57,2025-03-02,2025-04-08,83.0,True,Upper-mid
+C01167,Aarav Verma,aarav.verma1167@gmail.com,Pune,Maharashtra,Premium,2025-03-17,2,2,0,13570.03,6785.02,2025-05-13,2025-06-13,17.0,True,Upper-mid
+C00589,Aditya Mehta,aditya.mehta589@outlook.com,Ahmedabad,Gujarat,Premium,2024-12-22,2,2,0,13541.6,6770.8,2024-12-27,2025-06-08,22.0,True,Upper-mid
+C00967,Aarav Iyer,aarav.iyer967@rediffmail.com,Noida,Uttar Pradesh,Regular,2024-07-23,3,3,0,13497.23,4499.08,2024-07-31,2025-02-08,142.0,True,Upper-mid
+C00885,Riya Sandhu,riya.sandhu885@hotmail.com,Delhi,Delhi,Regular,2025-02-09,3,3,0,13484.99,4495.0,2025-02-23,2025-06-16,14.0,True,Upper-mid
+C00667,Arjun Sharma,arjun.sharma667@outlook.com,Delhi,Delhi,Regular,2024-08-31,3,3,0,13464.88,4488.29,2024-09-10,2025-01-16,165.0,True,Upper-mid
+C01089,Tanvi Malhotra,tanvi.malhotra1089@rediffmail.com,Unknown,West Bengal,Regular,2024-06-04,1,1,0,13391.48,13391.48,2025-02-07,2025-02-07,143.0,False,Upper-mid
+C00753,Meera Kapoor,meera.kapoor753@rediffmail.com,Mumbai,Maharashtra,Premium,2023-11-18,7,6,0,13375.12,2229.19,2024-02-02,2025-06-30,0.0,True,Upper-mid
+C00700,Aditya Verma,,Mumbai,Maharashtra,Regular,2025-01-15,6,5,1,13345.72,2669.14,2025-01-17,2025-05-30,31.0,True,Upper-mid
+C00999,Priya Chopra,priya.chopra999@hotmail.com,Hyderabad,Telangana,Regular,2023-06-10,6,4,2,13302.17,3325.54,2024-01-16,2025-03-22,100.0,True,Upper-mid
+C00111,Riya Kaur,riya.kaur111@yahoo.com,Kolkata,West Bengal,Regular,2024-12-17,7,6,1,13253.4,2208.9,2025-01-11,2025-06-02,28.0,True,Upper-mid
+C00053,Anjali Singh,anjali.singh53@hotmail.com,Ludhiana,Punjab,New,2024-07-30,6,5,0,13240.38,2648.08,2024-08-16,2025-06-30,0.0,True,Upper-mid
+C00938,Nikhil Kaur,nikhil.kaur938@hotmail.com,Amritsar,Punjab,New,2023-11-21,5,5,0,13237.18,2647.44,2024-07-15,2025-03-07,115.0,True,Upper-mid
+C00422,Harpreet Sandhu,harpreet.sandhu422@hotmail.com,Chennai,Tamil Nadu,New,2023-12-19,3,2,0,13235.17,6617.59,2024-06-20,2024-10-15,258.0,True,Upper-mid
+C00515,Karan Gill,karan.gill515@hotmail.com,Kolkata,West Bengal,Regular,2024-06-07,3,2,1,13228.5,6614.25,2024-10-22,2025-02-25,125.0,True,Upper-mid
+C00805,Meera Joshi,meera.joshi805@hotmail.com,Hyderabad,Telangana,Regular,2025-03-04,12,8,2,13201.66,1650.21,2025-03-16,2025-06-24,6.0,True,Upper-mid
+C00116,Arjun Sethi,arjun.sethi116@gmail.com,Ahmedabad,Gujarat,Regular,2024-06-29,4,4,0,13174.15,3293.54,2024-07-23,2024-11-13,229.0,True,Upper-mid
+C00263,Manish Verma,manish.verma263@rediffmail.com,Hyderabad,Telangana,Regular,2023-07-12,4,2,2,13160.11,6580.06,2024-06-24,2025-06-24,6.0,True,Upper-mid
+C00744,Deepak Bansal,deepak.bansal744@hotmail.com,Delhi,Delhi,Regular,2025-03-11,4,4,0,13049.77,3262.44,2025-05-05,2025-06-09,21.0,True,Upper-mid
+C01092,Manish Mehta,manish.mehta1092@hotmail.com,Hyderabad,Telangana,Regular,2023-12-15,3,3,0,13001.63,4333.88,2024-03-22,2025-02-12,138.0,True,Upper-mid
+C00292,Rohan Khanna,rohan.khanna292@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2024-03-09,3,3,0,12991.47,4330.49,2024-04-23,2024-12-28,184.0,True,Upper-mid
+C00537,Deepak Iyer,deepak.iyer537@outlook.com,Chandigarh,Chandigarh,Regular,2023-03-26,3,3,0,12981.31,4327.1,2024-07-13,2025-02-26,124.0,True,Upper-mid
+C00834,Sneha Bansal,sneha.bansal834@gmail.com,Amritsar,Punjab,Regular,2023-07-27,3,2,0,12969.59,6484.8,2024-06-05,2025-03-02,120.0,True,Upper-mid
+C01125,Divya Sharma,divya.sharma1125@hotmail.com,Mumbai,Maharashtra,Regular,2023-05-10,6,6,0,12935.11,2155.85,2024-05-06,2025-03-09,113.0,True,Upper-mid
+C00391,Aditya Bansal,,Jaipur,Rajasthan,Regular,2023-05-24,9,8,0,12884.28,1610.54,2024-01-02,2025-06-03,27.0,True,Upper-mid
+C00394,Harpreet Malhotra,harpreet.malhotra394@yahoo.com,Lucknow,Uttar Pradesh,Regular,2024-11-14,1,1,0,12863.76,12863.76,2024-11-15,2024-11-15,227.0,False,Upper-mid
+C00611,Sahil Sethi,sahil.sethi611@rediffmail.com,Amritsar,Punjab,New,2025-05-06,10,10,0,12779.13,1277.91,2025-05-06,2025-06-30,0.0,True,Upper-mid
+C00580,Mehak Nair,mehak.nair580@yahoo.com,Unknown,Chandigarh,Regular,2023-09-01,4,4,0,12707.01,3176.75,2024-01-20,2024-11-07,235.0,True,Upper-mid
+C00473,Aditya Mehta,aditya.mehta473@outlook.com,Bengaluru,Karnataka,Regular,2023-11-03,6,6,0,12701.28,2116.88,2024-03-04,2025-06-23,7.0,True,Upper-mid
+C01085,Tanvi Gill,tanvi.gill1085@yahoo.com,Hyderabad,Telangana,New,2023-05-28,6,5,1,12652.41,2530.48,2024-05-01,2025-06-17,13.0,True,Upper-mid
+C00605,Sneha Iyer,sneha.iyer605@gmail.com,Amritsar,Punjab,Regular,2024-09-03,2,2,0,12574.54,6287.27,2024-12-06,2025-02-08,142.0,True,Upper-mid
+C00183,Karan Mehta,karan.mehta183@rediffmail.com,Chandigarh,Chandigarh,Premium,2024-01-27,7,7,0,12513.96,1787.71,2024-08-04,2025-03-11,111.0,True,Upper-mid
+C01119,Gurpreet Singh,gurpreet.singh1119@rediffmail.com,Jaipur,Rajasthan,Regular,2024-08-16,6,5,0,12507.39,2501.48,2024-09-17,2025-05-03,58.0,True,Upper-mid
+C00695,Nikhil Singh,,Amritsar,Punjab,Regular,2024-10-10,8,6,2,12490.57,2081.76,2024-10-10,2025-06-04,26.0,True,Upper-mid
+C00386,Arjun Chopra,arjun.chopra386@hotmail.com,Mumbai,Maharashtra,Regular,2024-07-10,5,5,0,12461.01,2492.2,2024-07-24,2025-06-22,8.0,True,Upper-mid
+C01162,Rahul Mehta,rahul.mehta1162@gmail.com,Chennai,Tamil Nadu,Regular,2024-11-07,4,4,0,12358.33,3089.58,2025-02-13,2025-06-29,1.0,True,Upper-mid
+C00725,Aarav Gupta,aarav.gupta725@hotmail.com,Hyderabad,Telangana,Regular,2024-02-26,15,11,3,12339.46,1121.77,2024-03-05,2025-04-07,84.0,True,Upper-mid
+C01152,Manish Sandhu,manish.sandhu1152@rediffmail.com,Delhi,Delhi,New,2023-04-19,4,3,0,12303.0,4101.0,2024-02-21,2024-11-12,230.0,True,Upper-mid
+C00357,Riya Kapoor,riya.kapoor357@yahoo.com,Hyderabad,Telangana,Regular,2024-06-11,6,4,1,12291.98,3073.0,2024-09-10,2025-06-16,14.0,True,Upper-mid
+C00972,Jaspreet Sethi,jaspreet.sethi972@gmail.com,Unknown,Haryana,Regular,2024-10-19,9,6,2,12186.17,2031.03,2024-11-08,2025-06-04,26.0,True,Upper-mid
+C00854,Aditya Iyer,aditya.iyer854@outlook.com,Delhi,Delhi,Regular,2024-09-15,3,3,0,12177.76,4059.25,2024-11-23,2025-06-14,16.0,True,Upper-mid
+C01102,Ritu Sandhu,ritu.sandhu1102@outlook.com,Lucknow,Uttar Pradesh,Regular,2024-08-19,6,4,1,12172.9,3043.23,2024-08-26,2025-05-27,34.0,True,Upper-mid
+C00131,Arjun Khanna,arjun.khanna131@yahoo.com,Ahmedabad,Gujarat,Premium,2023-08-10,6,6,0,12001.14,2000.19,2024-02-28,2025-04-25,66.0,True,Upper-mid
+C00466,Rohan Bansal,rohan.bansal466@outlook.com,Pune,Maharashtra,Regular,2023-04-04,2,2,0,11958.9,5979.45,2024-06-12,2024-10-26,247.0,True,Upper-mid
+C01175,Gurpreet Bansal,gurpreet.bansal1175@gmail.com,Pune,Maharashtra,Regular,2024-08-12,5,5,0,11927.45,2385.49,2024-10-24,2025-05-26,35.0,True,Upper-mid
+C00284,Pooja Khanna,pooja.khanna284@gmail.com,Noida,Uttar Pradesh,Regular,2025-05-16,3,3,0,11914.29,3971.43,2025-05-16,2025-06-21,9.0,True,Upper-mid
+C00555,Tanvi Singh,,Ludhiana,Punjab,Regular,2023-01-15,8,7,1,11913.63,1701.95,2024-03-11,2025-02-25,125.0,True,Upper-mid
+C00764,Priya Verma,priya.verma764@hotmail.com,Noida,Uttar Pradesh,New,2024-03-02,4,4,0,11898.07,2974.52,2024-07-22,2025-01-27,154.0,True,Upper-mid
+C00793,Gurpreet Malhotra,gurpreet.malhotra793@rediffmail.com,Ludhiana,Punjab,Regular,2024-07-22,3,2,1,11889.37,5944.69,2024-10-22,2025-06-25,5.0,True,Upper-mid
+C00716,Vivaan Kaur,vivaan.kaur716@yahoo.com,Gurugram,Haryana,New,2023-02-10,16,12,2,11860.65,988.39,2024-02-02,2025-04-23,68.0,True,Upper-mid
+C00517,Tanvi Verma,,Ahmedabad,Gujarat,New,2023-08-12,1,1,0,11833.98,11833.98,2024-07-13,2024-07-13,352.0,False,Upper-mid
+C01018,Isha Bhatia,isha.bhatia1018@outlook.com,Hyderabad,Telangana,New,2024-04-13,2,1,0,11833.98,11833.98,2025-01-01,2025-05-28,33.0,False,Upper-mid
+C01016,Vivaan Sandhu,vivaan.sandhu1016@gmail.com,Ahmedabad,Gujarat,New,2023-10-04,3,2,1,11833.86,5916.93,2024-10-20,2025-05-21,40.0,True,Upper-mid
+C00269,Priya Iyer,priya.iyer269@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2023-06-03,1,1,0,11823.66,11823.66,2024-12-11,2024-12-11,201.0,False,Upper-mid
+C01003,Aditya Bansal,aditya.bansal1003@rediffmail.com,Chennai,Tamil Nadu,Premium,2024-10-02,1,1,0,11798.68,11798.68,2025-03-06,2025-03-06,116.0,False,Upper-mid
+C00608,Varun Verma,varun.verma608@yahoo.com,Ahmedabad,Gujarat,New,2025-05-16,4,4,0,11766.19,2941.55,2025-05-22,2025-06-12,18.0,True,Upper-mid
+C00785,Isha Chopra,,Ludhiana,Punjab,Regular,2023-02-25,11,8,2,11647.44,1455.93,2024-01-15,2025-06-29,1.0,True,Upper-mid
+C00184,Amit Joshi,amit.joshi184@rediffmail.com,Noida,Uttar Pradesh,Regular,2023-08-26,6,4,1,11644.84,2911.21,2024-01-09,2025-05-04,57.0,True,Upper-mid
+C00484,Neha Gupta,neha.gupta484@hotmail.com,Lucknow,Uttar Pradesh,Regular,2024-01-22,6,5,1,11579.6,2315.92,2024-03-25,2024-11-24,218.0,True,Upper-mid
+C01011,Ritu Iyer,ritu.iyer1011@yahoo.com,Amritsar,Punjab,Regular,2023-05-15,1,1,0,11577.38,11577.38,2025-03-05,2025-03-05,117.0,False,Upper-mid
+C01109,Gurpreet Gupta,gurpreet.gupta1109@gmail.com,Amritsar,Punjab,Regular,2024-10-25,1,1,0,11577.38,11577.38,2024-11-13,2024-11-13,229.0,False,Upper-mid
+C00168,Mehak Nair,mehak.nair168@rediffmail.com,Gurugram,Haryana,Regular,2024-11-06,4,3,1,11528.24,3842.75,2024-12-06,2025-05-30,31.0,True,Upper-mid
+C00022,Manish Sharma,,Jaipur,Rajasthan,Premium,2024-07-03,4,4,0,11417.37,2854.34,2024-12-15,2025-06-05,25.0,True,Upper-mid
+C00241,Tanvi Bhatia,tanvi.bhatia241@gmail.com,Ludhiana,Punjab,Premium,2024-03-29,3,2,0,11415.72,5707.86,2025-02-28,2025-06-25,5.0,True,Upper-mid
+C00524,Deepak Kapoor,deepak.kapoor524@gmail.com,Noida,Uttar Pradesh,Premium,2025-02-07,3,3,0,11376.57,3792.19,2025-04-15,2025-06-15,15.0,True,Upper-mid
+C01161,Anjali Singh,anjali.singh1161@hotmail.com,Gurugram,Haryana,Regular,2025-02-23,1,1,0,11329.2,11329.2,2025-05-23,2025-05-23,38.0,False,Upper-mid
+C00235,Varun Bhatia,varun.bhatia235@rediffmail.com,Kolkata,West Bengal,New,2024-09-15,5,4,1,11209.47,2802.37,2024-12-24,2025-04-25,66.0,True,Upper-mid
+C00570,Aarav Reddy,aarav.reddy570@hotmail.com,Ludhiana,Punjab,New,2024-01-28,5,2,0,11205.75,5602.88,2024-06-26,2025-05-10,51.0,True,Upper-mid
+C00048,Vivaan Kapoor,,Chandigarh,Chandigarh,Regular,2024-09-01,4,3,0,11140.1,3713.37,2024-10-12,2025-04-21,70.0,True,Upper-mid
+C01079,Manish Gill,,Ludhiana,Punjab,New,2024-04-27,9,8,0,11048.11,1381.01,2024-05-26,2025-06-11,19.0,True,Upper-mid
+C00842,Amit Singh,,Mumbai,Maharashtra,Regular,2024-07-10,1,1,0,10991.12,10991.12,2024-07-10,2024-07-10,355.0,False,Upper-mid
+C01166,Harpreet Nair,harpreet.nair1166@rediffmail.com,Hyderabad,Telangana,Regular,2025-04-11,5,3,1,10975.8,3658.6,2025-04-30,2025-06-04,26.0,True,Upper-mid
+C00957,Amit Khanna,amit.khanna957@yahoo.com,Bengaluru,Karnataka,Premium,2024-06-22,1,1,0,10966.56,10966.56,2025-03-11,2025-03-11,111.0,False,Upper-mid
+C00314,Aditya Bansal,aditya.bansal314@rediffmail.com,Pune,Maharashtra,Premium,2025-02-06,9,7,1,10956.84,1565.26,2025-02-15,2025-06-25,5.0,True,Upper-mid
+C00021,Aditya Bansal,aditya.bansal21@rediffmail.com,Bengaluru,Karnataka,Regular,2024-06-25,2,1,1,10934.2,10934.2,2024-08-31,2025-06-20,10.0,False,Upper-mid
+C00760,Tanvi Mehta,tanvi.mehta760@outlook.com,Mumbai,Maharashtra,Regular,2025-05-09,9,9,0,10896.1,1210.68,2025-05-11,2025-06-26,4.0,True,Upper-mid
+C00351,Rohan Iyer,rohan.iyer351@outlook.com,Lucknow,Uttar Pradesh,Regular,2024-02-17,3,2,0,10843.37,5421.69,2024-03-11,2024-06-06,389.0,True,Upper-mid
+C00554,Sahil Sandhu,sahil.sandhu554@rediffmail.com,Pune,Maharashtra,Premium,2023-06-26,4,3,1,10755.52,3585.17,2024-01-03,2025-03-23,99.0,True,Upper-mid
+C00543,Nikhil Kaur,nikhil.kaur543@outlook.com,Chandigarh,Chandigarh,Regular,2023-11-03,4,4,0,10746.97,2686.74,2024-01-22,2024-11-15,227.0,True,Upper-mid
+C00243,Arjun Malhotra,arjun.malhotra243@gmail.com,Bengaluru,Karnataka,Premium,2024-11-25,7,6,0,10727.42,1787.9,2024-11-30,2025-06-08,22.0,True,Upper-mid
+C00969,Neha Malhotra,neha.malhotra969@rediffmail.com,Noida,Uttar Pradesh,Regular,2023-08-27,3,2,1,10721.62,5360.81,2024-01-04,2024-08-22,312.0,True,Upper-mid
+C00376,Mehak Joshi,mehak.joshi376@yahoo.com,Delhi,Delhi,Regular,2024-07-05,5,5,0,10717.06,2143.41,2024-08-01,2025-03-21,101.0,True,Upper-mid
+C01144,Vivaan Bhatia,vivaan.bhatia1144@yahoo.com,Jaipur,Rajasthan,Regular,2024-10-15,8,6,2,10677.65,1779.61,2024-11-01,2025-05-27,34.0,True,Upper-mid
+C00388,Arjun Chopra,arjun.chopra388@hotmail.com,Amritsar,Punjab,Premium,2023-09-21,2,2,0,10641.3,5320.65,2024-10-13,2025-02-12,138.0,True,Upper-mid
+C01064,Divya Kaur,divya.kaur1064@outlook.com,Gurugram,Haryana,Regular,2025-05-28,3,2,1,10620.32,5310.16,2025-06-09,2025-06-14,16.0,True,Upper-mid
+C01024,Meera Nair,meera.nair1024@outlook.com,Ahmedabad,Gujarat,Regular,2023-06-20,2,2,0,10596.73,5298.37,2024-02-18,2025-03-28,94.0,True,Upper-mid
+C01173,Varun Kaur,varun.kaur1173@hotmail.com,Chandigarh,Chandigarh,Premium,2025-03-29,5,2,0,10544.95,5272.48,2025-04-14,2025-06-28,2.0,True,Upper-mid
+C00720,Varun Chopra,varun.chopra720@gmail.com,Amritsar,Punjab,New,2024-02-14,6,5,0,10542.27,2108.45,2024-07-02,2025-06-25,5.0,True,Upper-mid
+C00126,Kavya Joshi,kavya.joshi126@yahoo.com,Chennai,Tamil Nadu,Premium,2024-05-02,6,4,1,10430.0,2607.5,2024-05-28,2025-05-27,34.0,True,Upper-mid
+C00434,Manish Malhotra,manish.malhotra434@outlook.com,Mumbai,Maharashtra,New,2024-06-09,9,8,1,10404.03,1300.5,2024-06-19,2025-02-25,125.0,True,Upper-mid
+C00272,Nikhil Chopra,,Gurugram,Haryana,Premium,2024-12-20,6,5,1,10335.64,2067.13,2025-01-04,2025-05-30,31.0,True,Upper-mid
+C00705,Divya Verma,divya.verma705@gmail.com,Jaipur,Rajasthan,Regular,2025-05-06,3,2,1,10331.35,5165.68,2025-05-23,2025-06-24,6.0,True,Upper-mid
+C00837,Manish Kapoor,manish.kapoor837@gmail.com,Ahmedabad,Gujarat,Premium,2024-05-08,2,2,0,10329.93,5164.97,2024-07-07,2024-12-17,195.0,True,Upper-mid
+C00105,Divya Khanna,divya.khanna105@hotmail.com,Ludhiana,Punjab,Premium,2024-07-31,6,6,0,10269.43,1711.57,2024-09-07,2025-03-04,118.0,True,Upper-mid
+C00890,Meera Kapoor,meera.kapoor890@outlook.com,Chennai,Tamil Nadu,Regular,2024-05-13,2,2,0,10250.22,5125.11,2024-05-24,2024-05-31,395.0,True,Upper-mid
+C00743,Kavya Kaur,kavya.kaur743@rediffmail.com,Mumbai,Maharashtra,Regular,2023-07-12,5,5,0,10244.65,2048.93,2024-10-23,2025-06-15,15.0,True,Upper-mid
+C00708,Gurpreet Kapoor,gurpreet.kapoor708@rediffmail.com,Mumbai,Maharashtra,Regular,2024-12-18,3,3,0,10234.94,3411.65,2025-01-20,2025-03-09,113.0,True,Upper-mid
+C00690,Simran Kaur,simran.kaur690@hotmail.com,Gurugram,Haryana,Regular,2023-11-02,3,2,1,10225.66,5112.83,2024-01-27,2025-01-19,162.0,True,Upper-mid
+C00342,Divya Gupta,divya.gupta342@outlook.com,Pune,Maharashtra,Regular,2025-05-31,3,2,1,10158.4,5079.2,2025-06-03,2025-06-28,2.0,True,Upper-mid
+C01176,Anjali Patel,anjali.patel1176@gmail.com,Ahmedabad,Gujarat,Regular,2023-06-27,2,2,0,10133.01,5066.51,2024-01-15,2025-04-27,64.0,True,Upper-mid
+C00395,Priya Mehta,,Bengaluru,Karnataka,Premium,2024-12-21,4,4,0,10123.25,2530.81,2025-01-25,2025-06-20,10.0,True,Upper-mid
+C00379,Arjun Sandhu,arjun.sandhu379@hotmail.com,Pune,Maharashtra,Premium,2024-11-28,10,7,3,10103.05,1443.29,2024-12-07,2025-06-10,20.0,True,Upper-mid
+C00428,Aditya Khanna,aditya.khanna428@yahoo.com,Lucknow,Uttar Pradesh,Regular,2023-10-02,3,3,0,10057.79,3352.6,2024-08-23,2024-09-07,296.0,True,Upper-mid
+C00602,Sneha Gupta,sneha.gupta602@yahoo.com,Bengaluru,Karnataka,Regular,2025-03-27,5,5,0,10008.14,2001.63,2025-04-03,2025-05-16,45.0,True,Upper-mid
+C00071,Varun Gill,,Pune,Maharashtra,New,2025-03-25,6,4,2,9963.18,2490.8,2025-04-21,2025-06-15,15.0,True,Upper-mid
+C00279,Pooja Reddy,pooja.reddy279@rediffmail.com,Hyderabad,Telangana,Premium,2025-02-09,6,4,1,9955.9,2488.98,2025-02-17,2025-06-22,8.0,True,Upper-mid
+C00937,Anjali Verma,anjali.verma937@outlook.com,Ludhiana,Punjab,Premium,2023-06-07,6,3,2,9931.29,3310.43,2024-02-13,2025-04-26,65.0,True,Upper-mid
+C00433,Sneha Reddy,sneha.reddy433@outlook.com,Chennai,Tamil Nadu,Regular,2023-10-17,3,3,0,9917.81,3305.94,2024-09-19,2025-05-20,41.0,True,Upper-mid
+C00016,Ritu Sethi,ritu.sethi16@outlook.com,Noida,Uttar Pradesh,Regular,2024-11-02,3,3,0,9885.81,3295.27,2024-12-15,2025-05-13,48.0,True,Upper-mid
+C00188,Sneha Joshi,sneha.joshi188@yahoo.com,Chandigarh,Chandigarh,Regular,2024-08-08,3,3,0,9867.08,3289.03,2024-11-15,2025-05-03,58.0,True,Upper-mid
+C00609,Sneha Malhotra,sneha.malhotra609@yahoo.com,Noida,Uttar Pradesh,Regular,2023-08-31,3,3,0,9852.73,3284.24,2024-02-25,2025-03-31,91.0,True,Upper-mid
+C00553,Simran Sharma,simran.sharma553@outlook.com,Pune,Maharashtra,New,2024-02-01,4,4,0,9829.27,2457.32,2024-03-20,2024-08-04,330.0,True,Upper-mid
+C00607,Amit Mehta,amit.mehta607@yahoo.com,Chandigarh,Chandigarh,Regular,2023-09-04,5,5,0,9784.94,1956.99,2024-03-04,2024-07-03,362.0,True,Upper-mid
+C00415,Vivaan Sandhu,vivaan.sandhu415@gmail.com,Kolkata,West Bengal,Regular,2023-07-31,4,1,2,9769.02,9769.02,2024-03-28,2025-06-27,3.0,False,Upper-mid
+C00186,Priya Khanna,priya.khanna186@gmail.com,Amritsar,Punjab,New,2023-12-20,3,2,0,9768.04,4884.02,2024-04-15,2025-04-08,83.0,True,Upper-mid
+C01045,Varun Singh,varun.singh1045@hotmail.com,Ahmedabad,Gujarat,Regular,2024-07-17,4,4,0,9766.06,2441.52,2024-12-16,2025-06-06,24.0,True,Upper-mid
+C00876,Gurpreet Joshi,gurpreet.joshi876@gmail.com,Kolkata,West Bengal,Regular,2025-05-27,5,5,0,9761.7,1952.34,2025-05-31,2025-06-16,14.0,True,Upper-mid
+C01128,Mehak Gupta,mehak.gupta1128@hotmail.com,Jaipur,Rajasthan,Regular,2025-04-07,2,2,0,9755.76,4877.88,2025-05-29,2025-06-23,7.0,True,Upper-mid
+C00167,Nikhil Sandhu,nikhil.sandhu167@rediffmail.com,Pune,Maharashtra,Regular,2025-04-20,5,4,0,9665.6,2416.4,2025-05-10,2025-06-16,14.0,True,Upper-mid
+C00285,Arjun Nair,arjun.nair285@yahoo.com,Chandigarh,Chandigarh,New,2024-04-05,6,6,0,9626.4,1604.4,2024-04-30,2025-02-27,123.0,True,Upper-mid
+C01095,Riya Kaur,riya.kaur1095@rediffmail.com,Unknown,West Bengal,Regular,2023-11-30,7,6,1,9559.7,1593.28,2024-01-09,2024-10-07,266.0,True,Upper-mid
+C00747,Simran Gupta,simran.gupta747@gmail.com,Hyderabad,Telangana,Regular,2025-01-23,5,4,1,9536.08,2384.02,2025-03-01,2025-06-04,26.0,True,Upper-mid
+C00806,Manish Kaur,manish.kaur806@rediffmail.com,Amritsar,Punjab,Regular,2025-05-11,3,3,0,9531.04,3177.01,2025-05-11,2025-05-29,32.0,True,Upper-mid
+C00945,Tanvi Kapoor,tanvi.kapoor945@yahoo.com,Bengaluru,Karnataka,Premium,2023-01-20,4,4,0,9509.64,2377.41,2024-10-01,2025-02-02,148.0,True,Upper-mid
+C00600,Isha Gupta,isha.gupta600@rediffmail.com,Ludhiana,Punjab,Regular,2024-09-23,2,2,0,9478.6,4739.3,2025-03-27,2025-06-02,28.0,True,Upper-mid
+C00067,Mehak Gupta,mehak.gupta67@yahoo.com,Noida,Uttar Pradesh,New,2023-06-16,6,4,0,9419.5,2354.88,2024-02-22,2025-04-08,83.0,True,Upper-mid
+C00671,Gurpreet Patel,gurpreet.patel671@hotmail.com,Mumbai,Maharashtra,New,2023-01-21,9,5,0,9380.47,1876.09,2024-03-24,2025-06-29,1.0,True,Upper-mid
+C00628,Gurpreet Reddy,gurpreet.reddy628@hotmail.com,Amritsar,Punjab,Premium,2025-03-29,4,3,0,9336.32,3112.11,2025-03-31,2025-05-24,37.0,True,Upper-mid
+C01023,Sneha Kapoor,,Ahmedabad,Gujarat,Regular,2023-10-26,6,6,0,9325.46,1554.24,2024-03-15,2025-06-16,14.0,True,Upper-mid
+C00475,Divya Patel,divya.patel475@gmail.com,Hyderabad,Telangana,Regular,2023-11-08,6,4,0,9303.53,2325.88,2024-05-13,2025-05-22,39.0,True,Upper-mid
+C00784,Varun Sandhu,varun.sandhu784@gmail.com,Jaipur,Rajasthan,Regular,2024-12-03,8,6,1,9286.25,1547.71,2024-12-16,2025-06-18,12.0,True,Upper-mid
+C00910,Jaspreet Khanna,,Amritsar,Punjab,Premium,2024-04-12,2,2,0,9264.18,4632.09,2024-06-14,2024-08-24,310.0,True,Upper-mid
+C00791,Sneha Bansal,sneha.bansal791@gmail.com,Gurugram,Haryana,Regular,2023-06-10,10,6,4,9177.84,1529.64,2024-01-31,2025-04-06,85.0,True,Upper-mid
+C00059,Rahul Chopra,rahul.chopra59@outlook.com,Delhi,Delhi,Regular,2024-05-15,3,2,1,9175.71,4587.86,2024-12-06,2024-12-15,197.0,True,Upper-mid
+C00224,Isha Kapoor,isha.kapoor224@hotmail.com,Kolkata,West Bengal,Premium,2025-03-23,3,3,0,9157.21,3052.4,2025-03-25,2025-05-09,52.0,True,Upper-mid
+C00768,Tanvi Patel,tanvi.patel768@hotmail.com,Mumbai,Maharashtra,Regular,2024-11-30,7,5,2,9099.65,1819.93,2024-12-07,2025-05-19,42.0,True,Upper-mid
+C00709,Varun Kaur,varun.kaur709@rediffmail.com,Chennai,Tamil Nadu,Regular,2023-10-17,3,3,0,9089.5,3029.83,2024-01-12,2025-04-04,87.0,True,Upper-mid
+C00390,Karan Bhatia,karan.bhatia390@hotmail.com,Gurugram,Haryana,Regular,2024-03-13,4,4,0,9088.79,2272.2,2024-07-20,2025-05-14,47.0,True,Upper-mid
+C01086,Divya Iyer,divya.iyer1086@outlook.com,Noida,Uttar Pradesh,Premium,2023-07-07,2,2,0,9042.8,4521.4,2024-02-07,2025-01-09,172.0,True,Upper-mid
+C00724,Sahil Gill,sahil.gill724@rediffmail.com,Amritsar,Punjab,Regular,2025-03-08,3,3,0,9036.81,3012.27,2025-04-02,2025-06-12,18.0,True,Upper-mid
+C00347,Tanvi Mehta,tanvi.mehta347@rediffmail.com,Hyderabad,Telangana,New,2024-05-25,3,3,0,9017.56,3005.85,2024-06-14,2025-06-07,23.0,True,Upper-mid
+C00032,Isha Kapoor,isha.kapoor32@gmail.com,Hyderabad,Telangana,Regular,2023-08-19,8,3,2,8989.59,2996.53,2024-01-16,2025-03-01,121.0,True,Upper-mid
+C00039,Arjun Verma,arjun.verma39@outlook.com,Bengaluru,Karnataka,Regular,2023-04-22,3,3,0,8988.37,2996.12,2024-01-31,2025-06-12,18.0,True,Upper-mid
+C00080,Gurpreet Sandhu,gurpreet.sandhu80@hotmail.com,Pune,Maharashtra,Regular,2023-10-30,1,1,0,8972.88,8972.88,2024-01-13,2024-01-13,534.0,False,Upper-mid
+C01122,Nikhil Nair,nikhil.nair1122@yahoo.com,Mumbai,Maharashtra,New,2024-12-12,4,4,0,8965.98,2241.5,2025-01-20,2025-06-14,16.0,True,Upper-mid
+C00850,Gurpreet Kaur,gurpreet.kaur850@yahoo.com,Lucknow,Uttar Pradesh,Premium,2025-03-12,2,2,0,8963.61,4481.81,2025-04-05,2025-04-14,77.0,True,Upper-mid
+C00547,Arjun Gupta,arjun.gupta547@gmail.com,Ahmedabad,Gujarat,Regular,2025-01-17,5,4,1,8945.16,2236.29,2025-01-25,2025-06-13,17.0,True,Upper-mid
+C00345,Vivaan Nair,vivaan.nair345@rediffmail.com,Bengaluru,Karnataka,New,2023-09-12,4,3,1,8933.99,2978.0,2024-02-07,2024-11-11,231.0,True,Upper-mid
+C01030,Harpreet Malhotra,harpreet.malhotra1030@rediffmail.com,Chandigarh,Chandigarh,Premium,2024-01-29,3,2,0,8931.93,4465.97,2024-01-29,2024-05-16,410.0,True,Upper-mid
+C00585,Nikhil Bansal,nikhil.bansal585@outlook.com,Lucknow,Uttar Pradesh,Regular,2024-04-08,2,2,0,8869.42,4434.71,2024-06-15,2024-12-28,184.0,True,Upper-mid
+C00218,Riya Gill,riya.gill218@outlook.com,Ahmedabad,Gujarat,Regular,2024-08-30,4,3,0,8813.95,2937.98,2024-09-10,2025-04-01,90.0,True,Upper-mid
+C00662,Deepak Malhotra,deepak.malhotra662@gmail.com,Gurugram,Haryana,Regular,2025-03-21,7,5,2,8813.14,1762.63,2025-03-31,2025-06-25,5.0,True,Upper-mid
+C00951,Sahil Bansal,sahil.bansal951@hotmail.com,Jaipur,Rajasthan,Premium,2024-09-30,8,8,0,8810.94,1101.37,2024-11-04,2025-06-20,10.0,True,Upper-mid
+C00242,Riya Bhatia,riya.bhatia242@hotmail.com,Hyderabad,Telangana,Premium,2023-08-09,3,3,0,8764.71,2921.57,2024-03-10,2025-03-22,100.0,True,Upper-mid
+C01149,Neha Verma,neha.verma1149@hotmail.com,Bengaluru,Karnataka,Regular,2023-03-03,4,4,0,8757.15,2189.29,2024-03-17,2025-05-13,48.0,True,Upper-mid
+C00584,Kavya Gupta,kavya.gupta584@outlook.com,Delhi,Delhi,Regular,2025-05-21,4,2,0,8752.95,4376.48,2025-05-23,2025-06-25,5.0,True,Upper-mid
+C00029,Manish Gupta,manish.gupta29@hotmail.com,Amritsar,Punjab,Regular,2023-06-19,3,2,1,8719.15,4359.58,2025-02-19,2025-05-04,57.0,True,Upper-mid
+C00886,Deepak Bansal,deepak.bansal886@hotmail.com,Mumbai,Maharashtra,Regular,2024-08-08,3,2,0,8684.5,4342.25,2024-11-23,2025-01-02,179.0,True,Upper-mid
+C00440,Tanvi Joshi,tanvi.joshi440@hotmail.com,Lucknow,Uttar Pradesh,Premium,2023-06-22,3,3,0,8615.63,2871.88,2024-01-11,2025-04-20,71.0,True,Upper-mid
+C00273,Mehak Kapoor,mehak.kapoor273@hotmail.com,Chandigarh,Chandigarh,Regular,2024-01-06,3,2,1,8597.69,4298.85,2024-05-15,2024-11-11,231.0,True,Upper-mid
+C00669,Meera Iyer,meera.iyer669@gmail.com,Lucknow,Uttar Pradesh,Regular,2023-01-29,2,2,0,8536.41,4268.21,2024-07-28,2024-08-13,321.0,True,Upper-mid
+C00641,Vivaan Gupta,vivaan.gupta641@gmail.com,Ahmedabad,Gujarat,Regular,2024-11-15,6,6,0,8535.36,1422.56,2025-01-17,2025-06-21,9.0,True,Upper-mid
+C01061,Mehak Chopra,mehak.chopra1061@rediffmail.com,Chennai,Tamil Nadu,Regular,2023-08-02,4,4,0,8500.19,2125.05,2024-04-16,2025-02-13,137.0,True,Upper-mid
+C00617,Pooja Bansal,pooja.bansal617@gmail.com,Kolkata,West Bengal,Regular,2023-11-06,2,2,0,8476.34,4238.17,2024-10-02,2024-12-11,201.0,True,Upper-mid
+C00064,Rohan Sandhu,rohan.sandhu64@gmail.com,Amritsar,Punjab,New,2024-01-09,5,4,1,8384.13,2096.03,2024-02-02,2025-02-27,123.0,True,Upper-mid
+C00348,Riya Sharma,riya.sharma348@hotmail.com,Chandigarh,Chandigarh,New,2024-04-13,5,4,0,8358.15,2089.54,2024-07-05,2025-06-02,28.0,True,Upper-mid
+C00923,Manish Sharma,manish.sharma923@gmail.com,Amritsar,Punjab,Regular,2023-10-03,10,8,1,8354.09,1044.26,2024-01-20,2025-06-02,28.0,True,Upper-mid
+C00997,Anjali Joshi,anjali.joshi997@rediffmail.com,Gurugram,Haryana,Regular,2023-04-01,2,2,0,8307.79,4153.9,2024-06-15,2024-12-22,190.0,True,Upper-mid
+C00229,Mehak Malhotra,mehak.malhotra229@yahoo.com,Ahmedabad,Gujarat,Regular,2023-03-03,10,7,2,8288.22,1184.03,2024-01-10,2024-07-15,350.0,True,Upper-mid
+C00862,Manish Sethi,manish.sethi862@outlook.com,Pune,Maharashtra,Regular,2023-10-11,2,2,0,8230.55,4115.28,2024-08-06,2025-03-27,95.0,True,Upper-mid
+C00202,Aarav Bhatia,aarav.bhatia202@rediffmail.com,Noida,Uttar Pradesh,Regular,2024-09-16,6,5,1,8174.54,1634.91,2024-11-21,2025-04-26,65.0,True,Upper-mid
+C01096,Varun Gill,varun.gill1096@outlook.com,Amritsar,Punjab,Regular,2023-03-13,4,4,0,8143.49,2035.87,2024-06-16,2025-02-23,127.0,True,Upper-mid
+C00672,Tanvi Sharma,tanvi.sharma672@yahoo.com,Hyderabad,Telangana,Premium,2023-06-27,5,2,2,8141.94,4070.97,2024-06-21,2025-06-15,15.0,True,Upper-mid
+C00306,Pooja Verma,pooja.verma306@outlook.com,Gurugram,Haryana,Premium,2023-05-08,4,4,0,8141.13,2035.28,2024-01-14,2024-10-08,265.0,True,Upper-mid
+C00983,Mehak Kapoor,mehak.kapoor983@yahoo.com,Delhi,Delhi,Premium,2023-09-30,2,2,0,8110.47,4055.24,2024-07-02,2025-05-16,45.0,True,Upper-mid
+C00404,Meera Kapoor,meera.kapoor404@gmail.com,Hyderabad,Telangana,Regular,2023-05-16,3,3,0,8107.02,2702.34,2024-02-12,2024-11-24,218.0,True,Upper-mid
+C00867,Anjali Gill,anjali.gill867@hotmail.com,Jaipur,Rajasthan,New,2024-08-23,2,1,0,8072.06,8072.06,2024-10-03,2025-03-30,92.0,False,Upper-mid
+C00731,Riya Joshi,,Gurugram,Haryana,Regular,2025-02-08,7,5,1,8063.97,1612.79,2025-02-09,2025-06-29,1.0,True,Upper-mid
+C00745,Anjali Kaur,anjali.kaur745@hotmail.com,Ahmedabad,Gujarat,Premium,2024-10-10,8,6,1,8040.74,1340.12,2024-10-11,2025-06-29,1.0,True,Upper-mid
+C00880,Vivaan Kapoor,vivaan.kapoor880@hotmail.com,Ahmedabad,Gujarat,Regular,2024-07-07,6,3,2,8033.6,2677.87,2024-10-19,2025-06-23,7.0,True,Upper-mid
+C00124,Nikhil Iyer,nikhil.iyer124@outlook.com,Pune,Maharashtra,Premium,2024-09-02,1,1,0,8027.56,8027.56,2024-12-12,2024-12-12,200.0,False,Upper-mid
+C01041,Priya Chopra,priya.chopra1041@gmail.com,Noida,Uttar Pradesh,Regular,2023-04-22,2,2,0,8021.99,4011.0,2024-07-16,2025-02-10,140.0,True,Upper-mid
+C00169,Rohan Gill,rohan.gill169@hotmail.com,Chennai,Tamil Nadu,Regular,2023-12-07,3,2,0,7977.8,3988.9,2024-04-22,2025-04-07,84.0,True,Upper-mid
+C00906,Meera Bansal,meera.bansal906@yahoo.com,Mumbai,Maharashtra,Regular,2025-01-25,7,6,1,7964.22,1327.37,2025-01-26,2025-06-06,24.0,True,Upper-mid
+C00253,Simran Singh,simran.singh253@outlook.com,Bengaluru,Karnataka,Regular,2023-12-14,9,9,0,7952.19,883.58,2024-01-05,2025-06-18,12.0,True,Upper-mid
+C00522,Nikhil Verma,nikhil.verma522@outlook.com,Kolkata,West Bengal,Regular,2023-10-15,1,1,0,7916.18,7916.18,2025-02-16,2025-02-16,134.0,False,Upper-mid
+C00009,Harpreet Bhatia,harpreet.bhatia9@outlook.com,Noida,Uttar Pradesh,Premium,2023-07-16,5,4,1,7908.61,1977.15,2024-11-13,2025-05-31,30.0,True,Upper-mid
+C00267,Pooja Nair,pooja.nair267@hotmail.com,Bengaluru,Karnataka,Premium,2023-12-13,1,1,0,7889.32,7889.32,2025-02-02,2025-02-02,148.0,False,Upper-mid
+C00409,Tanvi Gupta,tanvi.gupta409@hotmail.com,Ahmedabad,Gujarat,Regular,2024-01-27,2,1,1,7889.32,7889.32,2024-10-31,2024-11-28,214.0,False,Upper-mid
+C00557,Simran Sandhu,simran.sandhu557@hotmail.com,Bengaluru,Karnataka,Regular,2024-10-17,6,3,2,7882.76,2627.59,2024-10-23,2025-06-26,4.0,True,Upper-mid
+C01136,Ritu Gill,ritu.gill1136@outlook.com,Bengaluru,Karnataka,New,2024-11-30,6,6,0,7791.69,1298.62,2025-01-07,2025-06-28,2.0,True,Upper-mid
+C00317,Vivaan Bhatia,vivaan.bhatia317@hotmail.com,Amritsar,Punjab,Regular,2024-01-16,4,4,0,7763.33,1940.83,2024-10-11,2025-06-04,26.0,True,Upper-mid
+C00692,Meera Gill,meera.gill692@outlook.com,Amritsar,Punjab,Regular,2025-01-02,2,2,0,7737.98,3868.99,2025-04-13,2025-05-29,32.0,True,Upper-mid
+C00492,Gurpreet Sethi,gurpreet.sethi492@rediffmail.com,Lucknow,Uttar Pradesh,New,2023-12-20,3,2,1,7725.0,3862.5,2024-08-03,2025-03-28,94.0,True,Upper-mid
+C00735,Riya Sharma,riya.sharma735@hotmail.com,Chandigarh,Chandigarh,Regular,2023-02-06,4,3,1,7650.01,2550.0,2024-06-27,2025-01-14,167.0,True,Upper-mid
+C00922,Neha Bhatia,neha.bhatia922@yahoo.com,Hyderabad,Telangana,Regular,2023-01-20,1,1,0,7647.21,7647.21,2025-02-27,2025-02-27,123.0,False,Upper-mid
+C00456,Aditya Iyer,aditya.iyer456@rediffmail.com,Noida,Uttar Pradesh,Regular,2024-11-04,4,3,1,7628.94,2542.98,2024-12-24,2025-05-18,43.0,True,Upper-mid
+C00855,Sneha Bansal,sneha.bansal855@rediffmail.com,Kolkata,West Bengal,New,2024-12-29,3,2,1,7624.56,3812.28,2025-02-13,2025-06-29,1.0,True,Upper-mid
+C01138,Harpreet Iyer,harpreet.iyer1138@outlook.com,Pune,Maharashtra,Regular,2025-04-01,3,3,0,7621.22,2540.41,2025-04-16,2025-06-15,15.0,True,Upper-mid
+C00832,Nikhil Sethi,nikhil.sethi832@yahoo.com,Gurugram,Haryana,Regular,2024-11-06,4,3,1,7584.04,2528.01,2024-11-07,2025-05-19,42.0,True,Upper-mid
+C00362,Deepak Sharma,deepak.sharma362@hotmail.com,Kolkata,West Bengal,Premium,2024-11-02,3,3,0,7562.35,2520.78,2024-11-13,2025-02-20,130.0,True,Upper-mid
+C00761,Nikhil Nair,nikhil.nair761@rediffmail.com,Delhi,Delhi,Premium,2024-01-03,2,1,1,7545.74,7545.74,2024-03-11,2024-12-28,184.0,False,Upper-mid
+C00482,Jaspreet Patel,jaspreet.patel482@outlook.com,Hyderabad,Telangana,Regular,2024-12-10,3,3,0,7522.69,2507.56,2025-01-16,2025-03-12,110.0,True,Upper-mid
+C00694,Isha Iyer,isha.iyer694@yahoo.com,Delhi,Delhi,Regular,2025-02-21,5,5,0,7507.04,1501.41,2025-03-16,2025-06-15,15.0,True,Upper-mid
+C00516,Arjun Iyer,arjun.iyer516@rediffmail.com,Ahmedabad,Gujarat,Regular,2024-01-11,2,2,0,7496.06,3748.03,2024-11-21,2024-12-22,190.0,True,Lower-mid
+C00622,Ritu Bhatia,ritu.bhatia622@rediffmail.com,Delhi,Delhi,Regular,2024-05-23,2,1,0,7494.85,7494.85,2024-05-30,2025-04-10,81.0,False,Lower-mid
+C00824,Neha Patel,neha.patel824@yahoo.com,Amritsar,Punjab,Premium,2024-01-06,1,1,0,7494.85,7494.85,2024-04-08,2024-04-08,448.0,False,Lower-mid
+C00970,Priya Singh,priya.singh970@hotmail.com,Kolkata,West Bengal,Premium,2023-08-11,1,1,0,7494.85,7494.85,2024-09-12,2024-09-12,291.0,False,Lower-mid
+C01195,Rohan Patel,rohan.patel1195@rediffmail.com,Noida,Uttar Pradesh,Regular,2023-07-02,2,1,0,7494.85,7494.85,2024-04-14,2025-03-05,117.0,False,Lower-mid
+C00632,Meera Sandhu,meera.sandhu632@gmail.com,Amritsar,Punjab,Regular,2023-12-06,3,3,0,7482.17,2494.06,2024-04-14,2025-06-22,8.0,True,Lower-mid
+C00278,Varun Bhatia,varun.bhatia278@yahoo.com,Ahmedabad,Gujarat,Regular,2024-03-24,3,3,0,7430.39,2476.8,2025-01-27,2025-05-30,31.0,True,Lower-mid
+C00209,Amit Malhotra,amit.malhotra209@outlook.com,Chandigarh,Chandigarh,Regular,2024-10-22,7,7,0,7413.99,1059.14,2024-11-04,2025-06-29,1.0,True,Lower-mid
+C00137,Deepak Joshi,deepak.joshi137@gmail.com,Chandigarh,Chandigarh,Regular,2024-05-18,3,3,0,7411.9,2470.63,2024-09-02,2025-03-07,115.0,True,Lower-mid
+C00476,Sneha Chopra,,Gurugram,Haryana,New,2025-04-03,2,2,0,7375.75,3687.88,2025-05-22,2025-06-23,7.0,True,Lower-mid
+C00540,Riya Singh,riya.singh540@rediffmail.com,Amritsar,Punjab,Premium,2024-06-15,4,3,1,7349.56,2449.85,2024-06-27,2025-03-21,101.0,True,Lower-mid
+C00693,Aditya Joshi,aditya.joshi693@yahoo.com,Pune,Maharashtra,Regular,2024-10-11,4,3,0,7346.74,2448.91,2024-12-21,2025-05-04,57.0,True,Lower-mid
+C00780,Ritu Kapoor,ritu.kapoor780@outlook.com,Gurugram,Haryana,Regular,2025-04-02,3,2,1,7329.38,3664.69,2025-04-15,2025-05-24,37.0,True,Lower-mid
+C00732,Amit Chopra,amit.chopra732@gmail.com,Mumbai,Maharashtra,Regular,2023-08-17,5,4,1,7308.38,1827.1,2024-02-25,2024-10-31,242.0,True,Lower-mid
+C00566,Simran Singh,simran.singh566@rediffmail.com,Mumbai,Maharashtra,Regular,2023-03-20,3,3,0,7293.36,2431.12,2024-01-16,2025-03-29,93.0,True,Lower-mid
+C00239,Sneha Sandhu,sneha.sandhu239@outlook.com,Hyderabad,Telangana,Regular,2024-01-14,2,2,0,7281.44,3640.72,2024-03-04,2025-06-05,25.0,True,Lower-mid
+C00110,Aarav Reddy,aarav.reddy110@gmail.com,Delhi,Delhi,Regular,2023-06-06,6,4,0,7281.2,1820.3,2024-05-10,2025-05-26,35.0,True,Lower-mid
+C00594,Tanvi Reddy,tanvi.reddy594@yahoo.com,Amritsar,Punjab,Regular,2024-02-15,4,2,2,7232.23,3616.12,2024-02-16,2025-04-12,79.0,True,Lower-mid
+C00904,Riya Khanna,riya.khanna904@gmail.com,Ludhiana,Punjab,Regular,2024-02-11,2,2,0,7109.96,3554.98,2024-07-25,2024-09-20,283.0,True,Lower-mid
+C00652,Sahil Sethi,sahil.sethi652@gmail.com,Kolkata,West Bengal,Regular,2023-04-19,2,1,0,7100.39,7100.39,2024-12-14,2024-12-24,188.0,False,Lower-mid
+C00795,Aditya Nair,aditya.nair795@outlook.com,Delhi,Delhi,New,2024-02-27,2,2,0,7067.39,3533.7,2024-05-29,2025-03-16,106.0,True,Lower-mid
+C00265,Varun Chopra,varun.chopra265@gmail.com,Lucknow,Uttar Pradesh,Regular,2024-10-23,2,2,0,7060.23,3530.12,2025-03-30,2025-06-08,22.0,True,Lower-mid
+C00769,Karan Kapoor,karan.kapoor769@hotmail.com,Chandigarh,Chandigarh,Regular,2024-03-14,2,2,0,7046.62,3523.31,2025-01-25,2025-06-24,6.0,True,Lower-mid
+C00588,Tanvi Patel,tanvi.patel588@outlook.com,Hyderabad,Telangana,New,2023-09-29,4,4,0,7035.82,1758.96,2024-02-05,2024-09-11,292.0,True,Lower-mid
+C00028,Sahil Singh,sahil.singh28@hotmail.com,Chandigarh,Chandigarh,New,2023-03-12,2,2,0,7032.49,3516.25,2024-09-15,2024-09-30,273.0,True,Lower-mid
+C00783,Rahul Patel,rahul.patel783@hotmail.com,Gurugram,Haryana,Regular,2023-04-17,7,7,0,6976.8,996.69,2024-02-25,2025-06-24,6.0,True,Lower-mid
+C00778,Divya Bhatia,divya.bhatia778@gmail.com,Delhi,Delhi,Regular,2023-11-25,12,8,2,6961.17,870.15,2024-02-26,2025-04-26,65.0,True,Lower-mid
+C00878,Meera Sethi,meera.sethi878@outlook.com,Gurugram,Haryana,New,2023-07-07,2,2,0,6949.91,3474.96,2024-01-17,2025-01-30,151.0,True,Lower-mid
+C00302,Tanvi Gill,tanvi.gill302@hotmail.com,Lucknow,Uttar Pradesh,Premium,2023-07-06,5,4,0,6934.43,1733.61,2024-04-24,2025-05-14,47.0,True,Lower-mid
+C00358,Ritu Bhatia,ritu.bhatia358@yahoo.com,Pune,Maharashtra,Premium,2024-09-23,1,1,0,6933.0,6933.0,2025-03-08,2025-03-08,114.0,False,Lower-mid
+C00563,Jaspreet Sharma,jaspreet.sharma563@hotmail.com,Amritsar,Punjab,Regular,2024-06-19,3,2,0,6922.79,3461.4,2024-10-27,2025-04-28,63.0,True,Lower-mid
+C00503,Anjali Patel,anjali.patel503@gmail.com,Hyderabad,Telangana,New,2024-11-17,7,5,2,6897.09,1379.42,2025-01-10,2025-06-29,1.0,True,Lower-mid
+C00079,Divya Chopra,divya.chopra79@gmail.com,Jaipur,Rajasthan,Regular,2023-11-04,3,3,0,6889.4,2296.47,2024-09-01,2024-12-26,186.0,True,Lower-mid
+C00187,Priya Sandhu,priya.sandhu187@outlook.com,Lucknow,Uttar Pradesh,Regular,2025-05-15,2,2,0,6847.7,3423.85,2025-05-20,2025-06-17,13.0,True,Lower-mid
+C00280,Isha Reddy,isha.reddy280@yahoo.com,Unknown,Tamil Nadu,Premium,2025-04-08,4,4,0,6806.26,1701.57,2025-04-25,2025-06-10,20.0,True,Lower-mid
+C00384,Ritu Verma,ritu.verma384@hotmail.com,Gurugram,Haryana,Regular,2024-05-22,1,1,0,6797.52,6797.52,2025-05-03,2025-05-03,58.0,False,Lower-mid
+C00657,Riya Iyer,riya.iyer657@outlook.com,Noida,Uttar Pradesh,Premium,2023-12-12,5,5,0,6781.67,1356.33,2024-04-25,2025-03-31,91.0,True,Lower-mid
+C01133,Harpreet Iyer,harpreet.iyer1133@gmail.com,Ahmedabad,Gujarat,Regular,2023-06-21,3,3,0,6768.8,2256.27,2024-02-29,2025-05-20,41.0,True,Lower-mid
+C00811,Tanvi Gupta,tanvi.gupta811@hotmail.com,Pune,Maharashtra,Regular,2025-03-01,4,3,0,6749.7,2249.9,2025-03-21,2025-05-12,49.0,True,Lower-mid
+C00976,Vivaan Nair,,Chennai,Tamil Nadu,Regular,2024-07-06,3,2,0,6704.26,3352.13,2024-07-09,2025-06-23,7.0,True,Lower-mid
+C00094,Simran Sandhu,simran.sandhu94@rediffmail.com,Gurugram,Haryana,Premium,2023-06-12,4,4,0,6698.5,1674.63,2024-07-28,2025-05-04,57.0,True,Lower-mid
+C00450,Nikhil Bansal,nikhil.bansal450@outlook.com,Chandigarh,Chandigarh,Regular,2024-04-15,3,3,0,6693.75,2231.25,2024-04-21,2025-03-01,121.0,True,Lower-mid
+C00054,Aditya Khanna,aditya.khanna54@rediffmail.com,Delhi,Delhi,New,2023-05-16,3,3,0,6628.3,2209.43,2024-05-30,2025-04-01,90.0,True,Lower-mid
+C00472,Sneha Mehta,sneha.mehta472@outlook.com,Unknown,Punjab,Regular,2023-10-02,2,2,0,6619.1,3309.55,2024-04-16,2025-04-15,76.0,True,Lower-mid
+C00371,Amit Iyer,amit.iyer371@outlook.com,Chennai,Tamil Nadu,Premium,2023-11-01,5,4,1,6613.11,1653.28,2024-03-27,2025-03-05,117.0,True,Lower-mid
+C00673,Aarav Reddy,aarav.reddy673@rediffmail.com,Mumbai,Maharashtra,Premium,2023-11-09,3,3,0,6607.1,2202.37,2024-02-14,2024-06-13,382.0,True,Lower-mid
+C00538,Meera Mehta,,Ludhiana,Punjab,Premium,2023-11-09,7,5,1,6599.96,1319.99,2024-07-10,2025-05-26,35.0,True,Lower-mid
+C00157,Isha Singh,isha.singh157@outlook.com,Pune,Maharashtra,New,2023-04-29,7,5,1,6567.59,1313.52,2024-05-09,2025-05-02,59.0,True,Lower-mid
+C00812,Deepak Nair,deepak.nair812@hotmail.com,Amritsar,Punjab,Regular,2024-06-06,5,3,2,6561.95,2187.32,2024-07-15,2025-02-16,134.0,True,Lower-mid
+C00722,Nikhil Mehta,nikhil.mehta722@yahoo.com,Chandigarh,Chandigarh,Regular,2025-01-13,4,3,0,6525.22,2175.07,2025-01-22,2025-05-04,57.0,True,Lower-mid
+C00139,Aditya Reddy,aditya.reddy139@rediffmail.com,Chandigarh,Chandigarh,Premium,2024-03-02,3,3,0,6485.12,2161.71,2024-05-09,2025-01-29,152.0,True,Lower-mid
+C00556,Vivaan Verma,vivaan.verma556@hotmail.com,Ahmedabad,Gujarat,Premium,2023-10-21,4,4,0,6476.03,1619.01,2024-01-24,2025-06-16,14.0,True,Lower-mid
+C00568,Karan Iyer,karan.iyer568@gmail.com,Ahmedabad,Gujarat,Premium,2024-08-10,2,2,0,6435.78,3217.89,2024-12-26,2024-12-31,181.0,True,Lower-mid
+C00042,Manish Sharma,manish.sharma42@yahoo.com,Chandigarh,Chandigarh,Regular,2024-02-21,2,1,1,6431.88,6431.88,2024-11-17,2024-12-25,187.0,False,Lower-mid
+C00289,Varun Chopra,varun.chopra289@yahoo.com,Ahmedabad,Gujarat,Regular,2023-02-09,6,1,4,6431.88,6431.88,2024-04-16,2025-04-29,62.0,False,Lower-mid
+C01002,Manish Iyer,manish.iyer1002@yahoo.com,Delhi,Delhi,Premium,2024-02-07,2,2,0,6421.66,3210.83,2024-03-02,2024-05-02,424.0,True,Lower-mid
+C01051,Mehak Joshi,mehak.joshi1051@yahoo.com,Hyderabad,Telangana,Regular,2024-09-16,4,4,0,6398.16,1599.54,2024-12-28,2025-05-11,50.0,True,Lower-mid
+C00528,Aditya Singh,aditya.singh528@rediffmail.com,Bengaluru,Karnataka,Premium,2023-10-12,3,2,1,6382.49,3191.25,2024-04-07,2025-03-05,117.0,True,Lower-mid
+C00586,Aditya Patel,aditya.patel586@rediffmail.com,Amritsar,Punjab,Regular,2023-06-09,4,3,1,6371.6,2123.87,2024-02-14,2024-05-20,406.0,True,Lower-mid
+C00349,Rahul Sethi,rahul.sethi349@gmail.com,Pune,Maharashtra,Regular,2023-10-16,4,2,0,6365.78,3182.89,2024-02-05,2025-03-31,91.0,True,Lower-mid
+C00803,Kavya Mehta,kavya.mehta803@outlook.com,Ludhiana,Punjab,Regular,2025-03-15,4,3,0,6338.57,2112.86,2025-05-09,2025-06-14,16.0,True,Lower-mid
+C00250,Sahil Bansal,sahil.bansal250@hotmail.com,Lucknow,Uttar Pradesh,Regular,2023-04-28,4,4,0,6316.01,1579.0,2024-03-11,2025-06-21,9.0,True,Lower-mid
+C01082,Isha Bhatia,isha.bhatia1082@outlook.com,Pune,Maharashtra,Regular,2025-04-17,1,1,0,6311.46,6311.46,2025-04-26,2025-04-26,65.0,False,Lower-mid
+C00926,Vivaan Chopra,vivaan.chopra926@yahoo.com,Chandigarh,Chandigarh,Premium,2023-09-30,3,3,0,6294.08,2098.03,2024-11-17,2025-02-08,142.0,True,Lower-mid
+C00533,Manish Sethi,manish.sethi533@rediffmail.com,Amritsar,Punjab,Premium,2024-05-11,4,4,0,6251.53,1562.88,2024-12-01,2025-04-04,87.0,True,Lower-mid
+C00414,Isha Malhotra,isha.malhotra414@outlook.com,Amritsar,Punjab,Premium,2025-01-12,2,2,0,6210.5,3105.25,2025-02-09,2025-06-13,17.0,True,Lower-mid
+C00944,Isha Nair,isha.nair944@outlook.com,Gurugram,Haryana,Regular,2024-01-11,4,3,1,6186.64,2062.21,2024-03-07,2025-05-22,39.0,True,Lower-mid
+C00468,Kavya Gill,kavya.gill468@rediffmail.com,Chennai,Tamil Nadu,Regular,2024-02-22,3,3,0,6168.5,2056.17,2024-06-12,2025-06-16,14.0,True,Lower-mid
+C00640,Neha Gill,neha.gill640@outlook.com,Hyderabad,Telangana,Regular,2025-05-07,4,3,1,6136.04,2045.35,2025-05-14,2025-06-22,8.0,True,Lower-mid
+C00062,Jaspreet Sandhu,jaspreet.sandhu62@gmail.com,Chennai,Tamil Nadu,New,2023-03-19,2,1,1,6110.29,6110.29,2024-01-06,2024-05-11,415.0,False,Lower-mid
+C00712,Riya Patel,riya.patel712@hotmail.com,Lucknow,Uttar Pradesh,Regular,2023-08-29,5,2,1,6096.04,3048.02,2024-08-18,2024-12-15,197.0,True,Lower-mid
+C00490,Arjun Iyer,,Delhi,Delhi,Regular,2024-06-15,6,4,2,6091.55,1522.89,2024-11-23,2025-06-03,27.0,True,Lower-mid
+C00365,Varun Reddy,varun.reddy365@rediffmail.com,Ludhiana,Punjab,Regular,2023-04-23,4,3,1,6067.97,2022.66,2024-05-17,2024-12-03,209.0,True,Lower-mid
+C00499,Kavya Gill,kavya.gill499@hotmail.com,Delhi,Delhi,Regular,2023-07-08,3,3,0,6047.98,2015.99,2024-10-14,2025-06-12,18.0,True,Lower-mid
+C00676,Arjun Sharma,arjun.sharma676@outlook.com,Chennai,Tamil Nadu,Regular,2024-10-24,2,2,0,6046.12,3023.06,2024-10-30,2025-01-22,159.0,True,Lower-mid
+C01141,Karan Chopra,karan.chopra1141@gmail.com,Chennai,Tamil Nadu,Premium,2023-01-09,2,2,0,6042.2,3021.1,2024-03-19,2025-01-08,173.0,True,Lower-mid
+C00614,Anjali Bhatia,anjali.bhatia614@yahoo.com,Delhi,Delhi,Regular,2025-01-04,6,3,3,6031.15,2010.38,2025-04-04,2025-06-02,28.0,True,Lower-mid
+C00636,Priya Bhatia,priya.bhatia636@yahoo.com,Hyderabad,Telangana,Regular,2023-01-27,2,2,0,6013.27,3006.64,2024-04-10,2025-04-05,86.0,True,Lower-mid
+C00717,Pooja Chopra,pooja.chopra717@gmail.com,Bengaluru,Karnataka,Premium,2025-05-21,4,4,0,6010.53,1502.63,2025-05-23,2025-06-25,5.0,True,Lower-mid
+C00309,Nikhil Singh,nikhil.singh309@hotmail.com,Lucknow,Uttar Pradesh,Premium,2024-03-16,3,3,0,5994.46,1998.15,2024-03-22,2024-06-12,383.0,True,Lower-mid
+C00374,Meera Bansal,meera.bansal374@outlook.com,Gurugram,Haryana,Regular,2025-04-03,5,4,1,5970.08,1492.52,2025-04-15,2025-06-14,16.0,True,Lower-mid
+C01126,Deepak Iyer,deepak.iyer1126@yahoo.com,Mumbai,Maharashtra,Regular,2023-10-15,3,2,1,5932.38,2966.19,2024-04-15,2025-02-27,123.0,True,Lower-mid
+C00579,Harpreet Sharma,harpreet.sharma579@gmail.com,Pune,Maharashtra,Regular,2024-11-04,4,3,0,5920.18,1973.39,2024-11-16,2025-04-09,82.0,True,Lower-mid
+C00163,Amit Kaur,amit.kaur163@gmail.com,Hyderabad,Telangana,Regular,2025-05-02,4,3,1,5913.38,1971.13,2025-05-27,2025-06-25,5.0,True,Lower-mid
+C00660,Anjali Iyer,anjali.iyer660@hotmail.com,Lucknow,Uttar Pradesh,Regular,2024-10-23,4,3,0,5909.12,1969.71,2024-11-28,2025-05-03,58.0,True,Lower-mid
+C00833,Karan Chopra,karan.chopra833@hotmail.com,Noida,Uttar Pradesh,Regular,2024-08-27,2,2,0,5894.18,2947.09,2024-09-01,2025-05-11,50.0,True,Lower-mid
+C00770,Neha Gupta,neha.gupta770@rediffmail.com,Amritsar,Punjab,Regular,2023-09-19,5,4,1,5888.84,1472.21,2024-02-24,2024-12-18,194.0,True,Lower-mid
+C00612,Meera Joshi,meera.joshi612@outlook.com,Chennai,Tamil Nadu,Regular,2024-05-17,6,4,1,5883.84,1470.96,2024-08-27,2025-06-20,10.0,True,Lower-mid
+C00624,Aditya Chopra,aditya.chopra624@gmail.com,Hyderabad,Telangana,Regular,2023-08-03,2,1,0,5835.59,5835.59,2024-01-24,2024-07-25,340.0,False,Lower-mid
+C00455,Amit Patel,amit.patel455@rediffmail.com,Noida,Uttar Pradesh,Regular,2023-10-05,4,4,0,5823.76,1455.94,2024-05-29,2025-06-21,9.0,True,Lower-mid
+C00604,Riya Khanna,riya.khanna604@hotmail.com,Ahmedabad,Gujarat,Regular,2024-08-02,3,2,1,5811.93,2905.97,2024-12-08,2025-03-31,91.0,True,Lower-mid
+C00277,Tanvi Bhatia,tanvi.bhatia277@rediffmail.com,Amritsar,Punjab,Regular,2023-06-07,4,4,0,5789.75,1447.44,2024-06-24,2025-05-01,60.0,True,Lower-mid
+C00104,Gurpreet Bansal,gurpreet.bansal104@yahoo.com,Lucknow,Uttar Pradesh,New,2024-04-23,6,5,1,5761.22,1152.24,2024-05-10,2025-05-01,60.0,True,Lower-mid
+C00288,Sneha Singh,sneha.singh288@yahoo.com,Pune,Maharashtra,New,2023-11-23,1,1,0,5664.6,5664.6,2024-12-24,2024-12-24,188.0,False,Lower-mid
+C00598,Sahil Sandhu,sahil.sandhu598@hotmail.com,Gurugram,Haryana,Regular,2023-01-31,3,1,2,5664.6,5664.6,2024-02-21,2025-03-06,116.0,False,Lower-mid
+C00145,Priya Nair,priya.nair145@hotmail.com,Lucknow,Uttar Pradesh,Regular,2024-12-04,3,2,1,5643.1,2821.55,2024-12-31,2025-06-01,29.0,True,Lower-mid
+C00581,Vivaan Gupta,vivaan.gupta581@outlook.com,Lucknow,Uttar Pradesh,New,2023-02-14,2,2,0,5604.12,2802.06,2024-03-12,2024-06-07,388.0,True,Lower-mid
+C00960,Arjun Mehta,arjun.mehta960@yahoo.com,Ahmedabad,Gujarat,Regular,2024-02-16,2,2,0,5600.0,2800.0,2024-12-06,2025-03-01,121.0,True,Lower-mid
+C00460,Rohan Singh,rohan.singh460@outlook.com,Chennai,Tamil Nadu,Regular,2023-04-11,5,4,0,5573.12,1393.28,2024-06-24,2025-06-10,20.0,True,Lower-mid
+C00148,Karan Nair,karan.nair148@rediffmail.com,Kolkata,West Bengal,Regular,2023-10-23,2,2,0,5571.88,2785.94,2024-07-03,2025-06-10,20.0,True,Lower-mid
+C01078,Sahil Reddy,sahil.reddy1078@gmail.com,Amritsar,Punjab,New,2024-09-19,2,2,0,5458.12,2729.06,2024-11-19,2025-06-27,3.0,True,Lower-mid
+C00399,Varun Patel,varun.patel399@yahoo.com,Ahmedabad,Gujarat,Regular,2025-02-11,2,1,1,5444.8,5444.8,2025-06-10,2025-06-13,17.0,False,Lower-mid
+C00192,Harpreet Patel,harpreet.patel192@outlook.com,Kolkata,West Bengal,Premium,2025-02-12,1,1,0,5410.39,5410.39,2025-05-22,2025-05-22,39.0,False,Lower-mid
+C00903,Rahul Mehta,rahul.mehta903@gmail.com,Bengaluru,Karnataka,New,2023-03-07,6,6,0,5396.84,899.47,2024-04-18,2025-05-27,34.0,True,Lower-mid
+C00008,Manish Kaur,manish.kaur8@hotmail.com,Noida,Uttar Pradesh,Regular,2024-07-19,4,4,0,5395.92,1348.98,2024-08-20,2025-06-28,2.0,True,Lower-mid
+C00230,Manish Khanna,manish.khanna230@gmail.com,Pune,Maharashtra,New,2023-12-29,2,2,0,5334.49,2667.25,2024-02-15,2025-04-24,67.0,True,Lower-mid
+C01179,Deepak Bhatia,deepak.bhatia1179@yahoo.com,Bengaluru,Karnataka,Regular,2024-05-13,6,3,2,5328.87,1776.29,2024-05-23,2025-05-12,49.0,True,Lower-mid
+C00626,Isha Sandhu,isha.sandhu626@hotmail.com,Amritsar,Punjab,Regular,2024-01-23,3,3,0,5260.27,1753.42,2025-01-18,2025-06-18,12.0,True,Lower-mid
+C01150,Varun Iyer,varun.iyer1150@hotmail.com,Amritsar,Punjab,New,2024-05-18,2,2,0,5184.16,2592.08,2024-07-14,2025-04-25,66.0,True,Lower-mid
+C00790,Nikhil Nair,nikhil.nair790@gmail.com,Kolkata,West Bengal,New,2025-02-22,1,1,0,5145.5,5145.5,2025-03-26,2025-03-26,96.0,False,Lower-mid
+C00917,Rahul Sandhu,rahul.sandhu917@rediffmail.com,Noida,Uttar Pradesh,Regular,2024-02-09,5,5,0,5138.84,1027.77,2024-04-22,2025-04-21,70.0,True,Lower-mid
+C00469,Aditya Malhotra,aditya.malhotra469@gmail.com,Chennai,Tamil Nadu,Premium,2024-09-04,4,4,0,5130.74,1282.69,2024-09-28,2025-05-15,46.0,True,Lower-mid
+C00146,Neha Sethi,neha.sethi146@yahoo.com,Jaipur,Rajasthan,Regular,2023-04-28,2,1,1,5098.14,5098.14,2024-04-30,2024-05-10,416.0,False,Lower-mid
+C00405,Isha Sethi,isha.sethi405@rediffmail.com,Ludhiana,Punjab,Premium,2024-11-19,1,1,0,5098.14,5098.14,2025-01-06,2025-01-06,175.0,False,Lower-mid
+C01177,Arjun Iyer,arjun.iyer1177@hotmail.com,Amritsar,Punjab,Regular,2024-12-14,2,1,1,5098.14,5098.14,2025-04-12,2025-04-13,78.0,False,Lower-mid
+C00496,Isha Chopra,isha.chopra496@outlook.com,Chandigarh,Chandigarh,Premium,2025-04-09,3,3,0,5079.59,1693.2,2025-04-21,2025-06-10,20.0,True,Lower-mid
+C00344,Amit Gill,amit.gill344@outlook.com,Chandigarh,Chandigarh,Regular,2023-09-11,5,2,3,5076.98,2538.49,2024-01-24,2025-05-30,31.0,True,Lower-mid
+C00308,Karan Joshi,karan.joshi308@hotmail.com,Lucknow,Uttar Pradesh,Regular,2025-03-27,3,2,1,5003.04,2501.52,2025-03-28,2025-06-10,20.0,True,Lower-mid
+C01188,Ritu Verma,ritu.verma1188@outlook.com,Ludhiana,Punjab,Regular,2023-08-03,3,3,0,4999.58,1666.53,2024-04-13,2024-10-28,245.0,True,Lower-mid
+C00491,Jaspreet Sethi,,Delhi,Delhi,Regular,2024-02-05,5,4,0,4931.19,1232.8,2024-11-02,2025-03-08,114.0,True,Lower-mid
+C01025,Divya Verma,divya.verma1025@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2023-05-26,3,3,0,4927.38,1642.46,2024-03-21,2025-03-13,109.0,True,Lower-mid
+C00141,Priya Sethi,priya.sethi141@outlook.com,Bengaluru,Karnataka,Regular,2024-09-27,3,3,0,4912.92,1637.64,2025-01-13,2025-06-27,3.0,True,Lower-mid
+C00857,Gurpreet Kapoor,gurpreet.kapoor857@yahoo.com,Mumbai,Maharashtra,Regular,2025-03-13,2,2,0,4900.45,2450.23,2025-05-23,2025-06-04,26.0,True,Lower-mid
+C01088,Riya Kaur,riya.kaur1088@hotmail.com,Pune,Maharashtra,Regular,2025-05-16,4,3,0,4887.43,1629.14,2025-05-18,2025-06-30,0.0,True,Lower-mid
+C01036,Riya Khanna,riya.khanna1036@gmail.com,Ahmedabad,Gujarat,Regular,2024-05-20,7,5,1,4879.08,975.82,2024-06-26,2025-04-03,88.0,True,Lower-mid
+C00898,Kavya Bhatia,kavya.bhatia898@hotmail.com,Kolkata,West Bengal,Regular,2023-03-15,3,3,0,4873.62,1624.54,2024-01-15,2025-06-23,7.0,True,Lower-mid
+C00081,Rahul Sandhu,rahul.sandhu81@hotmail.com,Jaipur,Rajasthan,New,2025-02-05,2,2,0,4843.21,2421.61,2025-03-17,2025-03-18,104.0,True,Lower-mid
+C00222,Aditya Singh,aditya.singh222@rediffmail.com,Pune,Maharashtra,Regular,2023-03-09,3,2,0,4842.0,2421.0,2024-02-02,2025-04-24,67.0,True,Lower-mid
+C00458,Jaspreet Bansal,jaspreet.bansal458@gmail.com,Noida,Uttar Pradesh,Regular,2023-06-16,2,2,0,4826.94,2413.47,2024-08-09,2024-10-10,263.0,True,Lower-mid
+C00647,Nikhil Patel,nikhil.patel647@gmail.com,Amritsar,Punjab,New,2023-03-22,1,1,0,4814.91,4814.91,2025-01-24,2025-01-24,157.0,False,Lower-mid
+C00990,Isha Joshi,isha.joshi990@outlook.com,Ludhiana,Punjab,Regular,2025-01-27,5,4,0,4792.14,1198.04,2025-03-01,2025-06-21,9.0,True,Lower-mid
+C00443,Varun Verma,,Ahmedabad,Gujarat,Premium,2023-05-21,1,1,0,4732.41,4732.41,2024-03-06,2024-03-06,481.0,False,Lower-mid
+C00353,Aditya Bansal,aditya.bansal353@hotmail.com,Chennai,Tamil Nadu,Regular,2024-07-17,3,3,0,4730.11,1576.7,2024-07-20,2024-12-28,184.0,True,Lower-mid
+C00567,Simran Malhotra,simran.malhotra567@hotmail.com,Ludhiana,Punjab,Regular,2024-08-03,4,4,0,4706.52,1176.63,2024-11-23,2025-06-26,4.0,True,Lower-mid
+C01035,Aarav Bhatia,aarav.bhatia1035@outlook.com,Ahmedabad,Gujarat,Regular,2024-04-14,4,3,1,4669.02,1556.34,2024-09-04,2025-05-20,41.0,True,Lower-mid
+C00590,Vivaan Patel,vivaan.patel590@outlook.com,Gurugram,Haryana,Premium,2023-04-04,2,2,0,4664.1,2332.05,2024-07-19,2025-03-08,114.0,True,Lower-mid
+C00152,Sahil Sethi,sahil.sethi152@outlook.com,Ludhiana,Punjab,Premium,2023-02-11,2,2,0,4636.26,2318.13,2024-06-06,2024-09-16,287.0,True,Lower-mid
+C00950,Karan Verma,karan.verma950@gmail.com,Delhi,Delhi,Regular,2023-07-16,5,2,3,4603.76,2301.88,2024-03-08,2025-03-27,95.0,True,Lower-mid
+C00849,Priya Sethi,priya.sethi849@hotmail.com,Pune,Maharashtra,New,2023-05-22,6,3,2,4600.8,1533.6,2024-04-03,2025-03-20,102.0,True,Lower-mid
+C01199,Anjali Reddy,anjali.reddy1199@outlook.com,Noida,Uttar Pradesh,Premium,2023-06-10,3,3,0,4598.8,1532.93,2024-06-20,2025-02-07,143.0,True,Lower-mid
+C00595,Harpreet Singh,harpreet.singh595@rediffmail.com,Kolkata,West Bengal,Regular,2025-04-12,5,4,1,4578.49,1144.62,2025-04-12,2025-06-07,23.0,True,Lower-mid
+C01033,Jaspreet Verma,jaspreet.verma1033@outlook.com,Bengaluru,Karnataka,Premium,2025-01-17,3,2,1,4558.08,2279.04,2025-02-07,2025-04-07,84.0,True,Lower-mid
+C00952,Neha Verma,neha.verma952@yahoo.com,Pune,Maharashtra,Regular,2025-01-05,3,3,0,4556.42,1518.81,2025-01-05,2025-01-24,157.0,True,Lower-mid
+C00248,Manish Malhotra,manish.malhotra248@hotmail.com,Chandigarh,Chandigarh,Regular,2025-01-29,2,2,0,4535.43,2267.72,2025-02-19,2025-06-13,17.0,True,Lower-mid
+C01081,Jaspreet Bhatia,jaspreet.bhatia1081@rediffmail.com,Noida,Uttar Pradesh,Premium,2025-05-06,3,1,2,4531.68,4531.68,2025-05-06,2025-06-29,1.0,False,Lower-mid
+C00697,Pooja Sharma,pooja.sharma697@outlook.com,Noida,Uttar Pradesh,Regular,2025-05-03,3,3,0,4528.3,1509.43,2025-05-08,2025-06-07,23.0,True,Lower-mid
+C00781,Riya Verma,riya.verma781@yahoo.com,Mumbai,Maharashtra,Regular,2024-06-10,2,2,0,4498.33,2249.17,2024-10-06,2025-06-01,29.0,True,Lower-mid
+C00932,Harpreet Nair,harpreet.nair932@outlook.com,Delhi,Delhi,New,2023-02-23,4,3,0,4471.89,1490.63,2024-04-12,2025-02-22,128.0,True,Lower-mid
+C00246,Tanvi Iyer,tanvi.iyer246@outlook.com,Mumbai,Maharashtra,Regular,2023-01-08,5,4,1,4462.64,1115.66,2024-02-23,2025-04-05,86.0,True,Lower-mid
+C00097,Priya Reddy,priya.reddy97@outlook.com,Mumbai,Maharashtra,Regular,2024-07-07,4,3,1,4424.34,1474.78,2024-09-05,2025-02-09,141.0,True,Lower-mid
+C00680,Vivaan Bhatia,,Bengaluru,Karnataka,Premium,2023-05-24,3,3,0,4424.01,1474.67,2024-03-01,2025-03-09,113.0,True,Lower-mid
+C01165,Mehak Sethi,mehak.sethi1165@hotmail.com,Delhi,Delhi,Premium,2023-03-06,2,2,0,4414.83,2207.42,2024-11-05,2025-04-01,90.0,True,Lower-mid
+C00331,Harpreet Sethi,harpreet.sethi331@yahoo.com,Amritsar,Punjab,New,2024-05-29,2,2,0,4401.82,2200.91,2025-01-10,2025-02-14,136.0,True,Lower-mid
+C00682,Mehak Verma,mehak.verma682@rediffmail.com,Kolkata,West Bengal,Regular,2023-07-14,3,3,0,4399.13,1466.38,2025-02-05,2025-05-31,30.0,True,Lower-mid
+C00616,Rohan Kaur,rohan.kaur616@rediffmail.com,Gurugram,Haryana,New,2024-01-09,2,2,0,4359.55,2179.78,2025-04-21,2025-05-29,32.0,True,Lower-mid
+C00737,Simran Khanna,simran.khanna737@hotmail.com,Delhi,Delhi,Premium,2024-01-08,2,2,0,4342.74,2171.37,2024-02-18,2024-08-13,321.0,True,Lower-mid
+C00211,Gurpreet Patel,gurpreet.patel211@rediffmail.com,Jaipur,Rajasthan,Premium,2023-02-21,2,2,0,4298.11,2149.06,2024-06-09,2025-01-23,158.0,True,Lower-mid
+C00083,Priya Patel,priya.patel83@rediffmail.com,Bengaluru,Karnataka,Regular,2024-11-01,4,4,0,4294.55,1073.64,2024-11-23,2025-02-23,127.0,True,Lower-mid
+C01075,Tanvi Gill,tanvi.gill1075@gmail.com,Jaipur,Rajasthan,Regular,2023-06-02,1,1,0,4283.0,4283.0,2025-03-18,2025-03-18,104.0,False,Lower-mid
+C00303,Aditya Gill,aditya.gill303@outlook.com,Ludhiana,Punjab,Premium,2023-02-14,6,5,1,4162.9,832.58,2024-01-02,2025-05-12,49.0,True,Lower-mid
+C01131,Tanvi Sandhu,tanvi.sandhu1131@hotmail.com,Ahmedabad,Gujarat,Regular,2024-11-07,2,2,0,4147.94,2073.97,2024-12-24,2025-04-17,74.0,True,Lower-mid
+C00135,Jaspreet Gupta,jaspreet.gupta135@hotmail.com,Jaipur,Rajasthan,Regular,2023-01-13,3,3,0,4124.7,1374.9,2024-03-27,2025-05-23,38.0,True,Lower-mid
+C01049,Nikhil Nair,nikhil.nair1049@rediffmail.com,Bengaluru,Karnataka,Regular,2023-11-21,3,2,1,4124.05,2062.03,2024-03-26,2025-03-10,112.0,True,Lower-mid
+C00965,Sneha Sharma,sneha.sharma965@gmail.com,Lucknow,Uttar Pradesh,Regular,2024-09-02,3,3,0,4092.83,1364.28,2024-12-10,2025-04-14,77.0,True,Lower-mid
+C00497,Aarav Chopra,aarav.chopra497@gmail.com,Jaipur,Rajasthan,Regular,2025-03-30,1,1,0,4069.88,4069.88,2025-05-17,2025-05-17,44.0,False,Lower-mid
+C00109,Vivaan Malhotra,vivaan.malhotra109@gmail.com,Delhi,Delhi,Regular,2024-10-29,4,3,1,4046.98,1348.99,2025-01-29,2025-06-19,11.0,True,Lower-mid
+C00825,Varun Kaur,varun.kaur825@yahoo.com,Jaipur,Rajasthan,Regular,2025-04-10,3,3,0,4031.96,1343.99,2025-04-11,2025-06-13,17.0,True,Lower-mid
+C00321,Rahul Bhatia,rahul.bhatia321@hotmail.com,Mumbai,Maharashtra,Regular,2023-05-06,2,1,1,4030.6,4030.6,2024-01-18,2024-10-09,264.0,False,Lower-mid
+C00875,Pooja Gupta,pooja.gupta875@gmail.com,Ahmedabad,Gujarat,Premium,2023-03-22,5,4,1,4030.28,1007.57,2024-02-19,2024-12-04,208.0,True,Lower-mid
+C00086,Divya Chopra,,Chandigarh,Chandigarh,Regular,2023-11-14,5,2,3,3994.9,1997.45,2024-04-05,2024-12-12,200.0,True,Lower-mid
+C00634,Gurpreet Nair,gurpreet.nair634@yahoo.com,Mumbai,Maharashtra,Regular,2023-02-20,3,1,2,3978.95,3978.95,2024-09-06,2024-10-21,252.0,False,Lower-mid
+C00583,Arjun Kapoor,arjun.kapoor583@hotmail.com,Amritsar,Punjab,Regular,2024-08-29,4,4,0,3968.07,992.02,2024-11-29,2025-06-27,3.0,True,Lower-mid
+C00055,Meera Singh,meera.singh55@yahoo.com,Noida,Uttar Pradesh,Regular,2023-10-19,1,1,0,3944.66,3944.66,2024-07-18,2024-07-18,347.0,False,Lower-mid
+C00464,Sneha Singh,sneha.singh464@rediffmail.com,Ahmedabad,Gujarat,Regular,2025-03-28,1,1,0,3944.66,3944.66,2025-06-06,2025-06-06,24.0,False,Lower-mid
+C00840,Kavya Reddy,kavya.reddy840@hotmail.com,Ahmedabad,Gujarat,Regular,2025-02-26,2,1,1,3944.66,3944.66,2025-03-22,2025-04-30,61.0,False,Lower-mid
+C00027,Arjun Malhotra,arjun.malhotra27@outlook.com,Noida,Uttar Pradesh,Regular,2023-03-01,3,3,0,3923.27,1307.76,2024-01-11,2025-06-29,1.0,True,Lower-mid
+C00535,Aarav Kaur,aarav.kaur535@yahoo.com,Noida,Uttar Pradesh,Regular,2024-04-12,3,3,0,3919.31,1306.44,2024-04-17,2025-06-06,24.0,True,Lower-mid
+C01013,Divya Reddy,divya.reddy1013@gmail.com,Delhi,Delhi,Premium,2023-03-23,4,2,2,3895.02,1947.51,2024-04-18,2025-06-18,12.0,True,Lower-mid
+C01063,Sneha Khanna,sneha.khanna1063@yahoo.com,Gurugram,Haryana,Regular,2024-09-12,7,5,2,3870.15,774.03,2024-10-10,2025-05-19,42.0,True,Lower-mid
+C00030,Deepak Bhatia,deepak.bhatia30@yahoo.com,Bengaluru,Karnataka,Premium,2024-07-06,3,2,1,3852.21,1926.11,2024-07-09,2024-12-20,192.0,True,Lower-mid
+C00057,Aarav Khanna,aarav.khanna57@gmail.com,Mumbai,Maharashtra,Regular,2023-05-18,1,1,0,3844.85,3844.85,2024-08-16,2024-08-16,318.0,False,Lower-mid
+C00329,Varun Sethi,,Chandigarh,Chandigarh,Regular,2024-10-19,1,1,0,3825.06,3825.06,2024-10-27,2024-10-27,246.0,False,Lower-mid
+C00378,Amit Verma,amit.verma378@rediffmail.com,Jaipur,Rajasthan,Regular,2024-10-15,4,4,0,3804.54,951.14,2024-11-12,2025-05-17,44.0,True,Lower-mid
+C00118,Riya Kaur,riya.kaur118@outlook.com,Bengaluru,Karnataka,Regular,2025-04-28,5,4,0,3777.65,944.41,2025-04-29,2025-06-25,5.0,True,Lower-mid
+C00256,Rahul Mehta,rahul.mehta256@yahoo.com,Kolkata,West Bengal,Premium,2025-02-16,6,4,2,3768.79,942.2,2025-04-07,2025-06-30,0.0,True,Lower-mid
+C00035,Aditya Kapoor,aditya.kapoor35@outlook.com,Delhi,Delhi,Regular,2024-05-12,3,3,0,3762.76,1254.25,2024-09-05,2025-06-01,29.0,True,Lower-mid
+C00788,Gurpreet Kaur,gurpreet.kaur788@gmail.com,Chennai,Tamil Nadu,Premium,2025-01-07,7,4,3,3751.96,937.99,2025-02-10,2025-06-28,2.0,True,Lower-mid
+C00346,Meera Mehta,meera.mehta346@outlook.com,Gurugram,Haryana,Regular,2025-01-08,1,1,0,3747.43,3747.43,2025-03-25,2025-03-25,97.0,False,Lower-mid
+C00786,Neha Khanna,,Chandigarh,Chandigarh,New,2023-08-22,1,1,0,3747.43,3747.43,2024-08-10,2024-08-10,324.0,False,Lower-mid
+C00998,Simran Gill,simran.gill998@gmail.com,Chennai,Tamil Nadu,New,2023-09-11,1,1,0,3747.43,3747.43,2025-03-30,2025-03-30,92.0,False,Lower-mid
+C01099,Harpreet Sharma,harpreet.sharma1099@yahoo.com,Ahmedabad,Gujarat,Regular,2023-06-02,1,1,0,3747.43,3747.43,2025-02-15,2025-02-15,135.0,False,Lower-mid
+C00979,Kavya Nair,kavya.nair979@hotmail.com,Ahmedabad,Gujarat,Regular,2023-05-16,2,2,0,3745.44,1872.72,2024-06-29,2025-03-10,112.0,True,Lower-mid
+C00164,Ritu Nair,ritu.nair164@outlook.com,Chennai,Tamil Nadu,Regular,2025-05-04,2,1,1,3735.85,3735.85,2025-05-15,2025-06-15,15.0,False,Lower-mid
+C00627,Sneha Kaur,sneha.kaur627@hotmail.com,Gurugram,Haryana,Premium,2024-08-14,2,2,0,3719.7,1859.85,2024-12-15,2025-03-22,100.0,True,Lower-mid
+C00550,Jaspreet Sharma,jaspreet.sharma550@outlook.com,Gurugram,Haryana,Premium,2024-06-14,2,2,0,3712.47,1856.24,2024-12-20,2025-06-19,11.0,True,Lower-mid
+C00765,Gurpreet Chopra,gurpreet.chopra765@gmail.com,Chennai,Tamil Nadu,Regular,2025-01-31,2,2,0,3701.58,1850.79,2025-05-09,2025-06-30,0.0,True,Lower-mid
+C00373,Ritu Iyer,ritu.iyer373@gmail.com,Mumbai,Maharashtra,Regular,2024-11-23,2,2,0,3676.14,1838.07,2025-02-21,2025-05-04,57.0,True,Lower-mid
+C01056,Anjali Sharma,anjali.sharma1056@outlook.com,Chandigarh,Chandigarh,Premium,2024-02-10,3,3,0,3622.75,1207.58,2024-03-24,2025-04-14,77.0,True,Lower-mid
+C01127,Neha Sharma,neha.sharma1127@gmail.com,Lucknow,Uttar Pradesh,New,2023-06-28,3,3,0,3615.78,1205.26,2024-09-18,2025-06-21,9.0,True,Lower-mid
+C01158,Nikhil Singh,nikhil.singh1158@yahoo.com,Chennai,Tamil Nadu,New,2024-01-29,5,5,0,3605.95,721.19,2024-04-29,2025-01-19,162.0,True,Lower-mid
+C00663,Priya Kapoor,priya.kapoor663@yahoo.com,Bengaluru,Karnataka,Regular,2025-05-21,2,2,0,3590.0,1795.0,2025-05-31,2025-06-14,16.0,True,Lower-mid
+C00520,Nikhil Sethi,nikhil.sethi520@outlook.com,Lucknow,Uttar Pradesh,Premium,2024-12-28,4,4,0,3561.78,890.45,2025-03-05,2025-06-28,2.0,True,Lower-mid
+C00310,Varun Mehta,varun.mehta310@outlook.com,Chennai,Tamil Nadu,Regular,2023-04-16,2,1,1,3550.19,3550.19,2025-03-16,2025-05-26,35.0,False,Lower-mid
+C00933,Rahul Kaur,rahul.kaur933@hotmail.com,Delhi,Delhi,Regular,2023-01-16,4,2,2,3544.41,1772.21,2024-04-22,2025-06-03,27.0,True,Lower-mid
+C00771,Isha Gupta,isha.gupta771@yahoo.com,Ludhiana,Punjab,Regular,2023-11-27,1,1,0,3536.26,3536.26,2024-08-21,2024-08-21,313.0,False,Lower-mid
+C00838,Meera Bhatia,meera.bhatia838@gmail.com,Chennai,Tamil Nadu,Premium,2025-03-04,5,5,0,3513.32,702.66,2025-03-16,2025-05-17,44.0,True,Lower-mid
+C00312,Jaspreet Gill,jaspreet.gill312@hotmail.com,Unknown,Maharashtra,New,2025-01-14,5,4,1,3513.28,878.32,2025-01-31,2025-04-29,62.0,True,Lower-mid
+C00655,Karan Iyer,karan.iyer655@yahoo.com,Bengaluru,Karnataka,Premium,2024-09-15,3,3,0,3502.92,1167.64,2024-10-03,2025-05-20,41.0,True,Lower-mid
+C00406,Mehak Sharma,mehak.sharma406@outlook.com,Bengaluru,Karnataka,Premium,2023-01-04,3,3,0,3484.53,1161.51,2024-09-09,2025-06-19,11.0,True,Lower-mid
+C00389,Aarav Chopra,aarav.chopra389@outlook.com,Ahmedabad,Gujarat,Premium,2024-11-21,2,2,0,3482.56,1741.28,2025-04-05,2025-06-10,20.0,True,Lower-mid
+C00031,Jaspreet Patel,jaspreet.patel31@outlook.com,Lucknow,Uttar Pradesh,Premium,2024-11-18,3,3,0,3467.67,1155.89,2025-03-20,2025-04-28,63.0,True,Lower-mid
+C00643,Sneha Kapoor,sneha.kapoor643@rediffmail.com,Bengaluru,Karnataka,Regular,2024-05-01,3,3,0,3464.38,1154.79,2024-08-09,2024-10-20,253.0,True,Lower-mid
+C00093,Divya Chopra,divya.chopra93@hotmail.com,Ahmedabad,Gujarat,Premium,2025-04-14,3,3,0,3456.51,1152.17,2025-04-26,2025-05-17,44.0,True,Lower-mid
+C00633,Rahul Sandhu,rahul.sandhu633@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2025-01-17,3,2,1,3453.21,1726.61,2025-01-23,2025-03-26,96.0,True,Lower-mid
+C00236,Varun Iyer,varun.iyer236@yahoo.com,Ludhiana,Punjab,Premium,2024-12-20,2,1,0,3411.71,3411.71,2025-03-21,2025-06-16,14.0,False,Lower-mid
+C00258,Ritu Sethi,ritu.sethi258@rediffmail.com,Jaipur,Rajasthan,Regular,2024-10-04,3,2,1,3374.3,1687.15,2025-01-05,2025-05-22,39.0,True,Lower-mid
+C00407,Sahil Singh,sahil.singh407@hotmail.com,Ludhiana,Punjab,Regular,2024-12-18,1,1,0,3352.96,3352.96,2025-02-08,2025-02-08,142.0,False,Lower-mid
+C00814,Gurpreet Mehta,gurpreet.mehta814@rediffmail.com,Ahmedabad,Gujarat,Regular,2024-04-01,1,1,0,3352.96,3352.96,2024-05-19,2024-05-19,407.0,False,Lower-mid
+C01171,Jaspreet Gupta,jaspreet.gupta1171@yahoo.com,Ludhiana,Punjab,New,2023-02-21,1,1,0,3352.96,3352.96,2024-06-05,2024-06-05,390.0,False,Lower-mid
+C00993,Neha Mehta,neha.mehta993@outlook.com,Ludhiana,Punjab,Premium,2025-03-19,3,3,0,3341.15,1113.72,2025-04-06,2025-06-21,9.0,True,Lower-mid
+C01168,Sneha Kaur,sneha.kaur1168@rediffmail.com,Delhi,Delhi,New,2024-11-25,2,2,0,3337.58,1668.79,2025-02-08,2025-03-18,104.0,True,Lower-mid
+C01008,Anjali Singh,anjali.singh1008@rediffmail.com,Chennai,Tamil Nadu,Regular,2023-05-02,3,2,1,3321.36,1660.68,2024-06-26,2025-05-22,39.0,True,Lower-mid
+C00140,Nikhil Bhatia,nikhil.bhatia140@rediffmail.com,Delhi,Delhi,New,2024-04-06,2,2,0,3282.33,1641.17,2025-06-14,2025-06-23,7.0,True,Lower-mid
+C00549,Amit Khanna,amit.khanna549@rediffmail.com,Kolkata,West Bengal,Regular,2024-09-14,4,4,0,3279.19,819.8,2024-11-30,2025-05-13,48.0,True,Lower-mid
+C01115,Ritu Khanna,ritu.khanna1115@outlook.com,Kolkata,West Bengal,Regular,2023-02-08,6,4,1,3248.79,812.2,2024-05-08,2025-06-21,9.0,True,Lower-mid
+C00865,Arjun Kapoor,arjun.kapoor865@rediffmail.com,Mumbai,Maharashtra,Regular,2025-03-23,3,2,1,3245.13,1622.57,2025-04-29,2025-06-15,15.0,True,Lower-mid
+C01040,Vivaan Gupta,vivaan.gupta1040@gmail.com,Gurugram,Haryana,Premium,2024-08-14,2,1,1,3216.24,3216.24,2025-01-07,2025-06-11,19.0,False,Lower-mid
+C01103,Simran Bansal,simran.bansal1103@yahoo.com,Gurugram,Haryana,Regular,2023-10-29,2,2,0,3158.34,1579.17,2024-01-01,2024-11-16,226.0,True,Lower-mid
+C00112,Pooja Mehta,pooja.mehta112@rediffmail.com,Kolkata,West Bengal,Regular,2025-01-05,9,7,1,3156.64,450.95,2025-01-24,2025-06-21,9.0,True,Lower-mid
+C00332,Vivaan Kaur,vivaan.kaur332@yahoo.com,Chennai,Tamil Nadu,Regular,2023-06-18,1,1,0,3155.73,3155.73,2025-05-21,2025-05-21,40.0,False,Lower-mid
+C00444,Amit Singh,amit.singh444@yahoo.com,Lucknow,Uttar Pradesh,Regular,2023-08-12,1,1,0,3155.73,3155.73,2024-09-27,2024-09-27,276.0,False,Lower-mid
+C00560,Varun Singh,varun.singh560@hotmail.com,Mumbai,Maharashtra,Regular,2025-05-16,1,1,0,3155.73,3155.73,2025-06-10,2025-06-10,20.0,False,Lower-mid
+C00678,Neha Chopra,neha.chopra678@outlook.com,Unknown,Haryana,Premium,2024-11-02,3,2,1,3155.26,1577.63,2025-03-24,2025-05-25,36.0,True,Lower-mid
+C00120,Ritu Khanna,ritu.khanna120@hotmail.com,Ahmedabad,Gujarat,Premium,2024-03-22,3,3,0,3145.61,1048.54,2024-04-05,2025-05-22,39.0,True,Lower-mid
+C00750,Arjun Bansal,arjun.bansal750@rediffmail.com,Jaipur,Rajasthan,Regular,2023-11-26,2,2,0,3080.64,1540.32,2024-04-08,2025-02-25,125.0,True,Lower-mid
+C00912,Ritu Malhotra,ritu.malhotra912@rediffmail.com,Hyderabad,Telangana,Regular,2025-04-04,3,2,0,3079.77,1539.89,2025-04-24,2025-06-09,21.0,True,Lower-mid
+C00181,Vivaan Chopra,vivaan.chopra181@gmail.com,Ahmedabad,Gujarat,Regular,2024-01-03,2,2,0,3067.1,1533.55,2024-09-30,2024-12-07,205.0,True,Lower-mid
+C01014,Riya Gupta,riya.gupta1014@rediffmail.com,Chennai,Tamil Nadu,Premium,2024-12-30,3,3,0,3063.66,1021.22,2025-01-21,2025-06-10,20.0,True,Lower-mid
+C00438,Kavya Nair,kavya.nair438@yahoo.com,Amritsar,Punjab,Regular,2023-08-24,3,2,1,3031.34,1515.67,2024-11-08,2025-04-15,76.0,True,Lower-mid
+C00334,Neha Patel,neha.patel334@rediffmail.com,Jaipur,Rajasthan,Premium,2023-05-09,4,2,1,3027.24,1513.62,2024-03-26,2025-01-03,178.0,True,Lower-mid
+C00995,Gurpreet Malhotra,gurpreet.malhotra995@gmail.com,Gurugram,Haryana,New,2023-10-27,6,5,0,3023.33,604.67,2024-03-20,2025-04-01,90.0,True,Lower-mid
+C00151,Divya Iyer,divya.iyer151@gmail.com,Ludhiana,Punjab,Premium,2024-11-21,3,2,0,2972.76,1486.38,2025-02-12,2025-06-30,0.0,True,Lower-mid
+C01044,Pooja Verma,pooja.verma1044@outlook.com,Chandigarh,Chandigarh,New,2024-01-13,1,1,0,2942.32,2942.32,2024-03-29,2024-03-29,458.0,False,Lower-mid
+C00158,Sneha Kapoor,sneha.kapoor158@gmail.com,Gurugram,Haryana,Regular,2024-07-09,3,2,1,2928.49,1464.25,2024-09-27,2025-06-27,3.0,True,Lower-mid
+C00177,Deepak Khanna,deepak.khanna177@outlook.com,Bengaluru,Karnataka,New,2025-01-05,6,3,1,2924.77,974.92,2025-02-20,2025-06-24,6.0,True,Lower-mid
+C00363,Tanvi Sethi,tanvi.sethi363@yahoo.com,Kolkata,West Bengal,Regular,2023-02-22,3,2,1,2921.87,1460.94,2025-02-19,2025-06-12,18.0,True,Lower-mid
+C00493,Riya Kaur,riya.kaur493@hotmail.com,Mumbai,Maharashtra,Regular,2023-03-29,4,2,2,2912.93,1456.47,2024-08-18,2025-06-26,4.0,True,Lower-mid
+C00836,Karan Joshi,karan.joshi836@rediffmail.com,Unknown,Uttar Pradesh,New,2023-02-09,1,1,0,2909.18,2909.18,2024-02-12,2024-02-12,504.0,False,Lower-mid
+C00327,Pooja Gill,pooja.gill327@rediffmail.com,Ahmedabad,Gujarat,New,2024-09-18,3,2,1,2908.96,1454.48,2024-11-20,2025-03-18,104.0,True,Lower-mid
+C00301,Vivaan Malhotra,vivaan.malhotra301@outlook.com,Chennai,Tamil Nadu,Regular,2024-10-20,3,3,0,2905.17,968.39,2024-12-13,2025-06-27,3.0,True,Lower-mid
+C00259,Isha Singh,isha.singh259@hotmail.com,Hyderabad,Telangana,Premium,2023-11-07,1,1,0,2859.95,2859.95,2024-01-18,2024-01-18,529.0,False,Lower-mid
+C01050,Sahil Bhatia,sahil.bhatia1050@yahoo.com,Pune,Maharashtra,Regular,2024-07-30,5,4,0,2854.18,713.55,2024-09-26,2025-03-16,106.0,True,Lower-mid
+C00304,Meera Verma,meera.verma304@outlook.com,Pune,Maharashtra,New,2024-02-12,3,3,0,2848.99,949.66,2024-04-04,2024-07-23,342.0,True,Lower-mid
+C00085,Nikhil Mehta,nikhil.mehta85@gmail.com,Jaipur,Rajasthan,Premium,2024-06-11,1,1,0,2832.3,2832.3,2024-12-01,2024-12-01,211.0,False,Lower-mid
+C00231,Tanvi Sandhu,tanvi.sandhu231@gmail.com,Gurugram,Haryana,Regular,2024-09-06,1,1,0,2832.3,2832.3,2025-03-28,2025-03-28,94.0,False,Lower-mid
+C00383,Mehak Verma,mehak.verma383@yahoo.com,Noida,Uttar Pradesh,Regular,2025-05-07,1,1,0,2832.3,2832.3,2025-05-26,2025-05-26,35.0,False,Lower-mid
+C00642,Manish Sandhu,manish.sandhu642@rediffmail.com,Ahmedabad,Gujarat,Regular,2024-07-20,2,1,1,2832.3,2832.3,2025-03-03,2025-06-13,17.0,False,Lower-mid
+C00262,Deepak Singh,deepak.singh262@rediffmail.com,Kolkata,West Bengal,Regular,2024-01-29,2,2,0,2821.16,1410.58,2025-02-06,2025-05-17,44.0,True,Lower-mid
+C00913,Priya Malhotra,priya.malhotra913@outlook.com,Bengaluru,Karnataka,Regular,2023-11-07,4,4,0,2813.22,703.31,2024-05-29,2025-03-10,112.0,True,Lower-mid
+C00033,Aarav Sethi,aarav.sethi33@yahoo.com,Chennai,Tamil Nadu,Regular,2023-08-14,4,3,1,2810.29,936.76,2024-02-05,2024-08-04,330.0,True,Lower-mid
+C00858,Simran Reddy,simran.reddy858@yahoo.com,Kolkata,West Bengal,Regular,2023-02-06,4,4,0,2807.74,701.94,2024-05-27,2025-03-11,111.0,True,Lower-mid
+C01038,Aarav Reddy,aarav.reddy1038@rediffmail.com,Noida,Uttar Pradesh,Premium,2024-09-26,1,1,0,2805.28,2805.28,2024-12-03,2024-12-03,209.0,False,Lower-mid
+C00160,Isha Verma,isha.verma160@outlook.com,Delhi,Delhi,New,2023-05-15,4,3,0,2776.93,925.64,2024-04-14,2024-08-01,333.0,True,Bottom 25%
+C00485,Divya Joshi,divya.joshi485@hotmail.com,Kolkata,West Bengal,New,2024-06-02,2,2,0,2767.28,1383.64,2024-07-08,2024-07-10,355.0,True,Bottom 25%
+C00551,Rahul Bansal,rahul.bansal551@gmail.com,Mumbai,Maharashtra,New,2025-03-23,4,2,2,2747.29,1373.65,2025-04-09,2025-05-29,32.0,True,Bottom 25%
+C01034,Isha Nair,isha.nair1034@yahoo.com,Jaipur,Rajasthan,New,2023-05-15,6,6,0,2737.22,456.2,2024-02-02,2025-01-29,152.0,True,Bottom 25%
+C00330,Isha Kapoor,isha.kapoor330@yahoo.com,Pune,Maharashtra,Premium,2025-04-28,2,2,0,2721.12,1360.56,2025-04-28,2025-05-08,53.0,True,Bottom 25%
+C00684,Gurpreet Malhotra,gurpreet.malhotra684@outlook.com,Chennai,Tamil Nadu,Premium,2023-06-24,2,2,0,2707.24,1353.62,2024-04-08,2024-10-04,269.0,True,Bottom 25%
+C00372,Jaspreet Patel,jaspreet.patel372@hotmail.com,Lucknow,Uttar Pradesh,Regular,2024-05-06,1,1,0,2690.68,2690.68,2024-05-18,2024-05-18,408.0,False,Bottom 25%
+C00508,Rohan Kapoor,rohan.kapoor508@hotmail.com,Bengaluru,Karnataka,Regular,2023-05-22,2,1,0,2690.68,2690.68,2024-10-25,2025-06-16,14.0,False,Bottom 25%
+C00658,Priya Nair,priya.nair658@hotmail.com,Mumbai,Maharashtra,Premium,2024-12-13,2,1,1,2690.68,2690.68,2025-04-30,2025-05-28,33.0,False,Bottom 25%
+C00714,Rohan Singh,rohan.singh714@rediffmail.com,Ahmedabad,Gujarat,Premium,2025-01-10,2,1,1,2690.68,2690.68,2025-02-16,2025-02-20,130.0,False,Bottom 25%
+C01021,Simran Verma,simran.verma1021@gmail.com,Chennai,Tamil Nadu,Premium,2024-04-12,1,1,0,2673.8,2673.8,2024-10-04,2024-10-04,269.0,False,Bottom 25%
+C00772,Tanvi Bhatia,tanvi.bhatia772@outlook.com,Gurugram,Haryana,Regular,2025-03-19,1,1,0,2653.09,2653.09,2025-05-12,2025-05-12,49.0,False,Bottom 25%
+C00826,Arjun Joshi,arjun.joshi826@hotmail.com,Jaipur,Rajasthan,Regular,2023-08-04,3,2,0,2650.18,1325.09,2024-02-28,2025-06-13,17.0,True,Bottom 25%
+C00733,Sneha Bansal,,Gurugram,Haryana,Regular,2024-04-15,3,3,0,2624.37,874.79,2024-09-24,2025-01-01,180.0,True,Bottom 25%
+C00178,Riya Khanna,riya.khanna178@rediffmail.com,Ludhiana,Punjab,Premium,2023-08-29,4,3,1,2619.15,873.05,2024-05-31,2025-05-18,43.0,True,Bottom 25%
+C00208,Neha Verma,neha.verma208@outlook.com,Unknown,Uttar Pradesh,Regular,2024-03-30,3,3,0,2608.89,869.63,2024-09-25,2025-01-16,165.0,True,Bottom 25%
+C00435,Isha Kaur,isha.kaur435@hotmail.com,Ahmedabad,Gujarat,Regular,2025-05-09,1,1,0,2594.22,2594.22,2025-05-29,2025-05-29,32.0,False,Bottom 25%
+C01146,Meera Sethi,,Ahmedabad,Gujarat,Premium,2023-04-24,1,1,0,2588.36,2588.36,2024-08-01,2024-08-01,333.0,False,Bottom 25%
+C00897,Harpreet Gupta,harpreet.gupta897@yahoo.com,Gurugram,Haryana,New,2025-04-07,2,1,1,2567.4,2567.4,2025-06-08,2025-06-15,15.0,False,Bottom 25%
+C00052,Amit Iyer,,Bengaluru,Karnataka,Regular,2024-10-22,3,3,0,2566.58,855.53,2024-10-30,2025-02-28,122.0,True,Bottom 25%
+C00326,Rahul Gupta,rahul.gupta326@hotmail.com,Unknown,Delhi,Regular,2024-01-05,3,3,0,2558.22,852.74,2024-05-22,2024-12-13,199.0,True,Bottom 25%
+C00505,Pooja Malhotra,pooja.malhotra505@hotmail.com,Gurugram,Haryana,Premium,2023-06-26,4,4,0,2552.39,638.1,2024-05-01,2025-06-11,19.0,True,Bottom 25%
+C00206,Jaspreet Khanna,jaspreet.khanna206@rediffmail.com,Bengaluru,Karnataka,Regular,2025-01-14,2,1,0,2549.07,2549.07,2025-03-29,2025-05-08,53.0,False,Bottom 25%
+C00521,Kavya Mehta,kavya.mehta521@yahoo.com,Kolkata,West Bengal,Premium,2023-07-31,4,1,1,2549.07,2549.07,2024-02-21,2025-04-03,88.0,False,Bottom 25%
+C00807,Varun Gupta,varun.gupta807@rediffmail.com,Noida,Uttar Pradesh,Premium,2023-09-27,1,1,0,2549.07,2549.07,2025-05-17,2025-05-17,44.0,False,Bottom 25%
+C00815,Sahil Sethi,sahil.sethi815@yahoo.com,Jaipur,Rajasthan,Regular,2025-01-19,3,1,2,2549.07,2549.07,2025-05-22,2025-06-30,0.0,False,Bottom 25%
+C00930,Gurpreet Patel,gurpreet.patel930@hotmail.com,Hyderabad,Telangana,New,2023-11-16,1,1,0,2549.07,2549.07,2025-02-05,2025-02-05,145.0,False,Bottom 25%
+C00393,Neha Chopra,neha.chopra393@rediffmail.com,Mumbai,Maharashtra,Regular,2024-08-09,2,2,0,2544.53,1272.27,2024-09-05,2024-10-15,258.0,True,Bottom 25%
+C00953,Ritu Patel,ritu.patel953@hotmail.com,Jaipur,Rajasthan,Regular,2025-05-02,2,2,0,2515.65,1257.83,2025-05-11,2025-06-12,18.0,True,Bottom 25%
+C00651,Divya Sethi,divya.sethi651@hotmail.com,Chennai,Tamil Nadu,Regular,2024-02-29,5,3,2,2466.79,822.26,2024-06-24,2024-12-06,206.0,True,Bottom 25%
+C00919,Harpreet Reddy,harpreet.reddy919@rediffmail.com,Chennai,Tamil Nadu,Premium,2024-12-11,1,1,0,2433.19,2433.19,2025-03-18,2025-03-18,104.0,False,Bottom 25%
+C00894,Kavya Kaur,kavya.kaur894@rediffmail.com,Pune,Maharashtra,Regular,2024-08-13,2,2,0,2425.73,1212.87,2024-08-16,2024-12-16,196.0,True,Bottom 25%
+C00481,Manish Mehta,manish.mehta481@rediffmail.com,Jaipur,Rajasthan,Regular,2025-01-14,1,1,0,2407.45,2407.45,2025-05-16,2025-05-16,45.0,False,Bottom 25%
+C01114,Aarav Sethi,aarav.sethi1114@yahoo.com,Hyderabad,Telangana,Regular,2024-05-28,2,1,1,2407.45,2407.45,2024-09-08,2024-09-08,295.0,False,Bottom 25%
+C00596,Aditya Patel,aditya.patel596@hotmail.com,Noida,Uttar Pradesh,Regular,2023-05-12,2,2,0,2406.9,1203.45,2024-08-12,2025-02-15,135.0,True,Bottom 25%
+C00935,Vivaan Sethi,vivaan.sethi935@hotmail.com,Ahmedabad,Gujarat,Regular,2024-09-02,3,2,1,2402.35,1201.18,2024-09-09,2025-03-08,114.0,True,Bottom 25%
+C00442,Manish Verma,,Chennai,Tamil Nadu,Regular,2025-05-17,4,3,1,2395.11,798.37,2025-05-17,2025-06-19,11.0,True,Bottom 25%
+C00003,Rahul Reddy,rahul.reddy3@rediffmail.com,Chennai,Tamil Nadu,Regular,2024-07-28,4,3,1,2388.78,796.26,2025-01-24,2025-06-29,1.0,True,Bottom 25%
+C00240,Anjali Sethi,anjali.sethi240@gmail.com,Kolkata,West Bengal,Regular,2023-02-23,4,3,1,2367.46,789.15,2025-01-04,2025-03-28,94.0,True,Bottom 25%
+C00315,Aarav Gupta,aarav.gupta315@rediffmail.com,Gurugram,Haryana,Regular,2025-03-11,4,2,1,2365.31,1182.66,2025-06-03,2025-06-23,7.0,True,Bottom 25%
+C00648,Kavya Patel,kavya.patel648@yahoo.com,Gurugram,Haryana,Regular,2024-09-01,3,3,0,2356.32,785.44,2024-09-15,2025-03-24,98.0,True,Bottom 25%
+C00698,Aarav Sharma,aarav.sharma698@yahoo.com,Jaipur,Rajasthan,New,2024-12-11,4,4,0,2352.72,588.18,2024-12-31,2025-04-14,77.0,True,Bottom 25%
+C00439,Varun Reddy,varun.reddy439@rediffmail.com,Hyderabad,Telangana,Regular,2024-12-02,3,3,0,2347.33,782.44,2024-12-31,2025-02-24,126.0,True,Bottom 25%
+C00034,Jaspreet Verma,jaspreet.verma34@gmail.com,Delhi,Delhi,New,2023-02-02,4,2,1,2345.86,1172.93,2024-03-01,2024-11-09,233.0,True,Bottom 25%
+C00599,Kavya Mehta,,Pune,Maharashtra,Regular,2023-07-11,1,1,0,2333.73,2333.73,2024-02-01,2024-02-01,515.0,False,Bottom 25%
+C00320,Sneha Khanna,sneha.khanna320@outlook.com,Chandigarh,Chandigarh,Premium,2023-09-24,1,1,0,2329.1,2329.1,2025-01-13,2025-01-13,168.0,False,Bottom 25%
+C00427,Neha Patel,neha.patel427@gmail.com,Pune,Maharashtra,Premium,2024-04-05,3,3,0,2323.27,774.42,2024-07-11,2025-03-28,94.0,True,Bottom 25%
+C00092,Arjun Gill,arjun.gill92@hotmail.com,Amritsar,Punjab,New,2024-06-27,1,1,0,2304.32,2304.32,2025-05-01,2025-05-01,60.0,False,Bottom 25%
+C00839,Kavya Kapoor,kavya.kapoor839@outlook.com,Bengaluru,Karnataka,Premium,2023-02-14,2,1,1,2302.39,2302.39,2024-07-11,2025-01-16,165.0,False,Bottom 25%
+C01026,Harpreet Gill,harpreet.gill1026@rediffmail.com,Chandigarh,Chandigarh,Premium,2023-07-04,2,1,1,2298.59,2298.59,2024-04-08,2024-05-29,397.0,False,Bottom 25%
+C00892,Rahul Iyer,rahul.iyer892@gmail.com,Hyderabad,Telangana,Regular,2025-02-01,1,1,0,2279.77,2279.77,2025-06-26,2025-06-26,4.0,False,Bottom 25%
+C00966,Rohan Nair,rohan.nair966@outlook.com,Ludhiana,Punjab,New,2023-08-08,1,1,0,2273.68,2273.68,2025-06-27,2025-06-27,3.0,False,Bottom 25%
+C00261,Vivaan Verma,vivaan.verma261@outlook.com,Pune,Maharashtra,New,2024-10-22,1,1,0,2265.84,2265.84,2025-01-17,2025-01-17,164.0,False,Bottom 25%
+C00984,Anjali Sethi,anjali.sethi984@gmail.com,Chandigarh,Chandigarh,Regular,2024-02-28,1,1,0,2265.84,2265.84,2025-06-25,2025-06-25,5.0,False,Bottom 25%
+C00994,Neha Verma,neha.verma994@gmail.com,Hyderabad,Telangana,Premium,2024-02-02,1,1,0,2265.84,2265.84,2025-03-08,2025-03-08,114.0,False,Bottom 25%
+C00996,Harpreet Bansal,harpreet.bansal996@hotmail.com,Delhi,Delhi,Regular,2024-12-27,1,1,0,2265.84,2265.84,2025-02-17,2025-02-17,133.0,False,Bottom 25%
+C00364,Karan Kapoor,karan.kapoor364@rediffmail.com,Jaipur,Rajasthan,Regular,2025-05-11,4,2,1,2252.43,1126.22,2025-05-14,2025-06-23,7.0,True,Bottom 25%
+C01172,Varun Kaur,varun.kaur1172@rediffmail.com,Hyderabad,Telangana,Regular,2025-05-05,2,1,0,2241.67,2241.67,2025-05-20,2025-06-29,1.0,False,Bottom 25%
+C00219,Simran Reddy,simran.reddy219@gmail.com,Kolkata,West Bengal,New,2025-03-13,4,2,1,2230.31,1115.16,2025-03-22,2025-06-04,26.0,True,Bottom 25%
+C00041,Amit Singh,amit.singh41@rediffmail.com,Hyderabad,Telangana,Premium,2023-02-21,4,2,1,2218.37,1109.19,2024-04-03,2025-06-09,21.0,True,Bottom 25%
+C00463,Pooja Khanna,pooja.khanna463@hotmail.com,Bengaluru,Karnataka,Regular,2024-11-27,4,3,1,2192.73,730.91,2025-02-05,2025-06-25,5.0,True,Bottom 25%
+C00525,Ritu Verma,ritu.verma525@yahoo.com,Mumbai,Maharashtra,Regular,2023-05-16,3,3,0,2191.17,730.39,2024-03-19,2024-09-23,280.0,True,Bottom 25%
+C01068,Aarav Joshi,aarav.joshi1068@rediffmail.com,Noida,Uttar Pradesh,Regular,2023-07-14,3,3,0,2186.62,728.87,2024-05-01,2024-11-10,232.0,True,Bottom 25%
+C00465,Aditya Singh,aditya.singh465@yahoo.com,Mumbai,Maharashtra,Premium,2024-12-29,1,1,0,2117.13,2117.13,2025-06-03,2025-06-03,27.0,False,Bottom 25%
+C01184,Aditya Nair,aditya.nair1184@hotmail.com,Pune,Maharashtra,Regular,2024-07-25,5,4,0,2113.38,528.35,2024-08-03,2025-04-21,70.0,True,Bottom 25%
+C00098,Rohan Reddy,rohan.reddy98@yahoo.com,Bengaluru,Karnataka,Regular,2023-08-08,4,3,1,2072.26,690.75,2024-03-12,2024-12-02,210.0,True,Bottom 25%
+C00548,Kavya Chopra,kavya.chopra548@yahoo.com,Ahmedabad,Gujarat,Premium,2023-10-11,2,2,0,2058.41,1029.21,2024-01-09,2024-02-19,497.0,True,Bottom 25%
+C00204,Vivaan Verma,vivaan.verma204@hotmail.com,Mumbai,Maharashtra,Regular,2023-04-10,4,3,1,2053.88,684.63,2024-04-29,2025-06-07,23.0,True,Bottom 25%
+C00487,Nikhil Khanna,,Kolkata,West Bengal,Regular,2025-02-26,2,1,1,2049.81,2049.81,2025-03-05,2025-04-11,80.0,False,Bottom 25%
+C01164,Aditya Gill,aditya.gill1164@yahoo.com,Lucknow,Uttar Pradesh,Regular,2023-02-06,2,2,0,2015.51,1007.76,2024-01-29,2024-09-29,274.0,True,Bottom 25%
+C00874,Neha Patel,neha.patel874@yahoo.com,Delhi,Delhi,Premium,2023-09-13,1,1,0,1963.08,1963.08,2025-06-25,2025-06-25,5.0,False,Bottom 25%
+C00864,Kavya Kapoor,kavya.kapoor864@rediffmail.com,Chandigarh,Chandigarh,Regular,2024-05-30,3,2,0,1952.7,976.35,2024-11-15,2025-06-03,27.0,True,Bottom 25%
+C00354,Divya Bhatia,divya.bhatia354@yahoo.com,Chandigarh,Chandigarh,Regular,2024-02-08,2,2,0,1897.74,948.87,2024-02-23,2025-06-25,5.0,True,Bottom 25%
+C00893,Pooja Malhotra,,Chennai,Tamil Nadu,Regular,2023-09-21,4,3,0,1867.32,622.44,2024-01-28,2025-03-03,119.0,True,Bottom 25%
+C00819,Jaspreet Kapoor,jaspreet.kapoor819@outlook.com,Jaipur,Rajasthan,Regular,2025-01-29,2,2,0,1837.3,918.65,2025-05-16,2025-06-13,17.0,True,Bottom 25%
+C00843,Rahul Sharma,rahul.sharma843@gmail.com,Lucknow,Uttar Pradesh,Regular,2024-06-19,3,3,0,1813.82,604.61,2024-12-17,2025-05-25,36.0,True,Bottom 25%
+C00681,Harpreet Joshi,harpreet.joshi681@outlook.com,Mumbai,Maharashtra,Regular,2024-03-04,2,2,0,1801.19,900.6,2024-12-07,2025-02-26,124.0,True,Bottom 25%
+C00924,Isha Sharma,isha.sharma924@gmail.com,Delhi,Delhi,Regular,2023-01-16,3,3,0,1799.01,599.67,2024-08-09,2025-02-18,132.0,True,Bottom 25%
+C00542,Kavya Gupta,kavya.gupta542@gmail.com,Hyderabad,Telangana,Regular,2024-01-28,4,3,1,1790.0,596.67,2024-06-15,2024-10-10,263.0,True,Bottom 25%
+C00905,Aditya Kaur,aditya.kaur905@rediffmail.com,Mumbai,Maharashtra,Premium,2023-03-28,2,2,0,1783.68,891.84,2024-02-02,2025-06-08,22.0,True,Bottom 25%
+C00074,Manish Chopra,,Ludhiana,Punjab,Regular,2023-09-25,2,1,1,1781.94,1781.94,2025-04-17,2025-06-01,29.0,False,Bottom 25%
+C00742,Meera Mehta,meera.mehta742@yahoo.com,Hyderabad,Telangana,Premium,2025-01-04,3,2,0,1760.74,880.37,2025-05-15,2025-06-06,24.0,True,Bottom 25%
+C01054,Pooja Khanna,pooja.khanna1054@yahoo.com,Ahmedabad,Gujarat,Regular,2024-10-17,3,3,0,1751.03,583.68,2024-11-09,2025-05-02,59.0,True,Bottom 25%
+C00323,Deepak Chopra,deepak.chopra323@outlook.com,Jaipur,Rajasthan,Regular,2023-03-08,3,3,0,1743.43,581.14,2024-06-21,2025-06-26,4.0,True,Bottom 25%
+C00421,Priya Iyer,priya.iyer421@rediffmail.com,Ludhiana,Punjab,New,2025-01-22,5,2,3,1707.54,853.77,2025-02-03,2025-06-19,11.0,True,Bottom 25%
+C01151,Rahul Bhatia,rahul.bhatia1151@yahoo.com,Bengaluru,Karnataka,Regular,2024-05-18,1,1,0,1692.16,1692.16,2025-04-09,2025-04-09,82.0,False,Bottom 25%
+C01132,Harpreet Mehta,harpreet.mehta1132@rediffmail.com,Delhi,Delhi,Regular,2025-05-12,5,3,0,1684.55,561.52,2025-05-25,2025-06-19,11.0,True,Bottom 25%
+C00573,Gurpreet Verma,,Amritsar,Punjab,New,2024-06-12,3,1,1,1669.04,1669.04,2024-07-24,2025-01-24,157.0,False,Bottom 25%
+C00385,Mehak Nair,mehak.nair385@gmail.com,Noida,Uttar Pradesh,Regular,2023-11-02,3,2,0,1630.99,815.5,2024-07-21,2025-04-26,65.0,True,Bottom 25%
+C00290,Varun Joshi,varun.joshi290@yahoo.com,Lucknow,Uttar Pradesh,Regular,2024-12-23,2,2,0,1629.82,814.91,2025-02-17,2025-03-24,98.0,True,Bottom 25%
+C00470,Deepak Bansal,deepak.bansal470@outlook.com,Ludhiana,Punjab,Premium,2024-02-02,2,2,0,1618.54,809.27,2025-01-07,2025-05-05,56.0,True,Bottom 25%
+C00841,Sahil Sethi,sahil.sethi841@hotmail.com,Chandigarh,Chandigarh,Regular,2023-09-18,3,3,0,1599.82,533.27,2024-01-28,2025-01-05,176.0,True,Bottom 25%
+C00802,Sahil Gupta,sahil.gupta802@rediffmail.com,Kolkata,West Bengal,Regular,2025-04-07,3,2,0,1593.97,796.99,2025-05-15,2025-06-13,17.0,True,Bottom 25%
+C01005,Anjali Gill,anjali.gill1005@yahoo.com,Chennai,Tamil Nadu,Regular,2024-10-30,2,2,0,1588.97,794.49,2025-02-20,2025-05-31,30.0,True,Bottom 25%
+C00564,Varun Iyer,varun.iyer564@outlook.com,Amritsar,Punjab,Premium,2025-02-06,2,2,0,1562.28,781.14,2025-02-11,2025-06-02,28.0,True,Bottom 25%
+C00860,Gurpreet Bansal,gurpreet.bansal860@rediffmail.com,Bengaluru,Karnataka,Regular,2024-06-14,3,2,1,1537.12,768.56,2024-07-01,2025-05-07,54.0,True,Bottom 25%
+C00103,Riya Reddy,riya.reddy103@hotmail.com,Mumbai,Maharashtra,Regular,2023-01-30,3,2,0,1530.88,765.44,2024-04-27,2025-03-23,99.0,True,Bottom 25%
+C00899,Anjali Reddy,anjali.reddy899@outlook.com,Pune,Maharashtra,Premium,2023-10-26,3,2,1,1526.31,763.16,2024-04-12,2025-06-24,6.0,True,Bottom 25%
+C00324,Priya Nair,priya.nair324@yahoo.com,Gurugram,Haryana,New,2024-12-27,2,1,0,1525.8,1525.8,2025-04-21,2025-04-27,64.0,False,Bottom 25%
+C00123,Anjali Sharma,anjali.sharma123@outlook.com,Hyderabad,Telangana,Regular,2024-05-14,2,1,0,1514.65,1514.65,2025-03-19,2025-03-20,102.0,False,Bottom 25%
+C00711,Simran Patel,simran.patel711@hotmail.com,Pune,Maharashtra,Regular,2023-06-14,2,2,0,1483.85,741.93,2024-04-10,2024-09-24,279.0,True,Bottom 25%
+C00100,Kavya Bansal,,Noida,Uttar Pradesh,New,2023-01-21,1,1,0,1469.74,1469.74,2024-11-15,2024-11-15,227.0,False,Bottom 25%
+C00436,Rahul Malhotra,rahul.malhotra436@hotmail.com,Pune,Maharashtra,New,2024-07-30,1,1,0,1469.61,1469.61,2024-11-24,2024-11-24,218.0,False,Bottom 25%
+C01077,Pooja Khanna,pooja.khanna1077@outlook.com,Pune,Maharashtra,Premium,2024-12-22,2,2,0,1449.42,724.71,2025-01-04,2025-01-26,155.0,True,Bottom 25%
+C00046,Vivaan Sethi,vivaan.sethi46@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2025-02-04,1,1,0,1442.6,1442.6,2025-06-04,2025-06-04,26.0,False,Bottom 25%
+C00232,Arjun Sethi,arjun.sethi232@yahoo.com,Chennai,Tamil Nadu,Regular,2024-11-03,3,1,2,1434.06,1434.06,2024-11-15,2025-03-10,112.0,False,Bottom 25%
+C00940,Sneha Malhotra,sneha.malhotra940@yahoo.com,Lucknow,Uttar Pradesh,Regular,2023-02-10,4,4,0,1432.54,358.14,2024-07-23,2025-06-19,11.0,True,Bottom 25%
+C01007,Simran Gupta,simran.gupta1007@yahoo.com,Bengaluru,Karnataka,New,2024-08-01,3,3,0,1432.24,477.41,2024-08-25,2025-05-23,38.0,True,Bottom 25%
+C01105,Pooja Kaur,pooja.kaur1105@outlook.com,Gurugram,Haryana,Regular,2023-02-01,3,2,0,1416.39,708.2,2024-05-31,2025-06-27,3.0,True,Bottom 25%
+C00688,Pooja Iyer,pooja.iyer688@outlook.com,Kolkata,West Bengal,Regular,2025-05-21,4,3,0,1413.78,471.26,2025-05-31,2025-06-17,13.0,True,Bottom 25%
+C00575,Priya Chopra,priya.chopra575@rediffmail.com,Chandigarh,Chandigarh,Regular,2023-01-09,2,2,0,1408.48,704.24,2024-06-25,2025-04-26,65.0,True,Bottom 25%
+C00959,Harpreet Sethi,harpreet.sethi959@hotmail.com,Pune,Maharashtra,Regular,2024-11-12,2,2,0,1380.29,690.15,2024-11-28,2025-05-20,41.0,True,Bottom 25%
+C00215,Manish Iyer,manish.iyer215@yahoo.com,Ahmedabad,Gujarat,New,2024-11-07,1,1,0,1369.36,1369.36,2024-12-20,2024-12-20,192.0,False,Bottom 25%
+C01059,Riya Gupta,riya.gupta1059@hotmail.com,Jaipur,Rajasthan,New,2024-07-03,1,1,0,1364.24,1364.24,2024-12-08,2024-12-08,204.0,False,Bottom 25%
+C01067,Nikhil Verma,nikhil.verma1067@yahoo.com,Ahmedabad,Gujarat,Regular,2023-04-05,2,2,0,1360.54,680.27,2024-10-11,2025-06-29,1.0,True,Bottom 25%
+C00635,Manish Joshi,manish.joshi635@gmail.com,Amritsar,Punjab,Regular,2023-01-04,2,2,0,1359.68,679.84,2024-03-22,2024-05-11,415.0,True,Bottom 25%
+C00108,Neha Sandhu,neha.sandhu108@gmail.com,Mumbai,Maharashtra,Premium,2023-01-20,2,2,0,1354.2,677.1,2024-02-22,2024-08-29,305.0,True,Bottom 25%
+C01110,Mehak Joshi,mehak.joshi1110@hotmail.com,Jaipur,Rajasthan,Regular,2023-03-28,3,3,0,1346.57,448.86,2024-05-01,2025-04-17,74.0,True,Bottom 25%
+C00891,Manish Sethi,manish.sethi891@hotmail.com,Ludhiana,Punjab,Regular,2024-12-08,2,2,0,1345.53,672.77,2025-01-30,2025-03-12,110.0,True,Bottom 25%
+C00203,Aditya Gill,aditya.gill203@outlook.com,Noida,Uttar Pradesh,Regular,2024-02-23,2,1,1,1334.36,1334.36,2024-10-19,2025-06-15,15.0,False,Bottom 25%
+C00144,Kavya Gill,kavya.gill144@rediffmail.com,Lucknow,Uttar Pradesh,Regular,2023-10-26,2,2,0,1332.0,666.0,2024-05-26,2025-02-14,136.0,True,Bottom 25%
+C00128,Jaspreet Reddy,jaspreet.reddy128@rediffmail.com,Mumbai,Maharashtra,Regular,2024-04-29,2,2,0,1329.96,664.98,2024-08-10,2024-10-22,251.0,True,Bottom 25%
+C01143,Amit Nair,amit.nair1143@yahoo.com,Mumbai,Maharashtra,Premium,2023-01-25,3,2,1,1328.82,664.41,2024-08-02,2025-05-06,55.0,True,Bottom 25%
+C00424,Rohan Nair,rohan.nair424@yahoo.com,Bengaluru,Karnataka,Regular,2024-07-04,3,1,2,1319.01,1319.01,2024-07-29,2025-01-26,155.0,False,Bottom 25%
+C00227,Anjali Sandhu,anjali.sandhu227@outlook.com,Pune,Maharashtra,Premium,2023-06-06,4,2,2,1314.27,657.14,2024-09-17,2025-03-30,92.0,True,Bottom 25%
+C00789,Tanvi Sethi,tanvi.sethi789@gmail.com,Ludhiana,Punjab,Regular,2024-05-29,4,2,0,1306.29,653.15,2024-09-28,2025-01-03,178.0,True,Bottom 25%
+C00180,Jaspreet Kaur,jaspreet.kaur180@yahoo.com,Hyderabad,Telangana,New,2023-11-03,2,1,0,1294.18,1294.18,2024-01-25,2024-06-03,392.0,False,Bottom 25%
+C00715,Meera Iyer,meera.iyer715@yahoo.com,Jaipur,Rajasthan,Regular,2023-10-31,3,2,0,1291.08,645.54,2024-03-18,2025-03-06,116.0,True,Bottom 25%
+C00412,Mehak Reddy,mehak.reddy412@gmail.com,Gurugram,Haryana,New,2023-01-24,2,1,0,1281.13,1281.13,2024-09-16,2025-02-12,138.0,False,Bottom 25%
+C00467,Priya Gill,priya.gill467@outlook.com,Pune,Maharashtra,Regular,2023-05-16,1,1,0,1281.13,1281.13,2024-01-15,2024-01-15,532.0,False,Bottom 25%
+C00620,Karan Bansal,karan.bansal620@outlook.com,Mumbai,Maharashtra,Premium,2023-07-01,1,1,0,1281.13,1281.13,2024-01-23,2024-01-23,524.0,False,Bottom 25%
+C01196,Rohan Gill,rohan.gill1196@yahoo.com,Lucknow,Uttar Pradesh,New,2024-01-03,2,2,0,1274.92,637.46,2024-06-06,2024-10-26,247.0,True,Bottom 25%
+C00559,Rahul Gupta,rahul.gupta559@outlook.com,Chennai,Tamil Nadu,Premium,2024-08-23,2,1,1,1272.23,1272.23,2024-10-27,2025-05-10,51.0,False,Bottom 25%
+C00361,Gurpreet Kaur,,Bengaluru,Karnataka,New,2025-03-26,3,3,0,1265.74,421.91,2025-05-28,2025-06-06,24.0,True,Bottom 25%
+C00863,Rahul Gill,rahul.gill863@hotmail.com,Noida,Uttar Pradesh,Regular,2023-01-05,3,1,1,1245.37,1245.37,2024-04-03,2025-02-21,129.0,False,Bottom 25%
+C00851,Karan Kaur,,Delhi,Delhi,Regular,2025-03-15,2,2,0,1244.48,622.24,2025-05-15,2025-05-29,32.0,True,Bottom 25%
+C01192,Anjali Sandhu,anjali.sandhu1192@outlook.com,Delhi,Delhi,Regular,2025-03-08,1,1,0,1236.0,1236.0,2025-06-16,2025-06-16,14.0,False,Bottom 25%
+C00592,Karan Sharma,karan.sharma592@hotmail.com,Bengaluru,Karnataka,Regular,2025-02-05,3,2,1,1222.92,611.46,2025-03-29,2025-06-17,13.0,True,Bottom 25%
+C00813,Pooja Kapoor,,Ludhiana,Punjab,New,2025-04-05,2,1,1,1217.07,1217.07,2025-04-11,2025-05-21,40.0,False,Bottom 25%
+C00941,Isha Khanna,isha.khanna941@rediffmail.com,Mumbai,Maharashtra,Regular,2024-05-16,2,1,1,1204.84,1204.84,2024-06-20,2024-08-08,326.0,False,Bottom 25%
+C00038,Kavya Gill,kavya.gill38@gmail.com,Gurugram,Haryana,New,2024-10-31,2,1,1,1191.2,1191.2,2025-05-11,2025-06-15,15.0,False,Bottom 25%
+C00335,Divya Khanna,divya.khanna335@rediffmail.com,Chandigarh,Chandigarh,Regular,2023-06-22,1,1,0,1183.1,1183.1,2024-07-12,2024-07-12,353.0,False,Bottom 25%
+C00830,Sahil Sharma,sahil.sharma830@outlook.com,Noida,Uttar Pradesh,Regular,2023-08-10,3,3,0,1172.77,390.92,2024-03-18,2025-02-05,145.0,True,Bottom 25%
+C00420,Anjali Reddy,anjali.reddy420@yahoo.com,Mumbai,Maharashtra,Regular,2024-06-17,2,2,0,1137.86,568.93,2024-07-30,2025-06-17,13.0,True,Bottom 25%
+C00375,Vivaan Nair,vivaan.nair375@gmail.com,Lucknow,Uttar Pradesh,Premium,2024-03-28,2,2,0,1112.58,556.29,2024-08-20,2025-03-01,121.0,True,Bottom 25%
+C00859,Harpreet Sharma,harpreet.sharma859@gmail.com,Amritsar,Punjab,Regular,2025-03-09,1,1,0,1100.05,1100.05,2025-04-23,2025-04-23,68.0,False,Bottom 25%
+C00162,Jaspreet Mehta,jaspreet.mehta162@rediffmail.com,Mumbai,Maharashtra,Regular,2024-07-19,1,1,0,1090.6,1090.6,2024-09-28,2024-09-28,275.0,False,Bottom 25%
+C01066,Varun Nair,varun.nair1066@rediffmail.com,Delhi,Delhi,Regular,2023-06-29,1,1,0,1088.96,1088.96,2025-04-28,2025-04-28,63.0,False,Bottom 25%
+C00925,Anjali Sandhu,anjali.sandhu925@hotmail.com,Mumbai,Maharashtra,Premium,2024-04-19,1,1,0,1058.56,1058.56,2025-05-20,2025-05-20,41.0,False,Bottom 25%
+C00096,Tanvi Kapoor,tanvi.kapoor96@yahoo.com,Hyderabad,Telangana,Regular,2024-03-26,3,2,0,1055.99,528.0,2024-07-22,2025-05-19,42.0,True,Bottom 25%
+C00852,Manish Bhatia,manish.bhatia852@gmail.com,Lucknow,Uttar Pradesh,New,2024-02-03,1,1,0,1053.52,1053.52,2024-10-25,2024-10-25,248.0,False,Bottom 25%
+C00977,Anjali Kapoor,anjali.kapoor977@yahoo.com,Lucknow,Uttar Pradesh,Premium,2023-02-21,2,2,0,1044.81,522.41,2024-07-12,2024-09-13,290.0,True,Bottom 25%
+C01185,Arjun Kapoor,arjun.kapoor1185@rediffmail.com,Chandigarh,Chandigarh,New,2025-02-18,1,1,0,1038.39,1038.39,2025-03-09,2025-03-09,113.0,False,Bottom 25%
+C00216,Rohan Sharma,rohan.sharma216@yahoo.com,Pune,Maharashtra,Regular,2023-11-28,1,1,0,1037.36,1037.36,2024-11-05,2024-11-05,237.0,False,Bottom 25%
+C00512,Riya Gupta,riya.gupta512@hotmail.com,Delhi,Delhi,Premium,2024-06-01,1,1,0,1036.82,1036.82,2025-02-17,2025-02-17,133.0,False,Bottom 25%
+C00954,Nikhil Verma,nikhil.verma954@rediffmail.com,Pune,Maharashtra,Premium,2024-03-01,2,1,1,1024.9,1024.9,2024-07-27,2024-10-03,270.0,False,Bottom 25%
+C00182,Rohan Reddy,rohan.reddy182@hotmail.com,Chennai,Tamil Nadu,Premium,2024-11-29,1,1,0,1012.52,1012.52,2025-05-08,2025-05-08,53.0,False,Bottom 25%
+C00489,Gurpreet Bansal,gurpreet.bansal489@outlook.com,Ahmedabad,Gujarat,Regular,2024-03-16,1,1,0,983.38,983.38,2024-03-31,2024-03-31,456.0,False,Bottom 25%
+C00190,Gurpreet Verma,gurpreet.verma190@rediffmail.com,Noida,Uttar Pradesh,Premium,2024-05-23,3,2,1,958.7,479.35,2024-11-24,2025-04-28,63.0,True,Bottom 25%
+C01097,Gurpreet Bhatia,gurpreet.bhatia1097@hotmail.com,Ahmedabad,Gujarat,Premium,2024-05-21,4,2,2,927.04,463.52,2024-06-09,2025-03-18,104.0,True,Bottom 25%
+C01163,Jaspreet Bansal,,Noida,Uttar Pradesh,Regular,2024-12-06,2,2,0,916.6,458.3,2025-03-06,2025-04-02,89.0,True,Bottom 25%
+C01135,Sneha Joshi,sneha.joshi1135@yahoo.com,Mumbai,Maharashtra,Regular,2024-03-21,2,2,0,913.86,456.93,2024-05-20,2024-10-01,272.0,True,Bottom 25%
+C00541,Aarav Sharma,,Lucknow,Uttar Pradesh,New,2023-05-04,2,1,0,910.14,910.14,2024-07-04,2024-08-18,316.0,False,Bottom 25%
+C01104,Meera Khanna,meera.khanna1104@gmail.com,Ludhiana,Punjab,Premium,2024-07-27,2,2,0,895.65,447.83,2025-01-21,2025-06-23,7.0,True,Bottom 25%
+C00610,Nikhil Malhotra,nikhil.malhotra610@rediffmail.com,Noida,Uttar Pradesh,Premium,2024-12-21,2,2,0,890.76,445.38,2025-02-11,2025-03-15,107.0,True,Bottom 25%
+C00985,Pooja Patel,,Pune,Maharashtra,Regular,2024-11-02,2,2,0,887.86,443.93,2024-11-26,2025-01-08,173.0,True,Bottom 25%
+C00988,Tanvi Singh,tanvi.singh988@gmail.com,Chandigarh,Chandigarh,New,2024-09-27,3,2,1,887.76,443.88,2024-11-28,2025-06-15,15.0,True,Bottom 25%
+C00871,Varun Chopra,varun.chopra871@rediffmail.com,Chandigarh,Chandigarh,Regular,2024-05-02,2,2,0,863.76,431.88,2024-06-23,2025-05-07,54.0,True,Bottom 25%
+C00090,Aarav Kaur,aarav.kaur90@hotmail.com,Ahmedabad,Gujarat,Premium,2023-06-30,3,3,0,860.05,286.68,2025-01-21,2025-05-13,48.0,True,Bottom 25%
+C01134,Riya Nair,riya.nair1134@rediffmail.com,Hyderabad,Telangana,Premium,2024-01-24,1,1,0,807.24,807.24,2025-06-28,2025-06-28,2.0,False,Bottom 25%
+C00495,Simran Joshi,simran.joshi495@hotmail.com,Pune,Maharashtra,Premium,2024-03-24,4,3,0,802.22,267.41,2024-08-12,2025-03-14,108.0,True,Bottom 25%
+C00909,Deepak Khanna,deepak.khanna909@outlook.com,Noida,Uttar Pradesh,Regular,2024-03-31,3,2,0,798.67,399.34,2024-04-13,2024-07-02,363.0,True,Bottom 25%
+C00087,Rahul Gupta,rahul.gupta87@gmail.com,Ludhiana,Punjab,Premium,2024-05-01,1,1,0,797.28,797.28,2024-07-30,2024-07-30,335.0,False,Bottom 25%
+C01181,Priya Sandhu,priya.sandhu1181@hotmail.com,Lucknow,Uttar Pradesh,Regular,2023-05-10,2,1,1,791.33,791.33,2024-11-03,2025-02-19,131.0,False,Bottom 25%
+C00730,Meera Bhatia,meera.bhatia730@gmail.com,Ludhiana,Punjab,Regular,2023-06-10,2,2,0,788.68,394.34,2024-09-05,2025-02-01,149.0,True,Bottom 25%
+C00630,Meera Bansal,meera.bansal630@gmail.com,Amritsar,Punjab,Regular,2023-04-06,1,1,0,787.1,787.1,2025-03-06,2025-03-06,116.0,False,Bottom 25%
+C00618,Karan Sandhu,karan.sandhu618@hotmail.com,Ahmedabad,Gujarat,Regular,2023-11-21,1,1,0,786.7,786.7,2024-02-16,2024-02-16,500.0,False,Bottom 25%
+C01160,Priya Bansal,priya.bansal1160@gmail.com,Ludhiana,Punjab,New,2024-07-01,2,2,0,785.61,392.81,2024-08-05,2024-12-28,184.0,True,Bottom 25%
+C00200,Manish Kaur,manish.kaur200@outlook.com,Hyderabad,Telangana,Premium,2025-02-05,2,2,0,776.97,388.49,2025-03-24,2025-06-04,26.0,True,Bottom 25%
+C00423,Gurpreet Bansal,gurpreet.bansal423@rediffmail.com,Ahmedabad,Gujarat,Regular,2024-12-14,1,1,0,748.37,748.37,2025-05-12,2025-05-12,49.0,False,Bottom 25%
+C00264,Riya Kapoor,riya.kapoor264@gmail.com,Amritsar,Punjab,Premium,2023-04-16,6,2,2,745.56,372.78,2024-01-28,2025-04-19,72.0,True,Bottom 25%
+C00449,Amit Patel,amit.patel449@rediffmail.com,Kolkata,West Bengal,Regular,2025-04-14,3,2,1,697.93,348.97,2025-05-04,2025-06-24,6.0,True,Bottom 25%
+C01093,Jaspreet Sethi,jaspreet.sethi1093@hotmail.com,Bengaluru,Karnataka,Regular,2025-03-17,2,2,0,690.84,345.42,2025-05-19,2025-05-23,38.0,True,Bottom 25%
+C00149,Isha Nair,isha.nair149@hotmail.com,Lucknow,Uttar Pradesh,Regular,2024-05-27,2,1,0,689.27,689.27,2024-11-12,2024-11-30,212.0,False,Bottom 25%
+C00471,Mehak Khanna,mehak.khanna471@yahoo.com,Noida,Uttar Pradesh,Regular,2024-06-17,2,2,0,686.3,343.15,2024-08-14,2024-12-25,187.0,True,Bottom 25%
+C00502,Neha Singh,neha.singh502@gmail.com,Kolkata,West Bengal,Regular,2024-07-03,2,2,0,666.0,333.0,2024-11-24,2024-12-01,211.0,True,Bottom 25%
+C00619,Manish Bhatia,manish.bhatia619@outlook.com,Ahmedabad,Gujarat,Regular,2024-11-12,2,1,0,647.09,647.09,2025-06-08,2025-06-16,14.0,False,Bottom 25%
+C00507,Anjali Kaur,anjali.kaur507@outlook.com,Delhi,Delhi,Regular,2023-07-07,1,1,0,644.76,644.76,2024-09-22,2024-09-22,281.0,False,Bottom 25%
+C00982,Rahul Joshi,rahul.joshi982@rediffmail.com,Bengaluru,Karnataka,Premium,2024-07-28,2,2,0,641.47,320.74,2024-07-30,2024-08-15,319.0,True,Bottom 25%
+C00382,Harpreet Verma,,Noida,Uttar Pradesh,Regular,2024-08-10,2,1,0,635.28,635.28,2024-12-18,2025-06-02,28.0,False,Bottom 25%
+C00286,Rohan Sandhu,rohan.sandhu286@yahoo.com,Chandigarh,Chandigarh,New,2024-04-06,1,1,0,618.0,618.0,2025-05-27,2025-05-27,34.0,False,Bottom 25%
+C01012,Tanvi Bhatia,,Kolkata,West Bengal,Premium,2024-08-03,1,1,0,616.06,616.06,2025-03-12,2025-03-12,110.0,False,Bottom 25%
+C00044,Sneha Iyer,sneha.iyer44@hotmail.com,Noida,Uttar Pradesh,Premium,2024-03-09,1,1,0,614.74,614.74,2024-08-13,2024-08-13,321.0,False,Bottom 25%
+C00915,Ritu Joshi,ritu.joshi915@hotmail.com,Ahmedabad,Gujarat,Premium,2023-01-10,2,2,0,608.25,304.13,2024-11-12,2024-11-24,218.0,True,Bottom 25%
+C00392,Ritu Reddy,ritu.reddy392@outlook.com,Ludhiana,Punjab,Regular,2023-08-30,1,1,0,602.42,602.42,2025-02-17,2025-02-17,133.0,False,Bottom 25%
+C00119,Rohan Sandhu,rohan.sandhu119@rediffmail.com,Amritsar,Punjab,Premium,2023-10-04,1,1,0,585.29,585.29,2025-01-21,2025-01-21,160.0,False,Bottom 25%
+C00270,Sahil Gupta,sahil.gupta270@outlook.com,Noida,Uttar Pradesh,Premium,2024-11-02,1,1,0,582.38,582.38,2024-12-17,2024-12-17,195.0,False,Bottom 25%
+C00088,Tanvi Singh,,Hyderabad,Telangana,Regular,2024-10-06,2,1,0,575.54,575.54,2024-11-18,2025-01-13,168.0,False,Bottom 25%
+C00601,Priya Joshi,priya.joshi601@rediffmail.com,Bengaluru,Karnataka,Regular,2023-03-04,3,2,0,568.69,284.35,2024-03-27,2025-04-22,69.0,True,Bottom 25%
+C01100,Priya Bansal,priya.bansal1100@rediffmail.com,Kolkata,West Bengal,Regular,2023-07-20,1,1,0,556.03,556.03,2024-10-24,2024-10-24,249.0,False,Bottom 25%
+C01080,Vivaan Kaur,vivaan.kaur1080@gmail.com,Bengaluru,Karnataka,Regular,2024-03-12,1,1,0,551.41,551.41,2024-12-19,2024-12-19,193.0,False,Bottom 25%
+C00419,Mehak Sethi,mehak.sethi419@rediffmail.com,Pune,Maharashtra,Premium,2025-03-02,1,1,0,544.83,544.83,2025-04-14,2025-04-14,77.0,False,Bottom 25%
+C00056,Varun Khanna,varun.khanna56@outlook.com,Lucknow,Uttar Pradesh,Premium,2025-04-06,1,1,0,544.13,544.13,2025-05-19,2025-05-19,42.0,False,Bottom 25%
+C00017,Meera Gill,meera.gill17@outlook.com,Amritsar,Punjab,Premium,2023-09-10,1,1,0,526.76,526.76,2024-04-28,2024-04-28,428.0,False,Bottom 25%
+C00185,Neha Gill,neha.gill185@gmail.com,Mumbai,Maharashtra,Regular,2025-04-03,2,1,1,524.74,524.74,2025-05-14,2025-06-25,5.0,False,Bottom 25%
+C00101,Tanvi Sethi,,Bengaluru,Karnataka,Regular,2023-12-27,1,1,0,517.67,517.67,2025-05-30,2025-05-30,31.0,False,Bottom 25%
+C00562,Vivaan Nair,vivaan.nair562@yahoo.com,Jaipur,Rajasthan,Premium,2023-01-13,1,1,0,517.67,517.67,2024-11-18,2024-11-18,224.0,False,Bottom 25%
+C01116,Jaspreet Malhotra,jaspreet.malhotra1116@rediffmail.com,Chandigarh,Chandigarh,Regular,2024-12-08,1,1,0,517.67,517.67,2025-04-13,2025-04-13,78.0,False,Bottom 25%
+C01117,Mehak Kapoor,mehak.kapoor1117@outlook.com,Gurugram,Haryana,Regular,2024-06-13,1,1,0,511.59,511.59,2025-04-17,2025-04-17,74.0,False,Bottom 25%
+C00426,Manish Sandhu,manish.sandhu426@rediffmail.com,Bengaluru,Karnataka,Regular,2023-05-18,1,1,0,463.5,463.5,2025-03-06,2025-03-06,116.0,False,Bottom 25%
+C00961,Gurpreet Mehta,gurpreet.mehta961@rediffmail.com,Chennai,Tamil Nadu,New,2023-12-27,2,2,0,452.74,226.37,2024-05-08,2025-06-03,27.0,True,Bottom 25%
+C00479,Priya Joshi,priya.joshi479@yahoo.com,Kolkata,West Bengal,Regular,2024-01-21,1,1,0,432.24,432.24,2024-11-06,2024-11-06,236.0,False,Bottom 25%
+C00480,Nikhil Bansal,nikhil.bansal480@gmail.com,Pune,Maharashtra,Regular,2023-07-24,2,2,0,430.94,215.47,2024-01-05,2024-08-26,308.0,True,Bottom 25%
+C00782,Arjun Mehta,arjun.mehta782@rediffmail.com,Ahmedabad,Gujarat,Premium,2023-01-08,1,1,0,424.7,424.7,2024-11-04,2024-11-04,238.0,False,Bottom 25%
+C00808,Harpreet Singh,harpreet.singh808@gmail.com,Lucknow,Uttar Pradesh,Premium,2023-01-20,4,2,1,423.33,211.67,2024-02-05,2025-05-14,47.0,True,Bottom 25%
+C00889,Mehak Gupta,mehak.gupta889@gmail.com,Hyderabad,Telangana,Regular,2024-03-07,1,1,0,405.74,405.74,2024-12-02,2024-12-02,210.0,False,Bottom 25%
+C00713,Gurpreet Singh,gurpreet.singh713@gmail.com,Noida,Uttar Pradesh,Premium,2024-08-10,3,1,2,402.41,402.41,2024-08-28,2025-01-25,156.0,False,Bottom 25%
+C00488,Gurpreet Malhotra,gurpreet.malhotra488@rediffmail.com,Amritsar,Punjab,New,2024-07-30,1,1,0,397.09,397.09,2024-09-12,2024-09-12,291.0,False,Bottom 25%
+C01031,Simran Bhatia,simran.bhatia1031@hotmail.com,Unknown,Punjab,Regular,2024-01-25,1,1,0,397.09,397.09,2024-12-28,2024-12-28,184.0,False,Bottom 25%
+C00130,Neha Nair,neha.nair130@yahoo.com,Mumbai,Maharashtra,Regular,2025-01-08,2,1,1,394.16,394.16,2025-01-30,2025-05-24,37.0,False,Bottom 25%
+C00638,Sneha Joshi,sneha.joshi638@outlook.com,Hyderabad,Telangana,Regular,2024-10-19,1,1,0,371.35,371.35,2025-06-02,2025-06-02,28.0,False,Bottom 25%
+C00171,Amit Sethi,amit.sethi171@yahoo.com,Bengaluru,Karnataka,Regular,2025-03-05,3,1,1,368.19,368.19,2025-03-28,2025-06-03,27.0,False,Bottom 25%
+C00869,Amit Reddy,amit.reddy869@outlook.com,Ahmedabad,Gujarat,Regular,2023-12-28,1,1,0,362.7,362.7,2025-01-04,2025-01-04,177.0,False,Bottom 25%
+C00367,Simran Bhatia,simran.bhatia367@hotmail.com,Noida,Uttar Pradesh,Premium,2025-05-18,2,2,0,351.94,175.97,2025-06-07,2025-06-16,14.0,True,Bottom 25%
+C00299,Sneha Malhotra,sneha.malhotra299@gmail.com,Mumbai,Maharashtra,Regular,2025-03-18,1,1,0,346.93,346.93,2025-05-11,2025-05-11,50.0,False,Bottom 25%
+C00531,Deepak Singh,deepak.singh531@rediffmail.com,Ahmedabad,Gujarat,New,2023-08-12,3,1,1,340.18,340.18,2024-08-25,2025-03-14,108.0,False,Bottom 25%
+C00214,Rohan Bhatia,rohan.bhatia214@outlook.com,Ludhiana,Punjab,New,2023-05-29,2,1,1,329.75,329.75,2024-03-28,2024-10-12,261.0,False,Bottom 25%
+C00511,Varun Gill,varun.gill511@gmail.com,Kolkata,West Bengal,New,2024-01-03,3,1,1,308.38,308.38,2024-04-14,2025-03-23,99.0,False,Bottom 25%
+C00659,Deepak Reddy,deepak.reddy659@outlook.com,Amritsar,Punjab,Premium,2024-03-29,1,1,0,306.32,306.32,2025-05-12,2025-05-12,49.0,False,Bottom 25%
+C00172,Anjali Joshi,anjali.joshi172@hotmail.com,Lucknow,Uttar Pradesh,Premium,2024-11-10,2,2,0,299.91,149.96,2025-01-08,2025-01-19,162.0,True,Bottom 25%
+C01112,Ritu Sandhu,ritu.sandhu1112@yahoo.com,Kolkata,West Bengal,Regular,2024-06-05,1,1,0,294.94,294.94,2024-06-06,2024-06-06,389.0,False,Bottom 25%
+C00987,Rohan Gill,rohan.gill987@yahoo.com,Ludhiana,Punjab,Regular,2024-12-02,3,1,2,271.06,271.06,2025-01-11,2025-01-29,152.0,False,Bottom 25%
+C00868,Riya Kaur,riya.kaur868@gmail.com,Mumbai,Maharashtra,Premium,2024-10-10,3,1,1,269.44,269.44,2024-11-16,2025-05-22,39.0,False,Bottom 25%
+C00136,Riya Joshi,riya.joshi136@outlook.com,Hyderabad,Telangana,Regular,2023-02-22,2,1,1,263.57,263.57,2025-04-29,2025-06-22,8.0,False,Bottom 25%
+C00991,Rahul Khanna,rahul.khanna991@outlook.com,Chennai,Tamil Nadu,Premium,2024-05-09,1,1,0,251.2,251.2,2025-04-20,2025-04-20,71.0,False,Bottom 25%
+C00879,Ritu Kapoor,ritu.kapoor879@hotmail.com,Mumbai,Maharashtra,Regular,2025-02-07,1,1,0,246.41,246.41,2025-02-09,2025-02-09,141.0,False,Bottom 25%
+C01065,Vivaan Iyer,,Bengaluru,Karnataka,Regular,2023-09-01,3,2,1,242.19,121.1,2024-04-06,2024-10-11,262.0,True,Bottom 25%
+C00755,Priya Malhotra,priya.malhotra755@yahoo.com,Noida,Uttar Pradesh,New,2024-10-27,1,1,0,241.57,241.57,2024-11-03,2024-11-03,239.0,False,Bottom 25%
+C00336,Sahil Gupta,sahil.gupta336@rediffmail.com,Amritsar,Punjab,Regular,2024-09-11,1,1,0,228.43,228.43,2024-10-31,2024-10-31,242.0,False,Bottom 25%
+C00106,Aditya Sandhu,aditya.sandhu106@hotmail.com,Amritsar,Punjab,Regular,2023-02-21,1,1,0,207.66,207.66,2024-07-25,2024-07-25,340.0,False,Bottom 25%
+C00576,Priya Sethi,priya.sethi576@outlook.com,Ahmedabad,Gujarat,Regular,2024-09-29,4,2,1,206.26,103.13,2024-09-29,2025-04-12,79.0,True,Bottom 25%
+C01200,Harpreet Bhatia,harpreet.bhatia1200@yahoo.com,Noida,Uttar Pradesh,New,2024-07-20,3,1,1,199.96,199.96,2024-10-07,2024-12-19,193.0,False,Bottom 25%
+C00746,Sahil Kaur,sahil.kaur746@hotmail.com,Ahmedabad,Gujarat,Regular,2024-11-05,2,1,0,199.04,199.04,2025-04-07,2025-06-20,10.0,False,Bottom 25%
+C00639,Karan Malhotra,karan.malhotra639@hotmail.com,Noida,Uttar Pradesh,Regular,2023-07-11,1,1,0,189.35,189.35,2025-03-02,2025-03-02,120.0,False,Bottom 25%
+C00796,Deepak Kapoor,deepak.kapoor796@yahoo.com,Amritsar,Punjab,Premium,2023-08-15,1,1,0,188.99,188.99,2024-11-10,2024-11-10,232.0,False,Bottom 25%
+C00432,Tanvi Joshi,tanvi.joshi432@yahoo.com,Noida,Uttar Pradesh,Premium,2024-09-10,1,1,0,172.39,172.39,2025-02-23,2025-02-23,127.0,False,Bottom 25%
+C00274,Priya Mehta,priya.mehta274@outlook.com,Delhi,Delhi,Regular,2024-05-12,2,1,0,169.18,169.18,2024-06-17,2024-12-19,193.0,False,Bottom 25%
+C00225,Deepak Khanna,deepak.khanna225@yahoo.com,Lucknow,Uttar Pradesh,New,2024-04-07,3,2,1,161.08,80.54,2024-08-09,2024-10-23,250.0,True,Bottom 25%
+C00774,Simran Singh,simran.singh774@rediffmail.com,Ahmedabad,Gujarat,Regular,2024-03-01,2,2,0,130.91,65.46,2024-05-03,2024-09-16,287.0,True,Bottom 25%
+C00978,Sneha Gill,sneha.gill978@rediffmail.com,Ahmedabad,Gujarat,Regular,2024-05-31,2,1,0,125.6,125.6,2024-08-03,2025-05-07,54.0,False,Bottom 25%
+C00799,Neha Kaur,neha.kaur799@rediffmail.com,Delhi,Delhi,Regular,2023-12-05,1,1,0,119.9,119.9,2025-03-23,2025-03-23,99.0,False,Bottom 25%
+C00665,Vivaan Reddy,vivaan.reddy665@hotmail.com,Ludhiana,Punjab,Premium,2024-01-05,2,1,1,117.48,117.48,2024-01-18,2024-04-03,453.0,False,Bottom 25%
+C00989,Deepak Nair,deepak.nair989@outlook.com,Ludhiana,Punjab,Regular,2025-04-03,1,1,0,112.77,112.77,2025-04-30,2025-04-30,61.0,False,Bottom 25%
+C00313,Pooja Bhatia,pooja.bhatia313@outlook.com,Bengaluru,Karnataka,New,2025-03-21,1,1,0,101.9,101.9,2025-06-13,2025-06-13,17.0,False,Bottom 25%
+C00311,Gurpreet Nair,gurpreet.nair311@hotmail.com,Mumbai,Maharashtra,Regular,2025-01-04,1,1,0,101.49,101.49,2025-02-25,2025-02-25,125.0,False,Bottom 25%
+C00113,Varun Mehta,varun.mehta113@gmail.com,Mumbai,Maharashtra,New,2023-01-27,1,1,0,99.52,99.52,2025-04-01,2025-04-01,90.0,False,Bottom 25%
+C00603,Harpreet Khanna,harpreet.khanna603@gmail.com,Ahmedabad,Gujarat,Premium,2025-03-11,1,1,0,89.11,89.11,2025-05-18,2025-05-18,43.0,False,Bottom 25%
+C00702,Rahul Mehta,rahul.mehta702@hotmail.com,Noida,Uttar Pradesh,Regular,2023-08-22,2,1,1,84.59,84.59,2025-03-12,2025-06-05,25.0,False,Bottom 25%
+C00707,Riya Gupta,riya.gupta707@gmail.com,Delhi,Delhi,Premium,2024-03-06,2,1,1,56.52,56.52,2024-04-25,2025-03-19,103.0,False,Bottom 25%
+C00254,Tanvi Mehta,,Chandigarh,Chandigarh,Regular,2023-04-27,2,2,0,56.02,28.01,2024-11-23,2025-02-11,139.0,True,Bottom 25%
+C00072,Amit Sharma,amit.sharma72@yahoo.com,Jaipur,Rajasthan,Regular,2023-12-03,1,1,0,37.45,37.45,2024-08-02,2024-08-02,332.0,False,Bottom 25%
+C01048,Harpreet Kapoor,harpreet.kapoor1048@hotmail.com,Chandigarh,Chandigarh,Premium,2024-12-06,2,1,1,29.23,29.23,2025-03-18,2025-04-29,62.0,False,Bottom 25%
+C00001,Harpreet Kaur,harpreet.kaur1@outlook.com,Ludhiana,Punjab,Regular,2023-08-17,1,0,1,0.0,,2025-06-20,2025-06-20,10.0,False,No purchases
+C00005,Deepak Sharma,deepak.sharma5@yahoo.com,Ahmedabad,Gujarat,Regular,2024-03-08,0,0,0,0.0,,,,,False,No purchases
+C00010,Vivaan Reddy,vivaan.reddy10@outlook.com,Ahmedabad,Gujarat,Regular,2025-05-25,1,0,0,0.0,,2025-06-06,2025-06-06,24.0,False,No purchases
+C00014,Ritu Khanna,ritu.khanna14@outlook.com,Delhi,Delhi,Premium,2025-02-25,4,0,3,0.0,,2025-03-21,2025-06-12,18.0,False,No purchases
+C00015,Amit Verma,amit.verma15@outlook.com,Ahmedabad,Gujarat,Regular,2023-10-02,0,0,0,0.0,,,,,False,No purchases
+C00019,Amit Gupta,amit.gupta19@hotmail.com,Chennai,Tamil Nadu,Regular,2025-02-12,0,0,0,0.0,,,,,False,No purchases
+C00036,Rohan Sethi,rohan.sethi36@hotmail.com,Kolkata,West Bengal,Regular,2025-03-14,0,0,0,0.0,,,,,False,No purchases
+C00037,Kavya Patel,kavya.patel37@gmail.com,Chandigarh,Chandigarh,Regular,2024-03-17,1,0,1,0.0,,2024-06-04,2024-06-04,391.0,False,No purchases
+C00043,Rahul Bansal,rahul.bansal43@gmail.com,Noida,Uttar Pradesh,Regular,2024-01-24,1,0,0,0.0,,2025-05-12,2025-05-12,49.0,False,No purchases
+C00065,Nikhil Verma,nikhil.verma65@outlook.com,Noida,Uttar Pradesh,Regular,2024-11-29,0,0,0,0.0,,,,,False,No purchases
+C00069,Anjali Sandhu,anjali.sandhu69@yahoo.com,Ahmedabad,Gujarat,Premium,2023-06-13,0,0,0,0.0,,,,,False,No purchases
+C00073,Aditya Iyer,,Pune,Maharashtra,New,2024-11-26,0,0,0,0.0,,,,,False,No purchases
+C00075,Neha Verma,neha.verma75@rediffmail.com,Chandigarh,Chandigarh,Premium,2023-12-20,1,0,0,0.0,,2024-08-01,2024-08-01,333.0,False,No purchases
+C00076,Anjali Sandhu,anjali.sandhu76@rediffmail.com,Kolkata,West Bengal,New,2024-01-30,0,0,0,0.0,,,,,False,No purchases
+C00091,Jaspreet Kapoor,jaspreet.kapoor91@gmail.com,Hyderabad,Telangana,New,2023-09-13,0,0,0,0.0,,,,,False,No purchases
+C00095,Riya Gill,riya.gill95@yahoo.com,Mumbai,Maharashtra,Regular,2024-10-14,0,0,0,0.0,,,,,False,No purchases
+C00099,Kavya Chopra,kavya.chopra99@hotmail.com,Chennai,Tamil Nadu,Regular,2023-03-05,1,0,0,0.0,,2025-02-17,2025-02-17,133.0,False,No purchases
+C00115,Harpreet Reddy,,Chandigarh,Chandigarh,Premium,2024-12-01,0,0,0,0.0,,,,,False,No purchases
+C00125,Neha Khanna,neha.khanna125@rediffmail.com,Ludhiana,Punjab,Regular,2023-03-29,0,0,0,0.0,,,,,False,No purchases
+C00142,Mehak Kaur,mehak.kaur142@yahoo.com,Ahmedabad,Gujarat,Regular,2023-08-05,1,0,1,0.0,,2024-10-19,2024-10-19,254.0,False,No purchases
+C00150,Isha Singh,isha.singh150@gmail.com,Kolkata,West Bengal,Premium,2024-03-18,0,0,0,0.0,,,,,False,No purchases
+C00155,Anjali Chopra,anjali.chopra155@gmail.com,Unknown,Rajasthan,Regular,2023-06-14,1,0,0,0.0,,2025-01-27,2025-01-27,154.0,False,No purchases
+C00165,Riya Reddy,riya.reddy165@rediffmail.com,Hyderabad,Telangana,Regular,2024-01-28,0,0,0,0.0,,,,,False,No purchases
+C00166,Divya Kapoor,divya.kapoor166@yahoo.com,Lucknow,Uttar Pradesh,Regular,2023-03-13,0,0,0,0.0,,,,,False,No purchases
+C00170,Manish Bansal,manish.bansal170@outlook.com,Hyderabad,Telangana,New,2023-07-13,0,0,0,0.0,,,,,False,No purchases
+C00173,Harpreet Gupta,harpreet.gupta173@gmail.com,Hyderabad,Telangana,New,2024-05-29,2,0,0,0.0,,2024-10-24,2025-04-06,85.0,False,No purchases
+C00176,Neha Chopra,neha.chopra176@hotmail.com,Kolkata,West Bengal,New,2023-03-24,0,0,0,0.0,,,,,False,No purchases
+C00179,Ritu Nair,ritu.nair179@gmail.com,Unknown,Delhi,Premium,2023-04-11,1,0,1,0.0,,2024-10-25,2024-10-25,248.0,False,No purchases
+C00195,Ritu Nair,ritu.nair195@hotmail.com,Pune,Maharashtra,Regular,2023-07-25,0,0,0,0.0,,,,,False,No purchases
+C00198,Isha Singh,isha.singh198@yahoo.com,Amritsar,Punjab,Premium,2024-11-23,0,0,0,0.0,,,,,False,No purchases
+C00205,Manish Gupta,manish.gupta205@hotmail.com,Bengaluru,Karnataka,New,2024-11-17,0,0,0,0.0,,,,,False,No purchases
+C00207,Kavya Kaur,kavya.kaur207@hotmail.com,Gurugram,Haryana,New,2024-02-22,0,0,0,0.0,,,,,False,No purchases
+C00217,Neha Verma,neha.verma217@hotmail.com,Amritsar,Punjab,Premium,2023-04-27,0,0,0,0.0,,,,,False,No purchases
+C00223,Divya Sethi,divya.sethi223@outlook.com,Chennai,Tamil Nadu,Regular,2024-09-03,1,0,0,0.0,,2025-01-19,2025-01-19,162.0,False,No purchases
+C00226,Kavya Chopra,kavya.chopra226@hotmail.com,Gurugram,Haryana,Premium,2024-03-01,0,0,0,0.0,,,,,False,No purchases
+C00228,Riya Singh,riya.singh228@gmail.com,Chandigarh,Chandigarh,Regular,2024-03-18,1,0,1,0.0,,2025-06-10,2025-06-10,20.0,False,No purchases
+C00233,Deepak Kaur,deepak.kaur233@rediffmail.com,Pune,Maharashtra,Premium,2023-04-28,0,0,0,0.0,,,,,False,No purchases
+C00244,Riya Kapoor,riya.kapoor244@outlook.com,Jaipur,Rajasthan,Regular,2023-08-14,1,0,0,0.0,,2024-04-21,2024-04-21,435.0,False,No purchases
+C00245,Divya Verma,divya.verma245@yahoo.com,Ludhiana,Punjab,Premium,2023-08-05,1,0,0,0.0,,2024-06-25,2024-06-25,370.0,False,No purchases
+C00251,Anjali Mehta,anjali.mehta251@rediffmail.com,Ahmedabad,Gujarat,Premium,2025-05-01,0,0,0,0.0,,,,,False,No purchases
+C00260,Sahil Verma,sahil.verma260@rediffmail.com,Pune,Maharashtra,Regular,2023-11-14,0,0,0,0.0,,,,,False,No purchases
+C00268,Vivaan Chopra,vivaan.chopra268@outlook.com,Chandigarh,Chandigarh,Premium,2024-07-25,1,0,1,0.0,,2025-01-09,2025-01-09,172.0,False,No purchases
+C00281,Meera Patel,meera.patel281@rediffmail.com,Unknown,Maharashtra,Premium,2024-04-17,1,0,1,0.0,,2024-05-30,2024-05-30,396.0,False,No purchases
+C00283,Nikhil Bhatia,nikhil.bhatia283@outlook.com,Amritsar,Punjab,Regular,2024-10-18,1,0,1,0.0,,2025-06-05,2025-06-05,25.0,False,No purchases
+C00291,Divya Sharma,divya.sharma291@gmail.com,Noida,Uttar Pradesh,Regular,2023-09-20,3,0,0,0.0,,2024-05-21,2025-02-13,137.0,False,No purchases
+C00293,Priya Reddy,priya.reddy293@gmail.com,Mumbai,Maharashtra,Regular,2023-09-02,0,0,0,0.0,,,,,False,No purchases
+C00297,Karan Singh,karan.singh297@outlook.com,Chennai,Tamil Nadu,Regular,2024-06-22,1,0,0,0.0,,2024-10-17,2024-10-17,256.0,False,No purchases
+C00300,Amit Kaur,amit.kaur300@rediffmail.com,Ahmedabad,Gujarat,Regular,2025-02-13,0,0,0,0.0,,,,,False,No purchases
+C00318,Aditya Sethi,aditya.sethi318@rediffmail.com,Amritsar,Punjab,Regular,2024-02-12,1,0,0,0.0,,2024-05-22,2024-05-22,404.0,False,No purchases
+C00325,Harpreet Mehta,harpreet.mehta325@outlook.com,Ahmedabad,Gujarat,Regular,2023-08-18,0,0,0,0.0,,,,,False,No purchases
+C00337,Ritu Sethi,ritu.sethi337@gmail.com,Ludhiana,Punjab,New,2023-02-16,1,0,0,0.0,,2024-02-27,2024-02-27,489.0,False,No purchases
+C00340,Riya Reddy,riya.reddy340@hotmail.com,Ahmedabad,Gujarat,Regular,2024-04-09,0,0,0,0.0,,,,,False,No purchases
+C00352,Sneha Verma,sneha.verma352@rediffmail.com,Kolkata,West Bengal,Regular,2024-01-07,0,0,0,0.0,,,,,False,No purchases
+C00359,Priya Sethi,priya.sethi359@rediffmail.com,Pune,Maharashtra,Regular,2024-06-05,2,0,2,0.0,,2025-03-26,2025-06-21,9.0,False,No purchases
+C00360,Jaspreet Sethi,jaspreet.sethi360@hotmail.com,Mumbai,Maharashtra,Regular,2023-01-18,0,0,0,0.0,,,,,False,No purchases
+C00368,Vivaan Gupta,vivaan.gupta368@yahoo.com,Chennai,Tamil Nadu,New,2023-11-29,0,0,0,0.0,,,,,False,No purchases
+C00380,Aarav Khanna,aarav.khanna380@yahoo.com,Noida,Uttar Pradesh,New,2024-10-30,1,0,1,0.0,,2025-01-05,2025-01-05,176.0,False,No purchases
+C00396,Jaspreet Kaur,jaspreet.kaur396@outlook.com,Jaipur,Rajasthan,Regular,2024-09-21,0,0,0,0.0,,,,,False,No purchases
+C00401,Ritu Sethi,ritu.sethi401@gmail.com,Chandigarh,Chandigarh,New,2024-07-14,0,0,0,0.0,,,,,False,No purchases
+C00418,Deepak Verma,deepak.verma418@rediffmail.com,Amritsar,Punjab,Premium,2023-08-28,0,0,0,0.0,,,,,False,No purchases
+C00425,Deepak Reddy,deepak.reddy425@yahoo.com,Mumbai,Maharashtra,New,2024-04-19,0,0,0,0.0,,,,,False,No purchases
+C00429,Divya Bhatia,divya.bhatia429@gmail.com,Ludhiana,Punjab,Premium,2025-04-03,0,0,0,0.0,,,,,False,No purchases
+C00446,Aarav Sharma,aarav.sharma446@rediffmail.com,Chennai,Tamil Nadu,Regular,2023-01-13,0,0,0,0.0,,,,,False,No purchases
+C00448,Gurpreet Sandhu,gurpreet.sandhu448@yahoo.com,Unknown,Gujarat,Regular,2023-04-09,0,0,0,0.0,,,,,False,No purchases
+C00453,Harpreet Sharma,harpreet.sharma453@yahoo.com,Lucknow,Uttar Pradesh,Premium,2024-05-26,0,0,0,0.0,,,,,False,No purchases
+C00461,Varun Singh,varun.singh461@rediffmail.com,Pune,Maharashtra,New,2024-09-20,0,0,0,0.0,,,,,False,No purchases
+C00486,Deepak Sandhu,,Unknown,Tamil Nadu,Premium,2024-01-04,0,0,0,0.0,,,,,False,No purchases
+C00494,Mehak Gupta,mehak.gupta494@outlook.com,Pune,Maharashtra,Premium,2024-04-11,0,0,0,0.0,,,,,False,No purchases
+C00506,Jaspreet Nair,jaspreet.nair506@rediffmail.com,Noida,Uttar Pradesh,Premium,2023-03-28,1,0,1,0.0,,2025-02-06,2025-02-06,144.0,False,No purchases
+C00509,Kavya Mehta,kavya.mehta509@rediffmail.com,Hyderabad,Telangana,New,2024-10-22,0,0,0,0.0,,,,,False,No purchases
+C00514,Aarav Reddy,aarav.reddy514@gmail.com,Mumbai,Maharashtra,Regular,2023-08-19,0,0,0,0.0,,,,,False,No purchases
+C00526,Jaspreet Chopra,jaspreet.chopra526@yahoo.com,Gurugram,Haryana,Premium,2025-05-13,0,0,0,0.0,,,,,False,No purchases
+C00529,Meera Malhotra,meera.malhotra529@hotmail.com,Hyderabad,Telangana,Regular,2024-08-18,1,0,0,0.0,,2025-03-15,2025-03-15,107.0,False,No purchases
+C00545,Divya Mehta,,Hyderabad,Telangana,Premium,2023-08-07,1,0,1,0.0,,2024-11-06,2024-11-06,236.0,False,No purchases
+C00546,Rohan Sandhu,rohan.sandhu546@hotmail.com,Kolkata,West Bengal,Regular,2023-08-11,1,0,0,0.0,,2024-08-04,2024-08-04,330.0,False,No purchases
+C00571,Karan Verma,karan.verma571@hotmail.com,Chennai,Tamil Nadu,Regular,2023-11-26,0,0,0,0.0,,,,,False,No purchases
+C00593,Arjun Gill,arjun.gill593@yahoo.com,Chandigarh,Chandigarh,Regular,2023-01-13,0,0,0,0.0,,,,,False,No purchases
+C00606,Meera Iyer,meera.iyer606@hotmail.com,Ludhiana,Punjab,Premium,2024-01-02,1,0,0,0.0,,2025-04-08,2025-04-08,83.0,False,No purchases
+C00613,Vivaan Reddy,vivaan.reddy613@yahoo.com,Kolkata,West Bengal,Regular,2024-06-23,0,0,0,0.0,,,,,False,No purchases
+C00615,Nikhil Chopra,nikhil.chopra615@gmail.com,Ludhiana,Punjab,Premium,2024-08-23,0,0,0,0.0,,,,,False,No purchases
+C00623,Mehak Singh,mehak.singh623@outlook.com,Delhi,Delhi,Premium,2023-06-21,0,0,0,0.0,,,,,False,No purchases
+C00625,Aditya Malhotra,aditya.malhotra625@gmail.com,Mumbai,Maharashtra,Regular,2023-01-02,0,0,0,0.0,,,,,False,No purchases
+C00645,Simran Sethi,simran.sethi645@rediffmail.com,Noida,Uttar Pradesh,Premium,2024-08-08,1,0,1,0.0,,2024-12-03,2024-12-03,209.0,False,No purchases
+C00646,Divya Gupta,divya.gupta646@hotmail.com,Chandigarh,Chandigarh,New,2023-06-21,0,0,0,0.0,,,,,False,No purchases
+C00649,Ritu Singh,ritu.singh649@hotmail.com,Chandigarh,Chandigarh,Regular,2024-02-11,0,0,0,0.0,,,,,False,No purchases
+C00656,Sneha Verma,sneha.verma656@outlook.com,Bengaluru,Karnataka,Regular,2023-09-01,0,0,0,0.0,,,,,False,No purchases
+C00668,Deepak Joshi,deepak.joshi668@rediffmail.com,Kolkata,West Bengal,Regular,2023-12-19,1,0,0,0.0,,2024-11-18,2024-11-18,224.0,False,No purchases
+C00679,Meera Nair,meera.nair679@yahoo.com,Delhi,Delhi,Regular,2025-02-22,0,0,0,0.0,,,,,False,No purchases
+C00685,Meera Khanna,meera.khanna685@outlook.com,Amritsar,Punjab,Regular,2024-04-27,2,0,2,0.0,,2024-11-03,2025-01-17,164.0,False,No purchases
+C00686,Neha Khanna,,Ahmedabad,Gujarat,Premium,2023-12-10,1,0,1,0.0,,2024-05-29,2024-05-29,397.0,False,No purchases
+C00687,Amit Malhotra,amit.malhotra687@outlook.com,Delhi,Delhi,New,2025-03-18,0,0,0,0.0,,,,,False,No purchases
+C00691,Deepak Gupta,deepak.gupta691@yahoo.com,Amritsar,Punjab,New,2024-02-24,0,0,0,0.0,,,,,False,No purchases
+C00703,Rohan Patel,rohan.patel703@gmail.com,Lucknow,Uttar Pradesh,Regular,2024-05-31,3,0,3,0.0,,2024-07-10,2025-03-21,101.0,False,No purchases
+C00719,Pooja Gill,pooja.gill719@outlook.com,Kolkata,West Bengal,Regular,2025-01-20,0,0,0,0.0,,,,,False,No purchases
+C00727,Simran Sethi,simran.sethi727@rediffmail.com,Lucknow,Uttar Pradesh,New,2024-11-16,0,0,0,0.0,,,,,False,No purchases
+C00729,Amit Joshi,amit.joshi729@hotmail.com,Pune,Maharashtra,Premium,2025-05-09,0,0,0,0.0,,,,,False,No purchases
+C00738,Varun Reddy,varun.reddy738@hotmail.com,Gurugram,Haryana,Premium,2024-07-27,0,0,0,0.0,,,,,False,No purchases
+C00741,Nikhil Nair,nikhil.nair741@rediffmail.com,Chennai,Tamil Nadu,Regular,2024-12-19,0,0,0,0.0,,,,,False,No purchases
+C00749,Ritu Mehta,ritu.mehta749@rediffmail.com,Lucknow,Uttar Pradesh,Premium,2025-01-18,1,0,1,0.0,,2025-02-27,2025-02-27,123.0,False,No purchases
+C00754,Ritu Khanna,ritu.khanna754@yahoo.com,Jaipur,Rajasthan,Premium,2023-08-03,1,0,0,0.0,,2024-05-08,2024-05-08,418.0,False,No purchases
+C00756,Karan Kapoor,karan.kapoor756@outlook.com,Chennai,Tamil Nadu,Premium,2023-04-29,0,0,0,0.0,,,,,False,No purchases
+C00766,Divya Gill,divya.gill766@yahoo.com,Gurugram,Haryana,Premium,2024-10-10,0,0,0,0.0,,,,,False,No purchases
+C00800,Gurpreet Reddy,gurpreet.reddy800@outlook.com,Chandigarh,Chandigarh,New,2023-03-13,2,0,2,0.0,,2024-01-18,2024-04-21,435.0,False,No purchases
+C00809,Harpreet Sharma,harpreet.sharma809@rediffmail.com,Gurugram,Haryana,Premium,2024-02-19,2,0,1,0.0,,2024-02-20,2025-05-27,34.0,False,No purchases
+C00817,Amit Verma,amit.verma817@yahoo.com,Jaipur,Rajasthan,Regular,2025-03-21,0,0,0,0.0,,,,,False,No purchases
+C00831,Riya Joshi,riya.joshi831@yahoo.com,Amritsar,Punjab,Premium,2024-02-25,0,0,0,0.0,,,,,False,No purchases
+C00848,Riya Mehta,riya.mehta848@rediffmail.com,Pune,Maharashtra,Regular,2024-05-10,0,0,0,0.0,,,,,False,No purchases
+C00853,Aarav Singh,aarav.singh853@yahoo.com,Gurugram,Haryana,Regular,2024-09-06,0,0,0,0.0,,,,,False,No purchases
+C00866,Jaspreet Gill,jaspreet.gill866@rediffmail.com,Bengaluru,Karnataka,Regular,2025-02-27,0,0,0,0.0,,,,,False,No purchases
+C00881,Pooja Bansal,pooja.bansal881@yahoo.com,Gurugram,Haryana,Premium,2023-05-04,1,0,0,0.0,,2024-04-22,2024-04-22,434.0,False,No purchases
+C00888,Manish Sandhu,manish.sandhu888@hotmail.com,Gurugram,Haryana,Premium,2023-05-30,0,0,0,0.0,,,,,False,No purchases
+C00900,Divya Bansal,divya.bansal900@hotmail.com,Mumbai,Maharashtra,Premium,2024-01-07,0,0,0,0.0,,,,,False,No purchases
+C00901,Simran Gill,simran.gill901@yahoo.com,Bengaluru,Karnataka,Regular,2025-05-24,0,0,0,0.0,,,,,False,No purchases
+C00907,Harpreet Gupta,harpreet.gupta907@rediffmail.com,Amritsar,Punjab,Regular,2023-06-24,0,0,0,0.0,,,,,False,No purchases
+C00908,Gurpreet Malhotra,gurpreet.malhotra908@outlook.com,Gurugram,Haryana,Regular,2024-05-02,0,0,0,0.0,,,,,False,No purchases
+C00916,Nikhil Nair,nikhil.nair916@yahoo.com,Kolkata,West Bengal,Regular,2023-01-08,1,0,0,0.0,,2024-09-19,2024-09-19,284.0,False,No purchases
+C00918,Jaspreet Bansal,jaspreet.bansal918@hotmail.com,Gurugram,Haryana,Regular,2023-09-27,0,0,0,0.0,,,,,False,No purchases
+C00942,Karan Khanna,karan.khanna942@outlook.com,Pune,Maharashtra,Regular,2024-04-24,1,0,1,0.0,,2025-03-09,2025-03-09,113.0,False,No purchases
+C00946,Pooja Bhatia,pooja.bhatia946@outlook.com,Delhi,Delhi,Premium,2023-03-06,0,0,0,0.0,,,,,False,No purchases
+C00962,Manish Chopra,manish.chopra962@outlook.com,Gurugram,Haryana,Premium,2025-02-21,0,0,0,0.0,,,,,False,No purchases
+C00964,Tanvi Khanna,tanvi.khanna964@outlook.com,Noida,Uttar Pradesh,Regular,2024-04-08,0,0,0,0.0,,,,,False,No purchases
+C00981,Sneha Kapoor,sneha.kapoor981@yahoo.com,Bengaluru,Karnataka,Regular,2023-05-19,0,0,0,0.0,,,,,False,No purchases
+C01004,Kavya Reddy,kavya.reddy1004@yahoo.com,Kolkata,West Bengal,New,2023-11-16,1,0,1,0.0,,2024-06-12,2024-06-12,383.0,False,No purchases
+C01006,Manish Patel,manish.patel1006@yahoo.com,Gurugram,Haryana,Premium,2024-12-06,0,0,0,0.0,,,,,False,No purchases
+C01015,Karan Bansal,karan.bansal1015@hotmail.com,Hyderabad,Telangana,Regular,2023-06-17,1,0,0,0.0,,2024-04-03,2024-04-03,453.0,False,No purchases
+C01017,Amit Patel,amit.patel1017@yahoo.com,Ahmedabad,Gujarat,New,2023-07-01,0,0,0,0.0,,,,,False,No purchases
+C01022,Vivaan Reddy,vivaan.reddy1022@rediffmail.com,Chennai,Tamil Nadu,Regular,2025-01-22,1,0,1,0.0,,2025-03-03,2025-03-03,119.0,False,No purchases
+C01037,Sahil Joshi,sahil.joshi1037@hotmail.com,Hyderabad,Telangana,Premium,2023-03-23,0,0,0,0.0,,,,,False,No purchases
+C01046,Riya Gupta,riya.gupta1046@outlook.com,Chandigarh,Chandigarh,Regular,2024-06-23,1,0,1,0.0,,2025-03-19,2025-03-19,103.0,False,No purchases
+C01052,Priya Patel,priya.patel1052@gmail.com,Ludhiana,Punjab,Premium,2024-04-21,1,0,1,0.0,,2024-09-12,2024-09-12,291.0,False,No purchases
+C01053,Arjun Patel,arjun.patel1053@rediffmail.com,Ahmedabad,Gujarat,Regular,2024-02-28,0,0,0,0.0,,,,,False,No purchases
+C01055,Priya Iyer,priya.iyer1055@gmail.com,Ahmedabad,Gujarat,Regular,2023-11-04,2,0,1,0.0,,2024-12-30,2025-04-08,83.0,False,No purchases
+C01062,Anjali Malhotra,anjali.malhotra1062@yahoo.com,Chandigarh,Chandigarh,Regular,2025-05-10,1,0,0,0.0,,2025-05-29,2025-05-29,32.0,False,No purchases
+C01069,Riya Kapoor,riya.kapoor1069@outlook.com,Mumbai,Maharashtra,New,2025-02-26,0,0,0,0.0,,,,,False,No purchases
+C01071,Sneha Kapoor,sneha.kapoor1071@gmail.com,Chandigarh,Chandigarh,Premium,2023-02-15,3,0,2,0.0,,2024-06-05,2025-05-22,39.0,False,No purchases
+C01074,Rahul Chopra,rahul.chopra1074@yahoo.com,Delhi,Delhi,Regular,2023-10-11,0,0,0,0.0,,,,,False,No purchases
+C01094,Jaspreet Reddy,jaspreet.reddy1094@gmail.com,Amritsar,Punjab,Regular,2024-12-29,2,0,2,0.0,,2025-03-26,2025-04-06,85.0,False,No purchases
+C01107,Kavya Khanna,,Delhi,Delhi,Regular,2023-05-23,0,0,0,0.0,,,,,False,No purchases
+C01111,Nikhil Sandhu,nikhil.sandhu1111@hotmail.com,Gurugram,Haryana,Premium,2025-03-18,1,0,1,0.0,,2025-06-19,2025-06-19,11.0,False,No purchases
+C01120,Vivaan Chopra,vivaan.chopra1120@gmail.com,Chennai,Tamil Nadu,Regular,2024-04-09,0,0,0,0.0,,,,,False,No purchases
+C01130,Anjali Singh,anjali.singh1130@rediffmail.com,Amritsar,Punjab,Premium,2023-06-07,2,0,1,0.0,,2024-09-07,2025-05-18,43.0,False,No purchases
+C01137,Arjun Khanna,,Jaipur,Rajasthan,Premium,2024-03-18,0,0,0,0.0,,,,,False,No purchases
+C01140,Mehak Sethi,mehak.sethi1140@yahoo.com,Ahmedabad,Gujarat,Premium,2023-12-12,0,0,0,0.0,,,,,False,No purchases
+C01142,Aarav Sandhu,aarav.sandhu1142@rediffmail.com,Chandigarh,Chandigarh,Regular,2024-12-02,0,0,0,0.0,,,,,False,No purchases
+C01145,Arjun Singh,arjun.singh1145@rediffmail.com,Gurugram,Haryana,Premium,2024-01-20,0,0,0,0.0,,,,,False,No purchases
+C01153,Jaspreet Iyer,jaspreet.iyer1153@gmail.com,Chandigarh,Chandigarh,Regular,2023-03-14,0,0,0,0.0,,,,,False,No purchases
+C01154,Neha Gill,neha.gill1154@hotmail.com,Ludhiana,Punjab,Premium,2024-10-30,3,0,2,0.0,,2024-12-11,2025-04-29,62.0,False,No purchases
+C01155,Ritu Verma,ritu.verma1155@hotmail.com,Jaipur,Rajasthan,Premium,2023-06-05,2,0,2,0.0,,2024-02-09,2025-05-13,48.0,False,No purchases
+C01156,Meera Bansal,meera.bansal1156@gmail.com,Kolkata,West Bengal,New,2024-12-25,0,0,0,0.0,,,,,False,No purchases
+C01189,Anjali Bhatia,anjali.bhatia1189@hotmail.com,Ahmedabad,Gujarat,Premium,2023-04-17,1,0,1,0.0,,2024-02-07,2024-02-07,509.0,False,No purchases
+C01197,Rahul Chopra,rahul.chopra1197@gmail.com,Unknown,Punjab,Regular,2024-08-05,0,0,0,0.0,,,,,False,No purchases
+C01198,Rohan Kaur,rohan.kaur1198@hotmail.com,Gurugram,Haryana,Regular,2024-03-04,1,0,0,0.0,,2024-08-28,2024-08-28,306.0,False,No purchases

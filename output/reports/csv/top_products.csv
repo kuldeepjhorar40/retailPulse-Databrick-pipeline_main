@@ -1,0 +1,21 @@
+product_id,product_name,category,brand,price,units_sold,revenue_orders,revenue,avg_discount_pct,returned_orders,revenue_rank,category_rank
+P00165,Kiwa Racket Max,Sports,Lumo,3944.66,517,297,1889492.08,7.21,25,1,1
+P00752,Vento Board Game Max,Toys,Urbanly,2832.3,692,391,1814937.62,7.26,37,2,1
+P00162,Zenix Football Classic,Sports,Lumo,6431.88,294,170,1747220.13,7.34,16,3,2
+P00925,Pyrex Keyboard Pro,Electronics,Pyrex,56771.82,7,4,394564.15,3.33,1,4,1
+P00630,Aster Serum Pro,Beauty,Lumo,1281.13,302,179,357178.89,7.71,19,5,1
+P00678,Kiwa Webcam Classic,Electronics,Brio,13109.64,26,12,319219.73,7.08,0,6,2
+P00447,Pyrex Webcam Max,Electronics,Urbanly,56143.34,5,3,280716.7,0.0,0,7,3
+P00923,Vento Sneakers Pro,Fashion,Urbanly,4543.38,57,30,246251.17,6.21,3,8,1
+P00736,Pyrex Webcam Lite,Electronics,Urbanly,43277.04,6,3,233696.02,5.0,1,9,4
+P00764,Lumo Yoga Mat Lite,Sports,Nova,9338.83,24,12,200784.86,8.33,1,10,3
+P00100,Nova Speaker Mini,Electronics,Orbit,47156.64,4,1,150901.25,20.0,0,11,5
+P00220,Lumo Football Max,Sports,Nova,10410.03,15,9,150424.94,3.0,0,12,4
+P00184,Brio Power Bank Classic,Electronics,Nova,37015.9,4,2,140660.42,6.67,1,13,6
+P00519,Brio Power Bank Plus,Electronics,Aster,27390.37,5,2,131473.78,2.5,0,14,7
+P00930,Nova Football Lite,Sports,Vento,5483.28,25,10,130776.22,5.0,1,15,5
+P00068,Lumo Water Bottle Classic,Home & Kitchen,Aster,647.09,216,132,128738.56,7.76,7,16,1
+P00808,Brio Webcam Max,Electronics,Aster,20499.16,7,3,125044.87,7.5,0,17,8
+P00538,Brio Air Fryer Lite,Home & Kitchen,Lumo,12709.13,11,6,123278.56,8.75,1,18,2
+P00788,Vento Football Plus,Sports,Brio,8839.11,14,7,114908.43,7.5,0,19,6
+P00905,Nova Speaker Lite,Electronics,Lumo,1245.37,95,61,110152.96,6.99,7,20,9

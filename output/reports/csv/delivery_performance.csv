@@ -1,0 +1,7 @@
+carrier,deliveries,completed,in_transit,returned,late_deliveries,on_time_deliveries,avg_delivery_days,avg_delay_days,on_time_pct
+BlueDart,812.0,810.0,2.0,63.0,393.0,417.0,4.92,0.45,51.48
+Delhivery,774.0,772.0,2.0,61.0,359.0,413.0,4.98,0.47,53.5
+Ecom Express,788.0,784.0,4.0,66.0,354.0,430.0,4.89,0.39,54.85
+India Post,836.0,833.0,3.0,64.0,393.0,440.0,4.93,0.47,52.82
+Unknown,90.0,89.0,1.0,8.0,41.0,48.0,4.93,0.31,53.93
+XpressBees,886.0,882.0,4.0,80.0,407.0,475.0,4.91,0.4,53.85

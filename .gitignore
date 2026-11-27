@@ -1,0 +1,17 @@
+﻿# Python environment and cache
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Spark temporary files
+.sparkStaging/
+
+# Generated output: ignore temporary and bulky files
+output/lakehouse/
+output/logs/
+output/tmp/
+
+# Excel temporary lock files
+~$*.xlsx
+output/reports/~$*.xlsx

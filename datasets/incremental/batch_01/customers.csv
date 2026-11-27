@@ -1,0 +1,104 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,segment
+C01285,Kavya,Bansal,kavya.bansal1285@rediffmail.com,+917357606481,Hyderabad,Telangana,2025-06-14,Regular
+C01224,Priya,Kapoor,priya.kapoor1224@gmail.com,+916947380799,Ludhiana,Punjab,2025-06-03,Regular
+C01225,Ritu,Mehta,RITU.MEHTA1225@OUTLOOK.COM,+919336723555,Delhi,Delhi,2025-07-17,Regular
+C01250,Aditya,Singh,aditya.singh1250@gmail.com,+917435796641,Mumbai,Maharashtra,2025-06-30,New
+C01258,Gurpreet,Sethi,gurpreet.sethi1258@yahoo.com,+917905498869,Ludhiana,Punjab,2025-06-12,Premium
+C01265,Anjali,Chopra,anjali.chopra1265@outlook.com,+917702792763,Delhi,Delhi,2025-06-07,Regular
+C01209,Anjali,Singh,anjali.singh1209@yahoo.com,+916600499175,Noida,Uttar Pradesh,2025-07-12,Regular
+C01283,Divya,Khanna,divya.khanna1283@rediffmail.com,+919017572124,Amritsar,Punjab,2025-07-06,Regular
+C01240,Aditya,Reddy,aditya.reddy1240@rediffmail.com,+917464526368,Delhi,Delhi,2025-07-03,Premium
+C01241,Simran,Gupta,simran.gupta1241@outlook.com,+919634973768,Jaipur,Rajasthan,2025-06-02,New
+C01216,Aarav,Reddy,aarav.reddy1216@gmail.com,+917585083990,Delhi,Delhi,2025-07-20,Regular
+C01237,Anjali,Reddy,anjali.reddy1237@outlook.com,+919657279905,Chandigarh,Chandigarh,2025-07-06,Regular
+C01254,Arjun,Nair,arjun.nair1254@hotmail.com,+916049588202,Amritsar,Punjab,2025-06-29,Regular
+C01277,Kavya,Kapoor,kavya.kapoor1277@yahoo.com,+916970710780,Jaipur,Rajasthan,2025-06-29,Premium
+C01284,Sahil,Joshi,sahil.joshi1284@rediffmail.com,+918179430728,Delhi,Delhi,2025-06-20,Regular
+C01220,Nikhil,Joshi,nikhil.joshi1220@gmail.com,+917397839477,Gurugram,Haryana,2025-06-23,Regular
+C01214,Neha,Verma,neha.verma1214@yahoo.com,+919103539638,Hyderabad,Telangana,2025-06-03,Premium
+C01234,Ritu,Bhatia,ritu.bhatia1234@gmail.com,+919311553291,Gurugram,Haryana,2025-06-27,Regular
+C01288,Sahil,Patel,sahil.patel1288@outlook.com,+919773725465,Delhi,Delhi,2025-06-01,Regular
+C01282,Gurpreet,Joshi,gurpreet.joshi1282@rediffmail.com,+919995050944,Noida,Uttar Pradesh,2025-06-08,Regular
+C01256,Gurpreet,Malhotra,gurpreet.malhotra1256@rediffmail.com,+919934467946,Bengaluru,Karnataka,2025-06-26,Regular
+C01273,Rahul,Kaur,rahul.kaur1273@outlook.com,+919128463116,Chennai,Tamil Nadu,2025-07-10,Regular
+C01242,Amit,Chopra,amit.chopra1242@rediffmail.com,+917596157172,Mumbai,Maharashtra,2025-06-12,Regular
+C01297,Pooja,Sharma,pooja.sharma1297@,+916716067874,Ahmedabad,Gujarat,2025-06-21,Premium
+C01204,Tanvi,Bhatia,tanvi.bhatia1204@outlook.com,+918050484310,Lucknow,Uttar Pradesh,2025-06-23,Regular
+C01218,Tanvi,Nair,tanvi.nair1218@rediffmail.com,+917757675781,Amritsar,Punjab,2025-07-19,Regular
+C01268,Riya,Gupta,riya.gupta1268 @ rediffmail.com,+919731751698,Mumbai,Maharashtra,2025-06-03,Premium
+C01211,Anjali,Nair,anjali.nair1211@hotmail.com,+916589347424,Noida,Uttar Pradesh,2025-07-19,New
+C01272,Tanvi,Iyer,tanvi.iyer1272@gmail.com,+918656574165,Gurugram,Haryana,15/07/2025,Regular
+C01221,Riya,Kaur,riya.kaur1221@rediffmail.com,+916100306816,Chandigarh,Chandigarh,2025-06-14,New
+C01251,Tanvi,Patel,tanvi.patel1251@outlook.com,+918642838377,Lucknow,Uttar Pradesh,2025-07-14,Regular
+C01299,Nikhil,Mehta,nikhil.mehta1299@gmail.com,+919692225725,Noida,Uttar Pradesh,2025-06-21,Regular
+C01293,Harpreet,Mehta,harpreet.mehta1293@gmail.com,+919403587856,Kolkata,West Bengal,2025-06-03,New
+C01226,Jaspreet,Iyer,jaspreet.iyer1226@hotmail.com,+918766106551,Gurugram,Haryana,2025-06-06,Regular
+C01231,Riya,Chopra,riya.chopra1231@rediffmail.com,+919853053725,Lucknow,Uttar Pradesh,2025-07-06,New
+C01279,Vivaan,Gill,vivaan.gill1279@outlook.com,+918745596420,Amritsar,Punjab,2025-06-09,Regular
+C01239,Pooja,Patel,pooja.patel1239@gmail.com,+916973812112,Jaipur,Rajasthan,2025-06-13,Premium
+C01255,Pooja,Chopra,pooja.chopra1255@yahoo.com,+919039016302,Chandigarh,Chandigarh,2025-06-23,Regular
+C01262,Nikhil,Reddy,nikhil.reddy1262@hotmail.com,+916413478736,Ludhiana,Punjab,2025-07-17,Regular
+C01298,Arjun,Kaur,arjun.kaur1298@outlook.com,+916644382280,Kolkata,West Bengal,2025-07-17,New
+C01207,Nikhil,Sharma,nikhil.sharma1207@gmail.com,+916160443372,Chandigarh,Chandigarh,2025-06-02,New
+C01280,Anjali,Nair,anjali.nair1280@yahoo.com,+919619098039,Kolkata,West Bengal,2025-07-17,Premium
+C01290,Aarav,Sharma,aarav.sharma1290@outlook.com,+918895884617,Delhi,Delhi,2025-06-05,Regular
+C01275,Rahul,Bhatia,rahul.bhatia1275@yahoo.com,+918752280980,Chandigarh,Chandigarh,2025-06-02,Regular
+C01267,Rohan,Singh,rohan.singh1267@hotmail.com,+916094921057,Hyderabad,Telangana,2025-06-12,Regular
+C01210,Divya,Iyer,divya.iyer1210@hotmail.com,+917936188848,Hyderabad,Telangana,2025-06-18,Premium
+C01229,Manish,Sharma,manish.sharma1229@outlook.com,+917332851490,Kolkata,West Bengal,2025-06-26,Regular
+C01245,Isha,Sharma,isha.sharma1245@yahoo.com,+917126070103,Gurugram,Haryana,2025-06-17,Regular
+C01272,Tanvi,Iyer,TANVI.IYER1272@GMAIL.COM,+918656574165,Gurugram,Haryana,15/07/2025,Regular
+C01248,Nikhil,Mehta,nikhil.mehta1248@outlook.com,+916162308972,Mumbai,Maharashtra,2025-06-19,Regular
+C01202,Mehak,Patel,mehak.patel1202 @ hotmail.com,+916660246031,Chennai,Tamil Nadu,2025-06-03,Regular
+C01270,Ritu,Kapoor,ritu.kapoor1270@outlook.com,,Kolkata,West Bengal,2025-06-10,Regular
+C01264,Gurpreet,Reddy,gurpreet.reddy1264@yahoo.com,+918658798331,Chennai,Tamil Nadu,2025-07-12,Regular
+C01295,Riya,Iyer,riya.iyer1295@outlook.com,+918231550916,Kolkata,West Bengal,2025-06-01,Regular
+C01286,Rohan,Bhatia,rohan.bhatia1286@gmail.com,+918685057954,Ludhiana,Punjab,2025-06-01,Regular
+C01247,Amit,Chopra,amit.chopra1247@gmail.com,+918481767550,Amritsar,Punjab,2025-06-02,Regular
+C01261,Harpreet,Nair,harpreet.nair1261@yahoo.com,+919840432075,Jaipur,Rajasthan,2025-06-26,Regular
+C01230,Aditya,Verma,aditya.verma1230@rediffmail.com,+919062929178,Jaipur,Rajasthan,2025-06-08,Premium
+C01278,Rohan,Reddy,rohan.reddy1278@yahoo.com,+917896686977,Gurugram,Haryana,2025-07-17,Regular
+C01257,Tanvi,Nair,tanvi.nair1257@rediffmail.com,+917470467068,Kolkata,West Bengal,2025-06-15,Regular
+C01217,Deepak,Mehta,deepak.mehta1217@gmail.com,+919201881993,Hyderabad,Telangana,2025-06-13,Regular
+C01266,Neha,Bhatia,neha.bhatia1266@yahoo.com,+918975534006,Hyderabad,Telangana,2025-07-09,Regular
+C01201,Ritu,Iyer,ritu.iyer1201@yahoo.com,+916454890796,Mumbai,Maharashtra,2025-06-14,Regular
+C01227,Sahil,Khanna,sahil.khanna1227@hotmail.com,+918405248302,Bengaluru,Karnataka,2025-06-05,Regular
+C01223,Divya,Singh,divya.singh1223@gmail.com,+919122262689,Amritsar,Punjab,2025-06-26,Regular
+C01296,Sahil,Gupta,sahil.gupta1296@outlook.com,+917947604085,Chandigarh,Chandigarh,2025-06-20,Regular
+C01291,Rahul,Patel,rahul.patel1291@yahoo.com,+919060823226,Delhi,Delhi,2025-06-03,Regular
+C01263,Rahul,Verma,rahul.verma1263@rediffmail.com,+917781390124,Kolkata,West Bengal,2025-07-12,Regular
+C01269,Manish,Sethi,manish.sethi1269@gmail.com,+918140579231,Amritsar,Punjab,2025-06-25,Premium
+C01287,Vivaan,Kaur,vivaan.kaur1287@rediffmail.com,+919442133746,Hyderabad,Telangana,2025-06-15,Premium
+C01268,Riya,Gupta,RIYA.GUPTA1268 @ REDIFFMAIL.COM,+919731751698,Mumbai,Maharashtra,2025-06-03,Premium
+C01233,Rohan,Gupta,rohan.gupta1233@yahoo.com,+917913954891,Chandigarh,Chandigarh,2025-06-24,New
+C01300,Pooja,Sandhu,pooja.sandhu1300@gmail.com,,Noida,Uttar Pradesh,2025-06-27,Regular
+C01294,Simran,Iyer,simran.iyer1294@hotmail.com,+919303778569,Kolkata,West Bengal,2025-06-28,Premium
+C01235,Karan,Iyer,karan.iyer1235@outlook.com,+917983163709,Ahmedabad,Gujarat,2025-07-05,Regular
+C01249,Sneha,Kapoor,sneha.kapoor1249@hotmail.com,+918242641860,Mumbai,Maharashtra,2025-06-11,Premium
+C01203,Riya,Iyer,riya.iyer1203@gmail.com,+917970827669,Lucknow,Uttar Pradesh,2025-06-03,Regular
+C01246,Gurpreet,Bansal,gurpreet.bansal1246@outlook.com,+917720587098,Bengaluru,Karnataka,2025-06-22,Premium
+C01215,Tanvi,Kapoor,tanvi.kapoor1215@rediffmail.com,+918951712808,Noida,Uttar Pradesh,2025-07-01,Regular
+C01232,Varun,Chopra,varun.chopra1232@rediffmail.com,+917129166040,Noida,Uttar Pradesh,2025-07-17,Regular
+C01252,Priya,Gupta,priya.gupta1252@yahoo.com,+916217126905,Mumbai,Maharashtra,2025-07-06,Regular
+C01222,Riya,Gill,riya.gill1222@rediffmail.com,+917957032113,Chandigarh,Chandigarh,2025-06-28,Regular
+C01260,Pooja,Mehta,pooja.mehta1260@,+916841694108,Pune,Maharashtra,2025-06-13,Regular
+C01208,Amit,Verma,amit.verma1208@hotmail.com,+919322671712,Mumbai,Maharashtra,2025-06-22,Regular
+C01213,Amit,Bhatia,amit.bhatia1213@rediffmail.com,+916664951540,Gurugram,Haryana,2025-06-01,Regular
+C01243,Deepak,Mehta,deepak.mehta1243@hotmail.com,+918611717113,,Gujarat,2025-06-08,Regular
+C01205,Aditya,Patel,aditya.patel1205@yahoo.com,+919334048170,Amritsar,Punjab,2025-07-05,Premium
+C01206,Deepak,Gupta,deepak.gupta1206@gmail.com,+919129782414,Mumbai,Maharashtra,2025-06-16,Premium
+C01259,Amit,Kapoor,amit.kapoor1259@rediffmail.com,+916676169905,Noida,Uttar Pradesh,2025-06-24,Regular
+C01289,Mehak,Sethi,mehak.sethi1289@rediffmail.com,+918957403043,Lucknow,Uttar Pradesh,2025-07-15,Regular
+C01271,Anjali,Bansal,anjali.bansal1271@yahoo.com,+917233901708,Amritsar,Punjab,2025-06-19,Premium
+C01292,Meera,Nair,meera.nair1292@outlook.com,+918322404908,Mumbai,Maharashtra,2025-06-28,Regular
+C01238,Nikhil,Gupta,nikhil.gupta1238@yahoo.com,,Chandigarh,Chandigarh,2025-06-14,Premium
+C01244,Jaspreet,Kaur,jaspreet.kaur1244@hotmail,+918088731020,Ludhiana,Punjab,2025-06-14,Regular
+C01228,Karan,Kapoor,karan.kapoor1228@yahoo.com,+916288412937,Gurugram,Haryana,2025-07-13,Regular
+C01274,Isha,Joshi,isha.joshi1274@yahoo.com,+917542869384,Amritsar,Punjab,2025-07-02,Regular
+C01236,Sahil,Joshi,sahil.joshi1236@hotmail.com,+917111518094,Delhi,Delhi,2025-06-15,Regular
+C01212,Mehak,Iyer,mehak.iyer1212@yahoo.com,+916412420385,Ludhiana,Punjab,2025-07-18,Regular
+C01276,Neha,Gupta,neha.gupta1276@outlook.com,+918658609459,Hyderabad,Telangana,2025-06-19,Premium
+C01281,Aarav,Gupta,aarav.gupta1281@rediffmail.com,+918650718870,Hyderabad,Telangana,2025-06-03,Regular
+C01253,Mehak,Patel,mehak.patel1253@hotmail.com,+916768139819,Noida,Uttar Pradesh,2025-07-04,Regular
+C01225,Ritu,Mehta,ritu.mehta1225@outlook.com,+919336723555,Delhi,Delhi,2025-07-17,Regular
+C01219,Rohan,Reddy,rohan.reddy1219@yahoo.com,+916926298170,Hyderabad,Telangana,2025-06-09,Regular

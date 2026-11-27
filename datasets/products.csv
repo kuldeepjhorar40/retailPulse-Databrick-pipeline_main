@@ -1,0 +1,1021 @@
+product_id,product_name,category,brand,price,cost,stock_qty,created_date
+P00023,Lumo Board Game Classic,Toys,Orbit,2594.22,1530.18,70,2023-06-01
+P00702,Orbit Comic Pro,Books,Zenix,107.19,83.24,71,2022-05-28
+P00610,Aster Peanut Butter Lite,Grocery,Nova,680.66,490.61,241,2023-12-02
+P00592,Zenix Perfume Mini,Beauty,Pyrex,1069.75,657.43,478,2023-03-24
+P00756,Lumo Almonds Max,Grocery,Zenix,79.93,55.74,164,2023-07-29
+P00437,Lumo Serum Classic,Beauty,Zenix,541.21,387.37,26,2023-02-01
+P00102,Brio Puzzle Lite,Toys,Urbanly,1023.35,770.04,90,2022-02-02
+P00991,Vento Honey Mini,Grocery,Brio,82.09,68.24,107,2023-04-30
+P00633,Orbit Lamp Mini,Home & Kitchen,Brio,199.96,115.46,97,2022-03-07
+P00604,Nova Guide Max,Books,Vento,104.13,70.03,384,2022-08-11
+P00081,Lumo Serum Plus,Beauty,Aster,119.43,87.17,500,2023-10-14
+P00072,Orbit Cricket Bat Mini,Sports,Brio,7535.94,5091.35,83,2022-04-18
+P00998,Vento Smartwatch Lite,Electronics,Nova,568.09,369.12,337,2023-06-02
+P00011,Urbanly Sneakers Plus,Fashion,Orbit,299.51,230.94,232,2022-12-14
+P00286,Brio Doll House Mini,Toys,Brio,719.26,548.66,216,2022-06-10
+P00009,Nova Yoga Mat Pro,Sports,Vento,5375.8,3912.24,123,2022-11-08
+P00970,Kiwa Board Game Lite,Toys,Pyrex,1782.5,1041.46,342,2023-04-16
+P00352,Kiwa Power Bank Mini,Electronics,Aster,22413.7,18370.79,287,2022-03-09
+P00664,Lumo Peanut Butter Plus,Grocery,Zenix,571.43,421.21,199,2022-01-20
+P00053,Zenix Serum Classic,Beauty,Vento,1865.95,1370.24,348,2023-07-28
+P00422,Urbanly Headphones Classic,Electronics,Urbanly,14132.2,9644.64,191,2023-09-14
+P00815,Urbanly Hair Dryer Plus,Beauty,Vento,125.95,76.55,418,2022-07-22
+P00681,Zenix Cricket Bat Pro,Sports,Pyrex,299.27,167.67,446,2022-05-28
+P00884,Kiwa Air Fryer Pro,Home & Kitchen,Vento,8795.76,6948.48,253,2022-05-28
+P00683,Urbanly Football Pro,Sports,Urbanly,8749.34,7354.86,237,2023-03-02
+P00927,Urbanly Guide Classic,Books,Lumo,100.86,61.67,456,2023-11-08
+P00144,Lumo Honey Plus,Grocery,Lumo,640.58,446.4,328,2023-08-26
+P00211,Brio Puzzle Classic,Toys,Vento,845.34,645.81,336,2022-05-10
+P00939,Orbit Building Blocks Classic,Toys,Urbanly,3119.82,2139.18,409,2022-01-23
+P00438,Lumo Honey Max,Grocery,Vento,288.32,170.49,224,2022-05-01
+P00370,Lumo Hair Dryer Mini,Beauty,Vento,2333.73,1425.69,204,2022-07-12
+P00671,Lumo Peanut Butter Pro,Grocery,Urbanly,35.04,29.46,259,2023-08-16
+P00415,Aster Building Blocks Max,Toys,Pyrex,149.26,94.49,81,2023-01-02
+P00533,Orbit Peanut Butter Plus,Grocery,Orbit,56.75,42.59,242,2022-08-03
+P00617,Zenix Biography Max,Books,Vento,580.25,428.68,225,2023-03-15
+P00113,Lumo Lipstick Pro,Beauty,Aster,2276.02,1304.07,53,2023-06-01
+P00800,Zenix Bedsheet Classic,Home & Kitchen,Orbit,1523.91,995.34,173,2022-03-29
+P00167,Vento Lipstick Classic,Beauty,Vento,1145.84,641.12,254,2022-03-31
+P00814,Urbanly Cookware Set Pro,Home & Kitchen,Urbanly,316.56,174.47,405,2023-12-04
+P00976,Lumo Peanut Butter Plus,Grocery,Brio,344.63,197.93,83,2023-10-01
+P00575,Zenix Racket Mini,Sports,Lumo,758.29,625.12,330,2022-08-24
+P00311,Lumo Headphones Plus,Electronics,Lumo,57850.63,48800.95,109,2022-02-25
+P00164,Kiwa Puzzle Classic,Toys,Aster,606.49,336.6,184,2022-02-16
+P00750,Brio Jacket Pro,Fashion,Aster,2771.53,2092.25,302,2023-06-15
+P00336,Zenix Olive Oil Pro,Grocery,Nova,381.52,281.65,326,2023-08-17
+P00807,Zenix Speaker Max,Electronics,Kiwa,24090.81,19787.24,194,2023-02-02
+P00423,Aster Headphones Classic,Electronics,Pyrex,47370.48,31420.3,326,2023-08-11
+P00578,Vento Mixer Max,Home & Kitchen,Urbanly,263.74,172.46,375,14/04/2022
+P00607,Nova Board Game Plus,Toys,Zenix,161.96,114.96,171,2023-04-21
+P00677,Nova Water Bottle Lite,Home & Kitchen,Nova,2862.58,2171.33,390,2022-02-09
+P00267,Lumo Cookbook Pro,Books,Kiwa,99.97,55.7,218,2023-01-30
+P00509,Pyrex T-Shirt Lite,,Brio,891.93,571.23,117,2023-10-09
+P00183,Vento Hair Dryer Pro,Beauty,Nova,1098.78,710.94,405,2023-08-18
+P00172,Orbit Face Wash Classic,Beauty,Aster,2445.86,1621.86,367,2023-01-26
+P00249,Vento Sneakers Mini,Fashion,Lumo,320.32,214.7,139,2022-07-31
+P00044,Nova Gym Gloves Pro,Sports,Orbit,299.05,207.23,461,2022-01-10
+P00876,Aster Bedsheet Lite,Home & Kitchen,Orbit,687.24,460.82,239,2022-12-22
+P00494,Nova Hair Dryer Lite,Beauty,Pyrex,153.16,97.22,101,2023-10-13
+P00639,Brio RC Car Mini,,Kiwa,604.59,394.4,347,2023-07-29
+P00822,Pyrex Almonds Classic,,Urbanly,29.39,18.97,394,2023-01-06
+P00417,Nova Cricket Bat Classic,Sports,Brio,1434.08,1186.05,34,2023-10-23
+P00387,Lumo Smartwatch Classic,Electronics,Nova,692.5,455.08,15,2022-09-08
+P00288,Vento Peanut Butter Pro,Grocery,Pyrex,33.78,23.42,334,2023-10-20
+P00778,Lumo Kurta Mini,Fashion,Zenix,1808.42,1330.23,86,2022-11-26
+P00120,Brio Sneakers Pro,Fashion,Orbit,579.19,319.37,395,2023-01-22
+P00263,Zenix Webcam Pro,Electronics,Nova,579.27,361.76,42,2022-10-02
+P00445,Lumo Backpack Mini,Fashion,Pyrex,299.74,190.02,104,2022-05-21
+P00006,Pyrex Air Fryer Lite,Home & Kitchen,Vento,5282.17,3894.59,316,2023-10-30
+P00846,Aster Kurta Max,Fashion,Aster,299.68,177.57,425,2023-01-20
+P00412,Brio Perfume Classic,Beauty,Urbanly,412.19,345.3,252,2023-01-12
+P00579,Zenix Green Tea Plus,Grocery,Nova,429.03,309.93,196,2023-12-04
+P00214,Urbanly Perfume Max,Beauty,Aster,181.46,145.82,324,2022-03-23
+P00851,Vento Oats Classic,Grocery,Lumo,153.88,116.7,280,2022-04-02
+P00252,Zenix Kurta Lite,Fashion,Brio,322.55,181.19,75,2022-10-12
+P00745,Urbanly Kurta Plus,Fashion,Zenix,483.31,393.31,31,2023-07-25
+P00946,Orbit Backpack Classic,Fashion,Nova,1424.51,906.66,240,2023-03-10
+P00712,Kiwa Lipstick Max,Beauty,Brio,682.12,396.44,399,2023-12-27
+P00358,Zenix Headphones Max,Electronics,Urbanly,2785.14,2225.2,212,2022-11-05
+P00516,Zenix Board Game Lite,Toys,Pyrex,186.69,123.39,288,2022-04-22
+P00558,Orbit Green Tea Classic,Grocery,Lumo,31.91,20.87,415,2023-11-30
+P00350,Urbanly Dumbbell Set Plus,Sports,Lumo,1038.39,817.49,183,2022-09-09
+P00434,Urbanly Keyboard Mini,Electronics,Zenix,1278.28,835.68,36,2023-03-03
+P00451,Brio Racket Lite,Sports,Zenix,9490.84,6190.72,424,2023-09-29
+P00761,Nova Jeans Classic,Fashion,Aster,748.37,427.98,104,2023-05-23
+P00015,Lumo Jeans Max,Fashion,Kiwa,302.69,206.99,189,2023-11-25
+P00721,Brio Face Wash Classic,Beauty,Urbanly,191.0,141.69,160,2023-09-29
+P00394,Brio T-Shirt Max,Fashion,Aster,299.71,224.21,0,2022-02-21
+P00824,Kiwa Dumbbell Set Mini,Sports,Nova,2202.72,1239.71,180,2023-02-24
+P01000,Orbit Doll House Plus,Toys,Vento,3152.3,2676.42,233,2022-02-15
+P00972,Orbit Racket Classic,Sports,Brio,2008.76,1590.65,398,2022-09-09
+P00222,Brio Honey Mini,Grocery,Zenix,36.93,30.67,456,2023-09-25
+P00673,Urbanly Lipstick Plus,Beauty,Pyrex,125.99,78.94,57,2023-04-13
+P00867,Aster Face Wash Plus,Beauty,Lumo,2754.37,2055.0,152,2022-02-05
+P00063,Vento T-Shirt Plus,Fashion,Lumo,1761.32,1180.97,316,2023-02-25
+P00901,Urbanly Football Max,Sports,Zenix,3292.64,2086.45,285,2023-12-20
+P00780,Urbanly Green Tea Classic,Grocery,Zenix,379.2,272.68,37,2022-01-21
+P00182,Lumo Board Game Pro,Toys,Vento,3403.57,2614.03,144,2023-12-15
+P00777,Brio Lipstick Lite,Beauty,Nova,730.83,521.91,162,2022-02-28
+P00538,Brio Air Fryer Lite,Home & Kitchen,Lumo,12709.13,9127.01,250,13/12/2023
+P00433,Aster Almonds Lite,Grocery,Kiwa,42.69,30.49,375,04/12/2022
+P00032,Nova Biography Max,Books,Nova,507.17,287.91,492,2022-11-30
+P00069,Brio Water Bottle Plus,Home & Kitchen,Brio,246.41,162.79,4,2023-06-15
+P00199,Aster Racket Mini,Sports,Vento,1969.69,1207.33,50,2023-11-10
+P00614,Urbanly Doll House Plus,Toys,Nova,568.42,354.39,369,2022-03-13
+P00116,Pyrex Bedsheet Max,Home & Kitchen,Urbanly,717.05,412.13,336,2022-09-06
+P00625,Zenix Biography Plus,Books,Vento,101.94,78.86,264,2023-02-20
+P00902,Urbanly Olive Oil Classic,Grocery,Aster,29.23,20.24,259,2022-09-07
+P00611,Zenix Backpack Mini,Fashion,Lumo,4353.06,3115.12,442,2022-07-17
+P00347,Pyrex Bedsheet Max,Home & Kitchen,Lumo,7610.67,5547.41,139,2022-11-23
+P00386,Orbit Football Pro,Sports,Brio,8586.06,6488.79,372,2023-10-18
+P00923,Vento Sneakers Pro,Fashion,Urbanly,4543.38,2756.37,478,2022-09-18
+P00787,Kiwa Cookware Set Lite,Home & Kitchen,Kiwa,5799.93,4178.94,485,2023-11-07
+P00584,Brio Almonds Pro,Grocery,Pyrex,29.09,20.02,25,2023-09-06
+P00544,Pyrex Keyboard Classic,Electronics,Pyrex,38767.41,27024.38,242,2023-10-26
+P00442,Nova Lipstick Max,Beauty,Pyrex,2983.4,2229.42,336,2022-03-20
+P00708,Nova Art Kit Classic,Toys,Pyrex,407.9,317.16,115,2023-06-20
+P00668,Aster Cricket Bat Lite,Sports,Kiwa,-10479.52,6397.86,83,2023-03-11
+P00461,Pyrex Water Bottle Plus,Home & Kitchen,Zenix,4944.7,3540.52,116,2022-03-04
+P00341,Aster Speaker Max,,Orbit,595.8,434.93,2,2022-06-12
+P00047,Zenix Yoga Mat Max,Sports,Aster,975.89,810.84,227,2022-01-10
+P00747,Orbit Comic Plus,Books,Urbanly,99.02,82.85,96,2023-10-14
+P00458,Vento Dumbbell Set Max,Sports,Zenix,1594.72,1154.37,40,2022-10-11
+P00853,Kiwa Power Bank Pro,Electronics,Zenix,508.6,313.15,119,2022-06-06
+P00711,Brio Cricket Bat Pro,Sports,Zenix,1163.71,675.35,412,2023-05-13
+P00999,Vento Comic Mini,Books,Orbit,233.65,142.29,394,2022-02-10
+P00739,Vento Honey Mini,Grocery,Aster,-31.31,25.32,497,2023-09-17
+P00381,Pyrex Bedsheet Plus,Home & Kitchen,Zenix,13385.98,8075.15,135,20/03/2022
+P00186,Nova Sneakers Max,Fashion,Nova,1766.2,1462.05,49,31/12/2022
+P00103,Kiwa Puzzle Max,Toys,Brio,149.06,91.19,149,2023-11-07
+P00109,Brio Webcam Max,Electronics,Aster,24346.97,18506.01,364,2022-11-01
+P00321,Vento Novel Classic,Books,Pyrex,747.81,556.87,233,2023-02-28
+P00957,Kiwa Hair Dryer Classic,Beauty,Nova,1324.38,907.18,302,2022-05-24
+P00776,Kiwa Jacket Classic,Fashion,Pyrex,352.72,196.67,225,2022-03-13
+P00646,Aster Gym Gloves Plus,Sports,Aster,334.66,229.21,217,2023-07-31
+P00245,Pyrex Dumbbell Set Mini,Sports,Nova,619.61,348.93,98,2023-03-05
+P00926,Aster Mixer Pro,Home & Kitchen,Urbanly,286.92,181.68,280,2023-07-03
+P00618,Brio Kurta Pro,Fashion,Nova,304.23,200.77,336,2022-12-14
+P00801,Nova Racket Plus,Sports,Lumo,302.83,249.84,56,2023-11-16
+P00766,Zenix Workbook Max,Books,Lumo,160.67,101.77,461,2022-07-14
+P00320,Kiwa Serum Mini,Beauty,Zenix,221.35,146.33,186,2022-01-17
+P00496,Brio Water Bottle Max,Home & Kitchen,Orbit,199.87,124.0,178,2023-05-11
+P00966,Nova Sneakers Plus,Fashion,Pyrex,4980.91,3832.49,325,2022-10-01
+P00569,Nova Lamp Plus,Home & Kitchen,Urbanly,318.13,192.59,439,2022-07-28
+P00856,Zenix Perfume Classic,Beauty,Urbanly,673.08,487.63,188,2023-06-06
+P00774,Aster Face Wash Mini,Beauty,Zenix,1415.93,1181.7,174,2022-09-14
+P00773,Aster Hair Dryer Classic,Beauty,Nova,339.36,231.65,393,2022-02-12
+P00802,Aster Perfume Classic,Beauty,Urbanly,2678.27,1758.05,409,2023-05-22
+P00133,Brio Almonds Lite,Grocery,Aster,238.83,155.91,105,2023-07-07
+P00989,Zenix Water Bottle Pro,Home & Kitchen,Nova,199.74,116.31,229,2022-05-10
+P00980,Aster Racket Max,Sports,Urbanly,346.2,200.86,42,2022-01-09
+P00743,Aster Building Blocks Pro,Toys,Brio,157.9,103.67,362,2023-03-17
+P00181,Brio Art Kit Lite,Toys,Zenix,1438.69,1027.78,172,2023-03-09
+P00837,Zenix RC Car Mini,Toys,Urbanly,747.95,497.57,75,2023-10-01
+P00656,Aster Football Classic,Sports,Kiwa,10560.98,6391.95,239,2022-08-22
+P00887,Pyrex T-Shirt Max,Fashion,Aster,300.42,224.86,5,2023-12-16
+P00093,Brio Dumbbell Set Classic,Sports,Orbit,481.88,409.31,437,2023-07-11
+P00669,Kiwa Biography Pro,Books,Nova,110.38,89.77,483,2023-03-27
+P00764,Lumo Yoga Mat Lite,Sports,Nova,9338.83,6813.85,318,2023-11-16
+P00710,Urbanly Olive Oil Classic,Grocery,Brio,86.81,71.31,327,2023-06-05
+P00741,Kiwa Water Bottle Lite,Home & Kitchen,Nova,6017.54,3362.88,475,2023-05-22
+P00306,Urbanly Speaker Max,Electronics,Nova,719.7,518.93,437,2022-03-16
+P00255,Zenix Guide Pro,Books,Aster,129.79,79.92,494,2022-10-14
+P00916,Urbanly Air Fryer Max,Home & Kitchen,Aster,1729.1,1227.35,315,2023-10-09
+P00229,Nova Gym Gloves Lite,Sports,Pyrex,8857.43,7421.73,136,2022-05-02
+P00221,Urbanly Perfume Plus,,Pyrex,1768.13,1128.18,109,2022-01-03
+P00912,Vento Board Game Classic,Toys,Nova,928.07,577.63,266,2022-10-22
+P00978,Zenix Olive Oil Plus,Grocery,Urbanly,110.68,71.1,249,2023-05-19
+P00235,Orbit Air Fryer Classic,Home & Kitchen,Nova,298.4,184.65,67,2023-02-15
+P00197,Vento Jacket Plus,Fashion,Vento,4722.57,2840.54,500,2023-11-05
+P00896,Pyrex RC Car Lite,Toys,Zenix,166.63,106.16,169,2023-03-13
+P00682,Lumo Peanut Butter Classic,Grocery,Vento,29.08,17.47,51,2022-01-16
+P00012,Orbit Lipstick Classic,Beauty,Vento,1614.52,1297.02,119,2022-12-25
+P00159,Vento Headphones Max,Electronics,Orbit,554.04,391.16,492,2022-09-30
+P00492,Vento Jacket Lite,Fashion,Vento,4109.24,3075.11,449,2023-10-04
+P00126,Kiwa Football Plus,Sports,Orbit,299.99,209.95,52,2023-12-31
+P00820,Aster Honey Lite,Grocery,Vento,41.18,22.74,455,2023-12-01
+P00909,Urbanly Doll House Lite,Toys,Kiwa,602.42,444.64,211,2023-10-03
+P00432,Urbanly Keyboard Max,Electronics,Brio,10181.79,7595.31,16,2022-12-13
+P00325,Orbit Peanut Butter Pro,Grocery,Pyrex,29.86,20.93,412,2022-02-03
+P00657,Kiwa Art Kit Classic,Toys,Brio,308.23,193.14,382,2022-01-24
+P00176,Orbit Water Bottle Lite,Home & Kitchen,Urbanly,2277.16,1522.49,275,2023-04-17
+P00897,Urbanly Jeans Max,Fashion,Pyrex,1821.98,1138.21,198,2023-11-01
+P00162,Zenix Football Classic,Sports,Lumo,6431.88,4936.89,454,2022-05-23
+P00951,Brio Football Lite,Sports,Pyrex,2510.32,1512.58,56,2022-09-12
+P00185,Nova Building Blocks Lite,Toys,Kiwa,231.65,178.51,4,2023-01-06
+P00526,Aster Lipstick Mini,Beauty,Brio,1600.04,1106.64,107,2022-12-05
+P00361,Zenix T-Shirt Lite,Fashion,Urbanly,-299.12,253.67,441,2023-12-06
+P00974,Orbit Olive Oil Plus,Grocery,Urbanly,29.1,23.2,284,2022-08-17
+P00536,Urbanly Cookbook Mini,Books,Lumo,211.75,140.43,197,2023-12-25
+P00864,Pyrex Water Bottle Mini,Home & Kitchen,Brio,11755.17,9268.96,341,2022-09-12
+P00107,Pyrex Perfume Lite,Beauty,Zenix,467.04,395.73,228,2022-03-07
+P00065,Zenix Sneakers Mini,Fashion,Aster,483.14,350.93,55,2022-04-16
+P00868,Brio Sneakers Lite,Fashion,Urbanly,428.55,353.91,381,2023-11-30
+P00449,Lumo Board Game Max,Toys,Zenix,149.02,92.0,194,2022-07-08
+P00553,Zenix Smartwatch Classic,Electronics,Aster,27318.33,18797.87,449,2022-09-10
+P00346,Brio Hair Dryer Pro,Beauty,Orbit,1039.86,819.35,300,2022-11-16
+P00019,Urbanly Racket Max,Sports,Urbanly,9460.95,5546.58,292,2022-10-24
+P00238,Zenix Speaker Pro,Electronics,Brio,N/A,5527.26,482,2022-12-26
+P00085,Pyrex Dumbbell Set Plus,Sports,Aster,1749.27,1237.86,247,2023-05-22
+P00158,Urbanly Puzzle Pro,Toys,Brio,531.76,412.4,3,2023-11-13
+P00046,Pyrex Backpack Pro,Fashion,Aster,1033.7,869.97,192,2023-09-08
+P00984,Kiwa Smartwatch Max,Electronics,Pyrex,33478.3,19493.13,303,2022-10-26
+P00486,Brio Jeans Pro,Fashion,Kiwa,4013.78,2872.46,260,2022-06-22
+P00871,Pyrex Oats Max,Grocery,Lumo,29.02,17.48,6,2023-08-14
+P00701,Nova Art Kit Plus,Toys,Zenix,492.5,281.94,362,2023-07-24
+P00344,Pyrex Cookware Set Pro,Home & Kitchen,Aster,482.6,367.95,333,2022-10-29
+P00224,Nova Football Plus,Sports,Zenix,8553.3,4964.35,251,2022-07-22
+P00823,Aster Sneakers Plus,Fashion,Pyrex,1165.94,770.84,153,2023-05-16
+P00577,Brio Lamp Max,Home & Kitchen,Pyrex,1340.92,751.52,490,2023-03-08
+P00127,Urbanly Water Bottle Plus,Home & Kitchen,Lumo,435.69,328.24,497,2023-12-12
+P00962,Kiwa Jacket Mini,Fashion,Nova,504.87,279.35,51,2022-05-30
+P00724,Vento Cookbook Max,Books,Orbit,489.06,371.05,101,2022-04-06
+P00727,Nova Webcam Plus,Electronics,Zenix,1384.73,967.02,426,2023-12-13
+P00298,Aster RC Car Plus,Toys,Orbit,1772.18,1429.77,220,2022-02-10
+P00255,Zenix Guide Pro,Books,Aster,129.79,79.92,494,2022-10-14
+P00028,Vento Smartwatch Max,Electronics,Vento,52697.7,43162.54,61,2023-11-06
+P00755,Kiwa Olive Oil Plus,Grocery,Nova,363.36,248.67,101,2022-10-27
+P00226,Lumo Biography Plus,Books,Aster,109.4,74.23,93,2023-07-04
+P00641,Nova Puzzle Max,Toys,Brio,557.38,322.37,441,2023-03-30
+P00042,Brio Bedsheet Lite,Home & Kitchen,Orbit,5841.06,4097.19,410,2022-11-22
+P00514,Lumo Puzzle Lite,Toys,Lumo,327.96,235.57,247,2022-10-19
+P00135,Zenix Yoga Mat Max,Sports,Urbanly,371.35,310.49,26,2023-10-12
+P00862,Kiwa Racket Plus,Sports,Kiwa,1466.24,1031.25,158,2022-01-13
+P00119,Zenix Gym Gloves Mini,Sports,Kiwa,364.92,249.1,24,2023-10-13
+P00155,Urbanly Board Game Mini,Toys,Kiwa,169.2,102.48,30,2022-07-07
+P00279,Aster Jacket Lite,Fashion,Brio,299.99,206.43,427,2023-07-19
+P00202,Nova Workbook Max,Books,Urbanly,149.08,124.25,346,2023-03-12
+P00348,Lumo Jeans Mini,Fashion,Aster,1351.91,895.22,323,2022-03-07
+P00877,Pyrex Guide Mini,Books,Lumo,101.9,67.06,221,2022-03-30
+P00284,Aster Workbook Classic,Books,Zenix,192.55,122.47,79,2022-03-03
+P00408,Kiwa Puzzle Pro,Toys,Zenix,961.88,573.19,450,2022-05-04
+P00497,Kiwa Lamp Classic,Home & Kitchen,Pyrex,10213.08,7119.2,322,2023-02-06
+P00650,Urbanly Puzzle Lite,Toys,Nova,2253.79,1459.66,245,2023-08-31
+P00963,Vento Cookbook Classic,Books,Vento,99.19,65.6,229,2023-02-18
+P00168,Vento Workbook Lite,Books,Pyrex,618.0,516.97,246,2023-11-10
+P00637,Urbanly Webcam Max,Electronics,Kiwa,12212.36,8874.49,325,2023-09-22
+P00123,Aster Kurta Classic,Fashion,Kiwa,2849.71,2101.38,478,2023-07-09
+P00821,Nova Novel Pro,Books,Urbanly,119.07,83.13,462,2022-03-03
+P00027,Urbanly Guide Mini,Books,Urbanly,257.94,156.76,316,2023-07-09
+P00936,Pyrex Racket Mini,Sports,Lumo,689.94,552.96,310,2022-07-30
+P00362,Urbanly Green Tea Classic,Grocery,Aster,37.94,30.16,275,2022-01-06
+P00865,Zenix T-Shirt Mini,Fashion,Zenix,1399.82,1129.86,484,2022-10-08
+P00147,Lumo Webcam Lite,Electronics,Kiwa,16908.64,11723.06,471,2023-01-06
+P00428,Vento Dumbbell Set Pro,Sports,Pyrex,829.09,562.33,192,2022-03-14
+P00039,Pyrex Doll House Plus,Toys,Nova,149.24,82.11,477,2023-05-09
+P00531,Vento Peanut Butter Classic,Grocery,Kiwa,657.82,377.09,78,2022-04-16
+P00792,Pyrex Cookware Set Classic,Home & Kitchen,Nova,1228.76,956.94,249,2022-11-20
+P00466,Zenix Speaker Lite,Electronics,Orbit,745.14,415.54,311,2022-08-05
+P00210,Lumo Cookware Set Plus,Home & Kitchen,Vento,674.95,482.93,451,2023-02-17
+P00539,Vento Workbook Classic,Books,Aster,388.74,234.57,443,2023-01-10
+P00585,Aster Gym Gloves Plus,Sports,Zenix,486.98,347.13,91,2022-10-28
+P00919,Kiwa Comic Lite,Books,Brio,291.23,176.77,351,2023-01-06
+P00920,Pyrex Racket Mini,Sports,Nova,399.02,233.49,370,2022-10-26
+P00414,Zenix Kurta Plus,Fashion,Zenix,1143.33,850.1,457,04/11/2023
+P00975,Kiwa Hair Dryer Lite,Beauty,Urbanly,2080.98,1579.91,258,2023-01-07
+P00441,Pyrex Jeans Plus,Fashion,Zenix,299.85,193.17,308,2023-11-02
+P00125,Zenix Oats Lite,Grocery,Pyrex,244.66,150.72,336,2022-10-13
+P00483,Lumo Olive Oil Lite,Grocery,Nova,46.9,26.39,483,2022-08-04
+P00389,Vento Building Blocks Plus,Toys,Aster,3374.25,2754.73,200,2023-08-27
+P00266,Brio Serum Mini,Beauty,Urbanly,99.51,55.36,22,2022-04-16
+P00752,Vento Board Game Max,Toys,Urbanly,2832.3,2125.96,33,2022-12-13
+P00847,Aster Power Bank Lite,Electronics,Aster,15299.32,11228.55,389,2022-02-05
+P00565,Orbit Biography Max,Books,Lumo,439.67,281.41,497,2022-08-28
+P00363,Zenix Headphones Pro,Electronics,Brio,1542.01,882.82,168,2023-12-06
+P00839,Aster Novel Max,Books,Kiwa,423.72,261.44,1,2022-12-02
+P00130,Lumo Cookbook Mini,Books,Urbanly,110.89,62.98,191,2023-05-26
+P00751,Pyrex Cookware Set Mini,Home & Kitchen,Nova,10997.23,9338.88,471,2022-12-12
+P00016,Vento Oats Plus,Grocery,Orbit,185.93,130.09,216,2023-03-27
+P00447,Pyrex Webcam Max,Electronics,Urbanly,56143.34,31237.42,428,2022-02-04
+P00327,Pyrex Sneakers Classic,Fashion,Lumo,501.62,277.04,191,2022-08-18
+P00715,Orbit Football Max,Sports,Zenix,2583.45,1690.07,403,2023-03-27
+P00793,Urbanly Headphones Pro,Electronics,Zenix,18895.94,15609.02,445,2022-02-24
+P00338,Aster Jeans Max,Fashion,Urbanly,301.18,210.02,11,2023-02-28
+P00398,Lumo Guide Plus,Books,Orbit,103.68,61.35,393,2022-07-24
+P00388,Urbanly Green Tea Max,Grocery,Urbanly,64.8,54.41,449,2023-10-04
+P00511,Vento Backpack Classic,Fashion,Lumo,301.11,167.43,380,2023-07-09
+P00140,Lumo Green Tea Max,Grocery,Zenix,-128.47,100.02,218,2022-03-27
+P00819,Orbit Olive Oil Mini,Grocery,Lumo,226.69,159.14,146,2022-08-12
+P00589,Aster RC Car Pro,Toys,Nova,149.22,109.35,370,2023-10-16
+P00303,Brio Board Game Max,Toys,Orbit,149.21,123.12,66,2023-03-28
+P00630,Aster Serum Pro,Beauty,Lumo,1281.13,945.37,487,2022-12-04
+P00289,Nova Almonds Plus,Grocery,Lumo,465.49,283.21,55,2022-04-17
+P00100,Nova Speaker Mini,Electronics,Orbit,47156.64,38863.0,293,2023-02-05
+P00535,Zenix Smartwatch Mini,Electronics,Pyrex,2511.35,1701.75,241,2022-12-01
+P00143,Kiwa Face Wash Pro,Beauty,Vento,109.75,84.41,191,2023-05-19
+P00696,Aster Biography Max,Books,Lumo,100.81,72.18,481,2022-03-26
+P00686,Vento Moisturizer Lite,Beauty,Kiwa,104.78,78.35,380,2022-04-08
+P00599,Orbit Headphones Classic,Electronics,Pyrex,17660.38,12687.18,176,2022-03-27
+P00529,Orbit Smartwatch Pro,Electronics,Aster,15024.47,11131.68,452,2022-08-20
+P00854,Aster Bedsheet Classic,Home & Kitchen,Lumo,2055.61,1142.46,391,2022-10-24
+P00842,Lumo Workbook Classic,Books,Zenix,112.77,72.11,104,2022-05-28
+P00008,Vento Lamp Lite,Home & Kitchen,Urbanly,2285.78,1608.05,159,2023-06-18
+P00680,Kiwa Lamp Max,Home & Kitchen,Aster,199.4,164.05,135,2023-09-29
+P00762,Orbit Face Wash Pro,Beauty,Lumo,639.49,391.25,352,2022-04-30
+P00161,Aster Gym Gloves Max,Sports,Lumo,6676.43,4895.44,499,2022-12-31
+P00640,Urbanly Cookbook Max,Books,Zenix,319.7,206.45,498,2023-06-06
+P00281,Zenix Air Fryer Max,Home & Kitchen,Aster,994.99,563.39,54,2023-11-10
+P00785,Nova Serum Plus,Beauty,Kiwa,2892.48,2408.18,215,2023-03-04
+P00262,Vento Green Tea Classic,Grocery,Zenix,29.78,21.77,193,2023-01-29
+P00478,Aster Racket Mini,Sports,Orbit,8756.06,5098.93,369,2022-02-16
+P00627,Pyrex Gym Gloves Lite,Sports,Vento,930.87,646.6,247,2023-01-24
+P00171,Vento Backpack Classic,Fashion,Pyrex,1684.44,972.15,354,2022-12-07
+P00700,Brio Almonds Max,Grocery,Brio,516.49,344.46,267,2023-03-08
+P00104,Aster Kurta Pro,Fashion,Nova,740.84,480.09,465,2023-02-25
+P00782,Aster Art Kit Max,Toys,Pyrex,919.41,759.27,78,2023-04-11
+P00644,Kiwa Bedsheet Lite,Home & Kitchen,Nova,701.32,514.09,80,2022-11-30
+P00838,Pyrex Football Mini,Sports,Brio,305.29,174.04,199,2022-07-17
+P00760,Vento Green Tea Mini,Grocery,Aster,339.58,256.16,22,2022-08-08
+P00691,Zenix Water Bottle Max,Home & Kitchen,Pyrex,1123.46,906.97,96,2023-10-06
+P00360,Pyrex Power Bank Classic,Electronics,Urbanly,4120.59,3308.52,480,2023-09-25
+P00309,Aster Racket Max,Sports,Kiwa,302.14,229.83,243,2022-04-28
+P00001,Kiwa Dumbbell Set Mini,Sports,Lumo,3217.01,2529.1,70,2023-03-16
+P00177,Brio Dumbbell Set Max,Sports,Pyrex,334.45,198.74,145,2022-05-30
+P00122,Urbanly Dumbbell Set Pro,Sports,Nova,6762.99,5188.59,22,2023-03-02
+P00409,Urbanly Sneakers Pro,Fashion,Vento,370.02,252.78,28,2022-05-05
+P00326,Kiwa Cookbook Max,Books,Vento,655.05,435.17,100,26/04/2023
+P00864,Pyrex Water Bottle Mini,Home & Kitchen,Brio,11755.17,9268.96,341,2022-09-12
+P00308,Nova Art Kit Pro,Toys,Lumo,153.35,119.68,102,2023-02-16
+P00829,Pyrex Comic Classic,Books,Pyrex,109.63,74.53,485,2022-06-13
+P00988,Kiwa Olive Oil Classic,Grocery,Aster,434.15,266.21,236,2022-06-02
+P00258,Kiwa Lipstick Classic,Beauty,Lumo,197.91,118.09,118,2023-03-21
+P00811,Urbanly Smartwatch Pro,Electronics,Nova,32209.25,21323.05,78,2023-08-09
+P00180,Kiwa Air Fryer Lite,Home & Kitchen,Zenix,-8597.48,7109.66,397,2022-07-03
+P00616,Orbit Backpack Mini,Fashion,Zenix,2023.07,1378.84,423,2022-03-03
+P00150,Urbanly Peanut Butter Lite,Grocery,Lumo,300.39,180.16,218,2022-09-16
+P00840,Pyrex Racket Lite,Sports,Brio,6865.4,5746.34,248,2022-11-18
+P00230,Pyrex Honey Classic,Grocery,Nova,119.19,77.17,391,2023-02-14
+P00844,Orbit Oats Plus,,Urbanly,160.99,133.79,233,2022-10-10
+P00973,Lumo Hair Dryer Plus,Beauty,Aster,1669.04,1388.61,153,2023-05-26
+P00605,Brio Olive Oil Plus,Grocery,Urbanly,591.92,443.51,351,2023-10-11
+P00817,Urbanly Cookware Set Lite,Home & Kitchen,Brio,2134.6,1266.18,277,2023-08-13
+P00769,Aster Jeans Classic,Fashion,Brio,327.98,274.39,366,2023-12-13
+P00030,Zenix Football Pro,Sports,Aster,1058.01,720.62,212,2022-01-25
+P00626,Nova RC Car Classic,Toys,Nova,941.7,683.81,256,2022-11-18
+P00446,Vento Moisturizer Pro,Beauty,Aster,181.26,139.11,403,2022-05-26
+P00114,Nova Cricket Bat Lite,Sports,Vento,1106.01,623.12,13,2022-03-16
+P00501,Zenix Olive Oil Plus,Grocery,Vento,279.23,171.6,435,2023-02-23
+P00504,Kiwa Comic Lite,Books,Vento,179.73,109.97,320,2022-04-23
+P00256,Zenix Water Bottle Classic,Home & Kitchen,Orbit,447.28,260.29,381,2023-12-06
+P00301,Brio Comic Plus,Books,Aster,102.79,59.29,91,2023-12-29
+P00097,Lumo Moisturizer Max,Beauty,Pyrex,327.71,264.1,15,2023-01-19
+P00139,Pyrex Novel Plus,Books,Lumo,676.31,448.61,241,2023-03-28
+P00141,Nova Comic Classic,Books,Nova,288.76,181.11,237,2022-11-10
+P00315,Nova Art Kit Max,Toys,Aster,509.27,419.53,292,2023-02-03
+P00949,Aster Moisturizer Plus,Beauty,Vento,1512.58,1200.98,256,2023-06-01
+P00933,Orbit Workbook Max,Books,Kiwa,173.18,107.31,433,2022-03-25
+P00215,Urbanly Jeans Mini,Fashion,Zenix,2127.42,1224.07,146,2023-07-22
+P00941,Aster Jeans Plus,Fashion,Aster,692.29,570.09,133,2023-05-06
+P00654,Vento Novel Max,Books,Kiwa,269.29,174.59,279,08/11/2023
+P00106,Kiwa Perfume Max,Beauty,Pyrex,105.36,62.97,294,2022-11-14
+P00985,Brio Jeans Pro,Fashion,Pyrex,3004.52,2198.86,133,2022-06-11
+P00576,Zenix Cookware Set Plus,Home & Kitchen,Lumo,N/A,1183.78,196,2023-11-01
+P00728,Kiwa Hair Dryer Classic,Beauty,Kiwa,141.85,84.2,151,2022-09-07
+P00471,Urbanly Serum Lite,Beauty,Pyrex,373.75,287.73,450,2023-02-24
+P00212,Brio Mixer Classic,Home & Kitchen,Aster,1003.49,764.91,127,2023-11-26
+P00717,Aster Mixer Plus,Home & Kitchen,Lumo,199.21,157.49,373,2023-04-13
+P00852,Urbanly Perfume Lite,Beauty,Kiwa,360.72,204.51,349,2023-07-26
+P00376,Zenix Honey Lite,Grocery,Urbanly,30.0,18.48,27,2022-02-06
+P00672,Kiwa T-Shirt Max,Fashion,Orbit,319.32,209.96,162,2023-03-02
+P00546,Urbanly T-Shirt Max,Fashion,Zenix,646.23,416.35,439,2023-07-12
+P00843,Lumo Novel Plus,Books,Pyrex,99.01,77.5,75,2023-04-03
+P00013,Orbit Guide Lite,Books,Lumo,119.73,84.52,126,2022-04-18
+P00198,Zenix Keyboard Plus,Electronics,Vento,1411.26,964.56,295,2023-05-18
+P00071,Aster Moisturizer Classic,Beauty,Pyrex,1503.74,1140.49,239,2023-09-07
+P00192,Lumo Lamp Mini,Home & Kitchen,Nova,1036.82,601.18,32,2023-07-05
+P00351,Aster Jacket Lite,Fashion,Aster,345.84,202.9,163,2023-12-06
+P00076,Kiwa Air Fryer Mini,Home & Kitchen,Aster,562.14,316.58,15,2022-07-23
+P00048,Brio Serum Classic,Beauty,Aster,1289.6,783.37,417,2023-09-21
+P00448,Lumo Biography Pro,Books,Zenix,118.33,74.99,312,2023-01-29
+P00345,Pyrex Board Game Mini,Toys,Lumo,1535.7,1269.57,128,2022-06-27
+P00880,Orbit Cookware Set Lite,Home & Kitchen,Lumo,9323.93,5356.81,214,2022-04-25
+P00620,Pyrex Building Blocks Plus,Toys,Aster,2585.33,1650.96,227,2022-12-05
+P00151,Vento Guide Max,Books,Orbit,211.94,136.15,210,2022-04-02
+P00316,Orbit Smartwatch Pro,Electronics,Orbit,11000.09,8084.56,165,2023-11-12
+P00694,Aster Kurta Plus,Fashion,Urbanly,1700.34,1334.06,218,2023-10-20
+P00899,Pyrex Art Kit Pro,Toys,Urbanly,189.1,113.33,67,2023-09-12
+P00384,Urbanly Mixer Plus,Home & Kitchen,Aster,6568.7,4504.72,376,2022-12-26
+P00294,Aster Dumbbell Set Classic,Sports,Urbanly,5271.83,3423.5,459,2023-05-31
+P00337,Orbit T-Shirt Pro,,Nova,305.42,193.86,458,2022-07-04
+P00742,Urbanly Sneakers Mini,Fashion,Lumo,470.7,372.55,195,2023-12-15
+P00603,Urbanly Mixer Max,Home & Kitchen,Kiwa,1001.13,614.08,56,2023-08-08
+P00600,Vento Perfume Plus,Beauty,Brio,1313.15,1018.03,231,2023-11-22
+P00112,Nova Perfume Classic,Beauty,Vento,2113.54,1347.52,469,2022-03-10
+P00190,Urbanly Yoga Mat Pro,Sports,Pyrex,299.02,222.0,465,2023-06-06
+P00685,Vento Lamp Mini,Home & Kitchen,Urbanly,697.2,483.39,383,2023-08-08
+P00891,Lumo Puzzle Max,Toys,Urbanly,3446.39,2386.49,278,2022-04-05
+P00385,Brio Biography Max,Books,Zenix,361.78,288.82,154,2023-12-29
+P00571,Urbanly Board Game Mini,Toys,Lumo,162.55,123.48,467,2023-04-29
+P00872,Brio Webcam Plus,Electronics,Pyrex,17343.78,10593.75,136,2022-01-25
+P00687,Orbit Almonds Lite,Grocery,Kiwa,46.35,28.98,373,2023-11-07
+P00869,Pyrex Smartwatch Pro,Electronics,Urbanly,41087.76,23659.51,120,2023-04-12
+P00152,Aster Jeans Plus,Fashion,Kiwa,1509.41,1251.31,203,2023-12-17
+P00273,Nova Webcam Lite,Electronics,Aster,38572.06,22924.69,228,2023-05-05
+P00528,Kiwa Smartwatch Classic,Electronics,Urbanly,2304.32,1639.11,169,2022-04-07
+P00068,Lumo Water Bottle Classic,Home & Kitchen,Aster,647.09,416.31,453,2023-07-09
+P00719,Brio Building Blocks Lite,Toys,Vento,1293.99,1010.92,280,2023-10-26
+P00191,Orbit Lipstick Max,Beauty,Brio,99.04,75.08,48,2023-08-31
+P00858,Kiwa Peanut Butter Plus,Grocery,Aster,32.15,19.57,459,2022-09-24
+P00996,Kiwa Keyboard Mini,Electronics,Pyrex,41633.6,34852.27,464,2022-07-27
+P00260,Nova Serum Plus,Beauty,Zenix,635.28,408.52,453,2022-07-01
+P00870,Orbit Workbook Pro,Books,Nova,116.73,71.75,203,2023-11-26
+P00440,Vento Lipstick Pro,Beauty,Zenix,303.46,246.4,127,2022-02-28
+P00188,Urbanly Green Tea Max,Grocery,Pyrex,40.34,25.85,305,2022-06-26
+P00906,Brio Keyboard Mini,Electronics,Zenix,585.29,375.17,415,2022-05-21
+P00631,Vento Backpack Mini,Fashion,Urbanly,393.05,330.61,28,2023-04-03
+P00003,Vento Headphones Pro,Electronics,Aster,22489.28,14493.02,395,2022-06-18
+P00149,Nova Face Wash Pro,Beauty,Urbanly,732.37,544.38,469,2023-01-29
+P00679,Vento Green Tea Classic,Grocery,Nova,32.95,21.73,473,2022-04-23
+P00629,Aster Sneakers Max,Fashion,Orbit,1589.99,1309.85,464,2022-01-13
+P00560,Brio Novel Pro,Books,Vento,108.36,81.0,95,2023-05-02
+P00274,Lumo Backpack Plus,Fashion,Nova,305.81,176.49,65,2022-07-06
+P00893,Pyrex Dumbbell Set Mini,Sports,Lumo,646.96,374.26,350,2022-05-12
+P00268,Brio Cookware Set Classic,Home & Kitchen,Lumo,851.77,643.96,366,2022-04-26
+P00950,Nova Headphones Max,Electronics,Nova,4133.82,3323.43,123,2023-09-16
+P00383,Zenix Doll House Classic,Toys,Brio,153.39,122.81,268,2023-05-31
+P00489,Urbanly Workbook Max,Books,Pyrex,795.25,500.15,442,2022-05-21
+P00992,Lumo Smartwatch Plus,Electronics,Urbanly,3374.55,1905.52,430,2022-09-16
+P00200,Kiwa Smartwatch Plus,Electronics,Kiwa,1293.07,1082.59,308,2023-07-20
+P00175,Orbit Keyboard Lite,,Lumo,2286.3,1929.53,163,2023-01-09
+P00798,Nova Sneakers Pro,Fashion,Zenix,1674.43,989.05,195,30/04/2023
+P00043,Pyrex Cricket Bat Lite,Sports,Aster,3297.42,2151.53,235,2023-09-06
+P00697,Vento Cookware Set Lite,Home & Kitchen,Kiwa,1129.02,883.77,101,2022-12-29
+P00278,Zenix Jeans Pro,Fashion,Aster,360.16,258.42,490,2022-05-17
+P00790,Vento Bedsheet Lite,Home & Kitchen,Pyrex,4447.49,2477.92,105,2023-01-31
+P00456,Brio Guide Mini,Books,Zenix,141.59,83.15,291,2023-11-08
+P00342,Kiwa Comic Pro,Books,Vento,814.97,453.87,262,2022-06-06
+P00623,Pyrex Guide Plus,Books,Nova,195.63,151.25,355,2022-05-12
+P00223,Zenix Doll House Max,Toys,Aster,149.64,95.7,54,2022-01-06
+P00563,Aster Jacket Lite,Fashion,Pyrex,329.8,235.49,385,2022-01-23
+P00092,Urbanly Perfume Pro,Beauty,Vento,101.76,62.08,100,2023-11-23
+P00979,Lumo Oats Lite,Grocery,Brio,186.08,115.92,411,2022-06-18
+P00503,Zenix Olive Oil Max,Grocery,Kiwa,77.86,50.76,419,2022-02-16
+P00454,Lumo Workbook Classic,Books,Kiwa,102.87,60.65,7,2022-10-15
+P00938,Lumo Perfume Lite,Beauty,Brio,188.99,154.88,194,2023-09-07
+P00477,Aster Green Tea Max,Grocery,Vento,599.08,372.89,150,2022-05-02
+P00331,Lumo Honey Lite,Grocery,Lumo,abc,25.17,264,2022-06-12
+P00243,Lumo Novel Pro,Books,Nova,107.34,79.31,308,2022-05-04
+P00246,Vento Biography Plus,Books,Pyrex,736.87,544.52,60,23/03/2023
+P00850,Aster Jacket Pro,Fashion,Lumo,2319.43,1514.75,35,2023-05-20
+P00699,Urbanly Air Fryer Lite,Home & Kitchen,Orbit,976.23,603.19,476,2022-06-05
+P00622,Aster Comic Plus,Books,Brio,99.02,63.57,366,2022-06-12
+P00788,Vento Football Plus,Sports,Brio,8839.11,5427.69,72,2023-04-27
+P00305,Zenix Comic Classic,Books,Zenix,706.92,545.96,125,2023-12-18
+P00405,Urbanly Jacket Mini,Fashion,Pyrex,473.35,358.41,442,2022-03-04
+P00860,Urbanly Almonds Max,Grocery,Urbanly,35.6,27.51,447,2022-07-30
+P00096,Orbit Doll House Max,Toys,Pyrex,191.78,125.08,43,2022-11-17
+P00689,Aster Air Fryer Lite,Home & Kitchen,Orbit,721.02,555.85,435,2022-02-05
+P00204,Orbit Serum Classic,Beauty,Vento,1156.92,846.27,214,2022-06-07
+P00759,Brio Power Bank Lite,Electronics,Aster,506.26,424.88,26,2023-12-02
+P00960,Zenix Jacket Max,Fashion,Lumo,420.2,342.93,446,2023-03-20
+P00885,Brio Jeans Max,Fashion,Brio,1876.71,1496.81,277,2023-10-16
+P00302,Pyrex RC Car Max,Toys,Nova,206.51,171.81,497,2023-08-06
+P00050,Lumo Face Wash Plus,Beauty,Orbit,99.0,69.31,87,2023-07-20
+P00879,Aster Water Bottle Classic,Home & Kitchen,Nova,10624.14,7751.77,276,2023-10-10
+P00115,Lumo Building Blocks Max,Toys,Zenix,334.56,185.09,58,2023-12-28
+P00502,Aster Speaker Classic,Electronics,Aster,11076.02,7458.25,414,2023-03-29
+P00918,Aster Perfume Lite,Beauty,Aster,625.06,440.86,210,2022-10-13
+P00593,Nova Biography Mini,Books,Zenix,473.95,346.64,465,2022-07-05
+P00932,Orbit Moisturizer Lite,Beauty,Kiwa,140.13,88.82,1,2022-09-02
+P00425,Kiwa Almonds Mini,Grocery,Zenix,444.59,328.43,342,09/04/2022
+P00706,Orbit Workbook Lite,Books,Pyrex,228.67,146.27,63,2023-07-09
+P00218,Aster Green Tea Classic,Grocery,Vento,296.4,223.85,21,2023-09-14
+P00663,Urbanly Cookware Set Classic,Home & Kitchen,Orbit,4272.05,2785.13,270,2023-12-11
+P00146,Aster Comic Classic,Books,Pyrex,511.92,379.07,188,2023-12-15
+P00393,Brio Puzzle Max,Toys,Zenix,229.27,141.05,422,2023-08-31
+P00517,Urbanly Novel Mini,Books,Nova,132.06,80.86,482,2023-05-17
+P00400,Lumo Board Game Pro,Toys,Nova,693.94,491.29,355,2022-11-17
+P00548,Orbit Air Fryer Plus,Home & Kitchen,Vento,11196.14,6205.48,340,2023-02-17
+P00340,Nova RC Car Pro,Toys,Nova,1920.31,1436.2,323,2023-09-14
+P00997,Zenix Air Fryer Plus,Home & Kitchen,Aster,1278.98,1010.47,190,2022-12-12
+P00261,Kiwa Almonds Lite,Grocery,Urbanly,279.39,189.4,232,2023-10-23
+P00020,Urbanly Speaker Plus,Electronics,Aster,9000.95,5769.41,248,2022-01-29
+P00525,Orbit Biography Mini,Books,Nova,227.37,134.71,267,2023-12-03
+P00530,Kiwa Cricket Bat Plus,Sports,Lumo,3208.41,2327.19,156,2023-01-12
+P00299,Orbit Peanut Butter Pro,Grocery,Nova,39.54,28.47,254,2022-04-10
+P00937,Urbanly Racket Classic,Sports,Lumo,334.32,200.76,206,2022-08-01
+P00061,Urbanly Puzzle Pro,Toys,Lumo,799.22,514.68,434,2023-12-12
+P00031,Urbanly Yoga Mat Pro,Sports,Vento,951.3,571.21,73,2022-07-07
+P00594,Lumo Cookbook Pro,Books,Lumo,117.25,87.6,140,2022-10-01
+P00964,Pyrex Cricket Bat Mini,Sports,Aster,6256.53,3975.89,26,2023-06-14
+P00882,Aster Gym Gloves Plus,Sports,Vento,1668.71,1386.83,267,2023-11-04
+P00958,Nova Novel Lite,Books,Pyrex,155.04,97.04,204,2023-04-23
+P00794,Aster Cricket Bat Lite,Sports,Nova,7551.04,6323.14,157,2022-03-09
+P00349,Zenix Doll House Plus,Toys,Orbit,164.68,110.82,309,2023-10-23
+P00036,Zenix Oats Classic,Grocery,Kiwa,29.22,24.08,9,2022-10-03
+P00430,Brio Cricket Bat Max,Sports,Aster,299.13,170.62,446,2022-06-11
+P00328,Brio Biography Max,Books,Kiwa,116.25,64.08,465,2023-03-01
+P00491,Vento Gym Gloves Pro,Sports,Aster,545.3,445.88,19,2023-03-20
+P00969,Brio Green Tea Pro,Grocery,Urbanly,155.23,92.99,19,2022-09-29
+P00561,Aster Lamp Mini,Home & Kitchen,Lumo,1708.84,1277.34,461,2022-02-04
+P00783,Brio Gym Gloves Classic,Sports,Nova,430.23,360.93,198,2022-09-21
+P00420,Nova Jeans Pro,Fashion,Urbanly,299.43,209.55,347,2023-05-03
+P00225,Nova Sneakers Pro,Fashion,Pyrex,995.3,549.48,393,2023-11-04
+P00324,Orbit Almonds Pro,Grocery,Urbanly,225.58,130.14,8,2023-09-24
+P00213,Nova Oats Plus,Grocery,Pyrex,301.22,211.06,141,2023-03-15
+P00082,Orbit Lipstick Lite,Beauty,Vento,2365.45,1509.76,76,2022-12-02
+P00744,Nova Biography Max,Books,Kiwa,211.29,130.58,331,2023-10-11
+P00934,Pyrex Green Tea Classic,Grocery,Lumo,307.79,247.83,384,2023-01-25
+P00609,Nova Keyboard Mini,Electronics,Vento,14603.53,12408.22,306,2023-08-08
+P00596,Orbit Sneakers Mini,Fashion,Lumo,1373.33,1016.86,168,2023-07-09
+P00090,Lumo Puzzle Lite,Toys,Pyrex,255.77,158.61,330,2022-03-19
+P00568,Nova Jacket Max,Fashion,Lumo,438.07,262.67,0,2023-11-06
+P00074,Kiwa Board Game Classic,Toys,Aster,962.88,762.78,192,2022-07-30
+P00264,Orbit Mixer Pro,Home & Kitchen,Urbanly,12437.56,8864.39,418,2022-12-13
+P00121,Aster Moisturizer Lite,Beauty,Urbanly,2423.57,1344.62,14,2022-01-15
+P00166,Pyrex Gym Gloves Classic,Sports,Urbanly,1215.85,936.55,150,2023-09-14
+P00834,Lumo Smartwatch Lite,Electronics,Aster,5817.01,4400.48,465,2022-11-17
+P00925,Pyrex Keyboard Pro,Electronics,Pyrex,56771.82,38670.22,160,2022-05-03
+P00961,Aster Kurta Mini,Fashion,Pyrex,1305.49,733.89,444,2023-05-06
+P00374,Zenix Oats Plus,Grocery,Aster,130.03,75.33,332,2023-01-27
+P00554,Kiwa Guide Classic,Books,Nova,627.32,403.46,194,2023-12-24
+P00942,Orbit Air Fryer Mini,Home & Kitchen,Orbit,abc,191.41,100,2022-02-07
+P00731,Brio Football Plus,Sports,Aster,6367.21,5221.21,479,2022-08-29
+P00848,Orbit Novel Mini,Books,Zenix,129.62,99.4,365,16/05/2022
+P00094,Brio Biography Plus,Books,Lumo,99.0,82.54,420,2023-08-17
+P00645,Lumo Art Kit Plus,Toys,Kiwa,1084.17,899.7,241,2022-11-07
+P00059,Kiwa Yoga Mat Max,Sports,Kiwa,7246.81,6070.22,426,2022-02-25
+P00310,Vento Cookbook Max,Books,Nova,183.54,136.2,163,2023-08-05
+P00562,Aster Yoga Mat Lite,Sports,Lumo,4334.64,3002.38,172,2023-10-26
+P00084,Orbit Puzzle Lite,Toys,Vento,1807.44,1204.54,451,2023-10-23
+P00040,Lumo Biography Classic,Books,Kiwa,291.33,211.37,261,2022-10-16
+P00813,Pyrex Backpack Plus,Fashion,Urbanly,316.93,232.55,28,2023-12-23
+P00021,Orbit Bedsheet Pro,Home & Kitchen,Brio,241.5,197.24,110,2022-07-07
+P00402,Lumo Headphones Lite,Electronics,Orbit,52730.25,43347.15,402,2022-09-06
+P00905,Nova Speaker Lite,Electronics,Lumo,1245.37,689.14,30,2023-06-07
+P00058,Brio Face Wash Classic,Beauty,Urbanly,111.91,62.49,221,2022-01-25
+P00835,Vento RC Car Mini,Toys,Aster,1781.22,1352.83,461,2022-05-11
+P00900,Aster Webcam Max,Electronics,Zenix,5502.98,4196.15,459,2023-12-12
+P00460,Nova Lipstick Classic,Beauty,Zenix,825.56,511.68,335,2022-02-09
+P00590,Urbanly Jacket Classic,Fashion,Brio,560.87,379.57,11,2022-07-08
+P00509,Pyrex T-Shirt Lite,,Brio,891.93,571.23,117,2023-10-09
+P00216,Zenix Board Game Classic,Toys,Vento,1918.98,1592.24,69,2023-05-07
+P00911,Aster Power Bank Max,Electronics,Orbit,925.13,740.95,115,2022-05-11
+P00054,Lumo Art Kit Classic,Toys,Zenix,149.0,120.12,165,2023-03-19
+P00201,Brio Moisturizer Classic,,Orbit,700.22,473.77,281,2022-09-19
+P00330,Lumo Green Tea Mini,Grocery,Lumo,39.9,31.86,410,2023-08-15
+P00480,Nova Art Kit Mini,Toys,Vento,1298.95,747.07,458,2022-01-08
+P00648,Zenix Art Kit Lite,Toys,Kiwa,1661.32,1243.69,131,2022-10-29
+P00658,Lumo Bedsheet Max,Home & Kitchen,Pyrex,-224.06,176.88,425,2023-06-26
+P00849,Urbanly Building Blocks Lite,Toys,Urbanly,149.87,105.93,481,2022-08-29
+P00786,Pyrex Board Game Max,Toys,Aster,1471.16,958.23,340,2023-02-13
+P00791,Orbit Cookware Set Classic,Home & Kitchen,Lumo,501.21,362.13,410,2022-07-22
+P00789,Pyrex Jacket Mini,Fashion,Lumo,1050.93,594.05,111,2022-12-12
+P00088,Urbanly Dumbbell Set Pro,Sports,Brio,491.95,336.17,180,2022-08-24
+P00002,Pyrex Peanut Butter Classic,Grocery,Aster,625.5,521.12,226,2022-05-30
+P00827,Nova Cookware Set Pro,Home & Kitchen,Zenix,250.0,166.85,76,2022-10-05
+P00552,Urbanly Building Blocks Classic,Toys,Urbanly,151.3,91.64,302,2023-10-04
+P00734,Vento Moisturizer Max,Beauty,Brio,1182.27,853.93,27,17/04/2023
+P00470,Kiwa Doll House Plus,Toys,Kiwa,255.68,165.84,409,2023-01-06
+P00276,Kiwa Bedsheet Max,Home & Kitchen,Vento,7838.12,5479.87,273,2023-05-20
+P00247,Vento Kurta Pro,Fashion,Nova,828.11,604.31,356,2022-05-13
+P00601,Orbit Doll House Lite,Toys,Orbit,149.09,97.73,220,2023-03-02
+P00018,Vento Water Bottle Pro,Home & Kitchen,Kiwa,13625.41,9355.61,16,2022-06-10
+P00165,Kiwa Racket Max,Sports,Lumo,3944.66,3044.34,406,2022-03-25
+P00606,Vento Football Lite,Sports,Lumo,1781.94,1244.6,237,21/10/2022
+P00718,Aster Biography Lite,Books,Brio,140.5,96.07,24,2022-11-29
+P00653,Urbanly Jacket Classic,Fashion,Lumo,792.83,632.12,447,2022-06-04
+P00595,Aster Puzzle Lite,Toys,Kiwa,869.49,482.93,166,2022-08-15
+P00364,Nova Green Tea Mini,Grocery,Pyrex,44.16,25.88,163,2022-06-01
+P00797,Vento Honey Max,Grocery,Brio,abc,24.27,462,2022-09-13
+P00317,Pyrex Dumbbell Set Max,Sports,Aster,299.03,174.66,496,2023-11-22
+P00845,Pyrex Perfume Lite,Beauty,Orbit,1121.14,659.86,489,2022-01-18
+P00029,Brio Cookware Set Lite,Home & Kitchen,Orbit,13391.48,9149.98,413,2023-07-01
+P00228,Kiwa Headphones Lite,Electronics,Brio,3258.41,1831.48,202,2023-03-08
+P00005,Vento Biography Classic,Books,Aster,165.35,136.04,4,2022-10-14
+P00452,Zenix Almonds Mini,Grocery,Lumo,529.29,442.35,477,2023-11-26
+P00771,Vento Hair Dryer Lite,Beauty,Nova,2587.89,1825.67,18,2023-04-26
+P00475,Kiwa Cookware Set Max,Home & Kitchen,Zenix,3027.69,1816.71,214,2022-09-27
+P00647,Zenix Oats Pro,Grocery,Lumo,371.06,243.45,412,2022-05-24
+P00704,Brio Dumbbell Set Max,Sports,Urbanly,303.11,232.73,299,2023-11-20
+P00391,Pyrex Kurta Plus,Fashion,Brio,681.86,397.56,4,2023-05-26
+P00208,Urbanly Green Tea Mini,Grocery,Brio,693.76,504.12,413,2023-05-17
+P00878,Aster Biography Classic,Books,Pyrex,722.36,494.98,276,2023-11-28
+P00450,Brio Almonds Mini,Grocery,Aster,145.41,120.86,465,2023-09-16
+P00242,Aster Gym Gloves Mini,Sports,Vento,847.51,619.88,121,2023-10-28
+P00424,Pyrex Hair Dryer Classic,Beauty,Brio,120.75,74.58,379,2022-06-15
+P00914,Zenix Lamp Plus,Home & Kitchen,Lumo,7033.26,4460.85,332,2022-12-16
+P00564,Pyrex Doll House Mini,Toys,Lumo,N/A,1480.67,242,2022-09-07
+P00051,Orbit Serum Classic,Beauty,Orbit,932.41,670.91,33,2023-08-26
+P00265,Pyrex Kurta Max,Fashion,Nova,337.93,217.02,245,2022-06-08
+P00086,Lumo Art Kit Mini,Toys,Zenix,213.75,130.85,458,2022-07-27
+P00251,Vento RC Car Plus,Toys,Kiwa,577.54,369.0,137,2023-07-20
+P00129,Kiwa Doll House Mini,Toys,Zenix,336.34,208.46,315,2022-05-08
+P00248,Orbit Novel Classic,Books,Kiwa,99.08,76.51,203,2023-05-22
+P00209,Orbit Jacket Mini,Fashion,Brio,994.76,728.4,459,2022-02-19
+P00566,Brio Kurta Max,Fashion,Orbit,649.75,362.93,262,2022-06-20
+P00413,Urbanly Workbook Max,Books,Lumo,152.88,90.88,145,2023-04-14
+P00335,Aster Building Blocks Lite,Toys,Kiwa,1004.84,642.17,274,2022-09-09
+P00635,Zenix RC Car Classic,Toys,Urbanly,152.18,92.67,59,2023-03-29
+P00476,Nova Puzzle Max,Toys,Zenix,1522.68,1152.69,37,2022-05-16
+P00541,Zenix Green Tea Max,Grocery,Aster,69.4,49.12,2,2023-08-24
+P00343,Urbanly Moisturizer Pro,Beauty,Aster,1988.8,1176.51,42,2023-12-10
+P00908,Vento Mixer Lite,Home & Kitchen,Nova,1062.59,857.89,74,2022-03-11
+P00099,Lumo Gym Gloves Max,Sports,Vento,433.16,277.18,300,2022-01-24
+P00377,Vento Novel Plus,Books,Kiwa,111.25,90.64,358,2023-02-19
+P00297,Nova Water Bottle Mini,Home & Kitchen,Orbit,6925.28,5162.23,476,2022-12-16
+P00070,Vento Water Bottle Pro,Home & Kitchen,Lumo,201.79,131.8,499,2022-07-25
+P00522,Urbanly Sneakers Lite,Fashion,Zenix,661.67,396.09,383,2022-05-05
+P00169,Nova Serum Classic,Beauty,Urbanly,140.81,81.9,366,2022-01-30
+P00439,Aster Football Pro,Sports,Kiwa,808.41,500.9,301,11/01/2022
+P00373,Urbanly Doll House Pro,Toys,Aster,295.1,200.5,77,11/02/2023
+P00866,Lumo Webcam Mini,Electronics,Nova,2162.51,1252.46,188,2022-08-09
+P00356,Kiwa Racket Pro,Sports,Brio,2716.48,1508.6,401,13/08/2023
+P00828,Pyrex Football Lite,Sports,Brio,389.49,311.18,437,2023-07-17
+P00655,Brio Guide Pro,Books,Nova,254.26,198.74,34,2023-12-18
+P00334,Vento Mixer Mini,Home & Kitchen,Lumo,199.32,111.14,375,2022-05-14
+P00193,Zenix Bedsheet Mini,Home & Kitchen,Vento,1184.64,929.99,271,2023-05-16
+P00401,Lumo Football Max,Sports,Lumo,1501.31,1033.48,467,2023-07-27
+P00407,Nova RC Car Classic,Toys,Brio,157.5,120.6,479,2022-01-07
+P00527,Pyrex Mixer Plus,Home & Kitchen,Lumo,264.57,159.74,240,2022-03-10
+P00419,Aster Comic Mini,Books,Aster,100.95,73.22,424,2023-02-18
+P00318,Zenix Oats Lite,Grocery,Pyrex,42.99,31.88,296,2022-04-10
+P00913,Lumo Doll House Pro,Toys,Lumo,1697.39,967.34,43,2023-12-23
+P00444,Aster Doll House Plus,Toys,Kiwa,1364.31,966.0,136,2022-11-23
+P00174,Urbanly Lipstick Plus,Beauty,Nova,1296.7,1045.14,488,2023-01-25
+P00455,Kiwa Comic Plus,Books,Aster,99.56,71.82,19,2023-09-23
+P00429,Vento Jacket Pro,Fashion,Urbanly,308.67,215.95,26,2023-09-08
+P00435,Pyrex Jeans Plus,Fashion,Zenix,3585.42,2083.91,254,04/06/2023
+P00105,Urbanly Green Tea Mini,Grocery,Lumo,31.99,22.18,35,2023-02-03
+P00250,Orbit Cookware Set Mini,Home & Kitchen,Zenix,199.0,161.94,404,2023-06-10
+P00057,Zenix Backpack Lite,Fashion,Lumo,3503.68,2933.75,469,2022-09-13
+P00457,Nova Football Max,Sports,Zenix,7135.62,4866.3,238,2022-02-07
+P00692,Kiwa Oats Mini,Grocery,Brio,100.25,71.55,60,2022-10-14
+P00117,Brio Building Blocks Lite,Toys,Zenix,158.25,115.85,90,2022-10-29
+P00806,Aster Doll House Pro,Toys,Nova,1109.82,900.74,474,2023-10-02
+P00189,Urbanly Oats Classic,Grocery,Lumo,389.07,246.11,334,2023-04-01
+P00232,Aster Hair Dryer Mini,Beauty,Zenix,99.41,67.63,148,2022-10-16
+P00481,Pyrex Football Plus,Sports,Pyrex,3880.15,2339.8,369,2023-08-26
+P00488,Orbit Football Classic,Sports,Pyrex,397.09,280.45,425,2023-04-10
+P00714,Orbit Webcam Pro,Electronics,Orbit,13459.12,7785.75,494,2022-09-02
+P00638,Brio Board Game Mini,Toys,Brio,3422.57,2388.21,90,2022-12-03
+P00280,Kiwa Almonds Classic,Grocery,Nova,39.99,23.4,356,2023-12-22
+P00287,Vento Workbook Lite,Books,Kiwa,928.36,622.11,28,2022-08-13
+P00157,Lumo T-Shirt Plus,Fashion,Urbanly,417.4,272.41,299,2022-08-29
+P00124,Urbanly Green Tea Lite,Grocery,Urbanly,667.18,438.32,88,2022-01-16
+P00333,Nova Biography Lite,Books,Urbanly,627.38,362.61,223,2022-01-12
+P00024,Pyrex Building Blocks Classic,Toys,Aster,1629.78,940.05,319,2023-11-12
+P00487,Zenix Keyboard Mini,Electronics,Kiwa,13248.92,7313.4,426,2022-01-27
+P00067,Orbit Football Lite,Sports,Kiwa,1172.15,693.09,22,2022-03-03
+P00332,Nova Peanut Butter Pro,Grocery,Orbit,38.5,30.23,431,2023-10-05
+P00269,Urbanly Building Blocks Pro,Toys,Brio,165.34,108.66,315,2022-12-08
+P00890,Urbanly Oats Classic,Grocery,Orbit,358.08,263.57,179,2023-12-03
+P00397,Lumo Football Max,Sports,Urbanly,479.05,391.82,471,2022-11-06
+P00582,Nova Football Mini,,Lumo,315.3,255.74,40,2022-06-03
+P00515,Pyrex Serum Max,Beauty,Aster,261.23,203.45,365,2022-04-21
+P00613,Pyrex Power Bank Lite,Electronics,Orbit,1027.81,702.09,123,2022-07-01
+P00473,Kiwa Doll House Lite,Toys,Vento,1778.09,1108.61,465,2023-02-22
+P00283,Lumo Jeans Lite,Fashion,Pyrex,299.01,231.15,383,25/06/2023
+P00662,Kiwa Puzzle Classic,Toys,Lumo,909.73,723.53,238,2023-04-08
+P00615,Lumo Keyboard Max,Electronics,Lumo,25462.11,14541.66,213,2022-09-24
+P00868,Brio Sneakers Lite,Fashion,Urbanly,428.55,353.91,381,2023-11-30
+P00581,Pyrex Kurta Plus,Fashion,Pyrex,1332.99,1017.88,432,2023-07-02
+P00945,Nova Cookbook Max,Books,Brio,693.72,416.22,34,2022-08-26
+P00949,Aster Moisturizer Plus,Beauty,Vento,1512.58,1200.98,256,2023-06-01
+P00380,Kiwa Building Blocks Plus,Toys,Urbanly,1501.91,901.14,170,2023-04-12
+P00981,Pyrex Mixer Classic,Home & Kitchen,Nova,2534.42,2148.05,1,2023-04-28
+P00930,Nova Football Lite,Sports,Vento,5483.28,4029.6,488,2022-06-14
+P00111,Nova Art Kit Mini,Toys,Urbanly,339.73,226.96,484,2022-02-14
+P00464,Lumo Yoga Mat Classic,Sports,Lumo,6968.65,5663.81,73,2022-01-26
+P00304,Orbit Cricket Bat Plus,Sports,Urbanly,1873.9,1414.16,259,2023-04-06
+P00831,Vento Workbook Lite,Books,Lumo,101.55,70.8,489,2022-11-12
+P00651,Zenix Art Kit Max,Toys,Pyrex,3040.66,1900.27,310,2023-08-24
+P00137,Lumo Serum Max,Beauty,Brio,478.02,286.45,101,2022-09-08
+P00624,Lumo Lamp Classic,Home & Kitchen,Kiwa,3516.58,1963.66,108,2023-08-21
+P00784,Zenix Bedsheet Plus,Home & Kitchen,Nova,937.09,527.36,210,2023-12-29
+P00510,Urbanly Hair Dryer Classic,Beauty,Lumo,99.11,58.41,379,2022-10-04
+P00194,Orbit Kurta Classic,Fashion,Urbanly,955.82,741.77,106,2023-11-06
+P00523,Urbanly Mixer Max,Home & Kitchen,Pyrex,312.79,188.05,411,2023-06-22
+P00678,Kiwa Webcam Classic,Electronics,Brio,13109.64,8672.17,212,2022-06-11
+P00670,Lumo T-Shirt Max,Fashion,Kiwa,3027.56,2010.68,228,2023-03-26
+P00179,Kiwa Board Game Plus,Toys,Lumo,991.21,562.65,414,2022-12-08
+P00416,Vento Hair Dryer Mini,Beauty,Urbanly,222.14,133.81,77,27/12/2022
+P00628,Urbanly Speaker Lite,Electronics,Brio,18295.01,11195.24,76,2022-10-12
+P00632,Nova Serum Classic,Beauty,Kiwa,141.5,87.52,367,2023-04-13
+P00308,Nova Art Kit Pro,Toys,Lumo,153.35,119.68,102,2023-02-16
+P00826,Nova Olive Oil Max,Grocery,Nova,689.27,461.69,7,2023-03-21
+P00173,Kiwa Olive Oil Pro,Grocery,Brio,436.39,251.49,45,2022-12-15
+P00178,Brio Keyboard Classic,Electronics,Urbanly,13280.18,8393.55,434,2023-12-25
+P00233,Lumo Building Blocks Mini,Toys,Nova,150.89,116.0,95,2022-09-13
+P00733,Vento Air Fryer Max,Home & Kitchen,Vento,212.35,136.76,413,2023-09-11
+P00532,Brio Lipstick Pro,Beauty,Nova,162.67,128.36,300,2023-10-23
+P00154,Lumo Green Tea Lite,Grocery,Aster,245.18,148.56,68,2022-07-22
+P00314,Lumo Speaker Plus,Electronics,Nova,547.0,333.44,482,2023-03-06
+P00359,Aster Workbook Pro,Books,Vento,127.72,99.93,252,2023-09-20
+P00004,Zenix Honey Classic,Grocery,Nova,29.18,23.95,29,2023-10-09
+P00055,Vento Oats Max,Grocery,Aster,44.87,31.64,22,2022-08-18
+P00142,Vento Doll House Max,Toys,Urbanly,225.13,146.33,366,2023-04-26
+P00131,Lumo Cookbook Classic,Books,Zenix,106.42,66.13,371,2023-09-05
+P00313,Pyrex Oats Mini,Grocery,Kiwa,29.42,22.09,132,2022-07-08
+P00128,Aster Air Fryer Max,Home & Kitchen,Urbanly,740.86,481.95,311,2023-08-23
+P00551,Aster Novel Plus,Books,Pyrex,117.47,84.63,356,2022-03-30
+P00507,Vento Hair Dryer Classic,Beauty,Kiwa,2873.24,1830.42,82,2023-01-18
+P00749,Nova Doll House Lite,Toys,Pyrex,1330.05,743.63,19,2023-07-05
+P00931,Orbit Jacket Max,Fashion,Urbanly,1175.29,680.15,432,21/02/2023
+P00907,Pyrex Dumbbell Set Lite,Sports,Pyrex,9432.18,6541.05,109,2022-04-12
+P00723,Nova Cricket Bat Pro,Sports,Urbanly,5330.16,3235.07,158,2023-06-03
+P00474,Brio Lamp Plus,Home & Kitchen,Urbanly,3485.49,2002.25,215,2023-06-02
+P00459,Pyrex Dumbbell Set Plus,Sports,Brio,10435.84,6552.27,253,2022-05-11
+P00652,Zenix Honey Plus,Grocery,Brio,29.16,20.74,224,2022-10-19
+P00726,Brio Peanut Butter Mini,Grocery,Urbanly,29.86,19.32,115,2023-03-30
+P00666,Kiwa Doll House Plus,Toys,Orbit,1084.7,646.24,395,2022-06-01
+P00688,Pyrex Guide Mini,Books,Vento,130.94,92.32,452,2022-10-01
+P00170,Aster Bedsheet Plus,,Kiwa,12066.06,9239.62,340,2023-05-03
+P00690,Kiwa Green Tea Pro,Grocery,Nova,223.52,165.49,427,2022-09-01
+P00145,Zenix T-Shirt Max,Fashion,Orbit,620.13,371.28,390,2023-03-23
+P00484,Orbit Peanut Butter Plus,Grocery,Urbanly,136.87,89.54,84,2022-05-02
+P00873,Kiwa Cookbook Classic,Books,Pyrex,903.23,716.36,332,2022-02-15
+P00060,Kiwa Yoga Mat Mini,Sports,Orbit,1941.17,1323.02,48,2023-10-03
+P00291,Brio Moisturizer Mini,Beauty,Kiwa,716.61,531.38,16,2022-09-04
+P00411,Zenix Jeans Lite,Fashion,Kiwa,678.93,408.19,379,2023-12-18
+P00089,Orbit Speaker Max,Electronics,Pyrex,6492.18,4481.33,209,2023-01-12
+P00659,Vento Speaker Pro,Electronics,Orbit,45779.74,31183.42,16,2023-06-01
+P00994,Aster Art Kit Classic,Toys,Lumo,156.87,117.26,490,2023-08-04
+P00684,Orbit Art Kit Pro,Toys,Brio,157.14,108.88,460,2022-09-21
+P00667,Urbanly Face Wash Mini,Beauty,Orbit,184.16,153.47,20,2022-05-11
+P00231,Urbanly Almonds Lite,Grocery,Nova,30.75,20.09,6,2023-12-02
+P00722,Lumo Building Blocks Plus,Toys,Pyrex,1025.28,671.74,412,2023-03-25
+P00758,Orbit Backpack Mini,Fashion,Vento,435.18,261.98,160,2022-02-19
+P00608,Urbanly Bedsheet Mini,Home & Kitchen,Lumo,4922.07,4145.73,210,2022-07-13
+P00395,Brio Comic Classic,Books,Vento,101.35,60.46,44,2022-10-05
+P00995,Nova Lamp Max,Home & Kitchen,Urbanly,199.01,138.52,171,2022-06-01
+P00017,Lumo Building Blocks Lite,Toys,Vento,1461.82,859.75,364,2023-04-14
+P00770,Brio Olive Oil Mini,Grocery,Brio,46.81,27.27,61,2023-02-09
+P00767,Zenix Art Kit Classic,Toys,Lumo,203.54,114.5,392,2023-04-05
+P00312,Lumo Perfume Plus,Beauty,Nova,1996.31,1148.03,35,2022-10-08
+P00753,Kiwa Hair Dryer Lite,Beauty,Lumo,240.87,135.48,30,2023-05-07
+P00406,Vento Backpack Classic,Fashion,Zenix,2207.61,1678.83,264,2022-05-28
+P00290,Aster T-Shirt Lite,Fashion,Brio,523.3,313.37,54,2022-03-08
+P00357,Brio Smartwatch Max,Electronics,Zenix,45580.8,37319.23,470,2023-06-25
+P00106,Kiwa Perfume Max,Beauty,Pyrex,105.36,62.97,294,2022-11-14
+P00910,Brio Football Pro,Sports,Lumo,9943.68,5597.03,164,2023-02-09
+P00602,Brio Keyboard Classic,Electronics,Pyrex,25741.23,21800.35,192,05/07/2023
+P00935,Brio Smartwatch Classic,Electronics,Pyrex,9935.09,6765.75,448,21/06/2023
+P00160,Aster Doll House Max,Toys,Aster,504.14,333.36,455,2022-12-18
+P00371,Nova Backpack Plus,Fashion,Orbit,399.82,297.67,75,2023-04-18
+P00540,Aster Art Kit Max,Toys,Kiwa,1683.29,1237.37,448,2022-07-15
+P00705,Nova Air Fryer Plus,Home & Kitchen,Aster,328.07,181.5,60,2023-06-18
+P00443,Vento Jeans Max,Fashion,Aster,372.63,305.29,439,2022-08-14
+P00203,Urbanly Air Fryer Classic,Home & Kitchen,Brio,2477.0,2102.0,356,24/10/2023
+P00300,Brio Keyboard Pro,Electronics,Pyrex,672.62,388.93,160,2022-06-23
+P00378,Kiwa Honey Classic,Grocery,Brio,75.76,52.92,87,2022-07-28
+P00580,Lumo Board Game Pro,Toys,Brio,149.01,100.95,379,2023-10-12
+P00954,Orbit Gym Gloves Classic,Sports,Lumo,5989.21,4644.57,268,2023-02-22
+P00197,Vento Jacket Plus,Fashion,Vento,4722.57,2840.54,500,2023-11-05
+P00982,Brio Lamp Classic,,Aster,199.52,149.6,44,2022-02-11
+P00859,Brio Oats Pro,Grocery,Pyrex,30.3,22.15,333,2023-11-19
+P00033,Zenix Lamp Max,,Urbanly,199.3,128.75,211,2022-11-28
+P00549,Zenix Almonds Lite,Grocery,Vento,482.26,286.59,136,2022-03-27
+P00118,Lumo Jeans Pro,Fashion,Zenix,1017.47,766.37,78,2023-03-28
+P00754,Urbanly Backpack Classic,,Aster,3163.38,2605.23,288,2023-08-12
+P00367,Kiwa Gym Gloves Classic,Sports,Kiwa,2337.58,1773.03,38,2023-05-22
+P00163,Vento Speaker Classic,Electronics,Kiwa,13475.07,8900.67,316,2023-12-04
+P00038,Nova Perfume Mini,Beauty,Nova,1490.99,1169.84,275,2023-03-10
+P00365,Urbanly Peanut Butter Mini,Grocery,Kiwa,228.19,165.06,338,2023-05-17
+P00693,Nova Cricket Bat Plus,Sports,Pyrex,747.85,584.52,233,2023-11-11
+P00482,Urbanly Cookbook Plus,Books,Pyrex,857.96,559.68,288,2023-06-15
+P00944,Vento Speaker Max,Electronics,Nova,1434.06,914.85,439,2023-03-23
+P00206,Lumo T-Shirt Plus,Fashion,Urbanly,1803.25,1188.06,170,2022-10-07
+P00500,Lumo Backpack Lite,Fashion,Pyrex,496.4,398.13,442,2023-05-16
+P00035,Vento Board Game Pro,Toys,Brio,589.92,335.19,237,2023-07-21
+P00983,Aster Mixer Pro,Home & Kitchen,Orbit,10734.86,6169.36,20,2023-09-22
+P00375,Kiwa Oats Lite,Grocery,Orbit,34.62,21.91,311,2023-05-21
+P00874,Pyrex Green Tea Classic,Grocery,Zenix,163.64,104.07,45,2023-09-05
+P00956,Lumo Sneakers Max,Fashion,Brio,1336.9,885.14,161,2023-05-14
+P00952,Zenix Mixer Max,Home & Kitchen,Nova,4081.47,2245.51,235,2023-06-26
+P00217,Vento Art Kit Pro,Toys,Lumo,606.75,336.24,97,2022-01-08
+P00736,Pyrex Webcam Lite,Electronics,Urbanly,43277.04,32656.95,33,2022-10-10
+P00399,Vento Cookbook Plus,Books,Brio,101.25,58.29,290,2023-10-06
+P00187,Zenix Puzzle Mini,Toys,Aster,168.42,122.61,496,2022-06-02
+P00355,Pyrex Headphones Plus,Electronics,Lumo,31276.39,18321.01,231,2022-06-25
+P00695,Nova Headphones Lite,Electronics,Pyrex,53927.66,43089.46,61,2023-07-18
+P00735,Lumo Puzzle Lite,Toys,Zenix,560.71,402.58,286,2023-10-28
+P00572,Kiwa Almonds Max,Grocery,Nova,472.0,304.68,478,2022-05-17
+P00472,Vento Racket Pro,Sports,Aster,304.92,227.47,309,2022-08-24
+P00836,Orbit Dumbbell Set Classic,Sports,Orbit,5885.87,4313.26,416,2022-09-13
+P00830,Zenix RC Car Pro,Toys,Urbanly,3198.86,2673.88,361,2023-05-04
+P00570,Kiwa Green Tea Classic,Grocery,Vento,29.57,23.77,191,2022-01-06
+P00990,Brio Lamp Classic,Home & Kitchen,Aster,5787.44,4188.84,367,2023-05-09
+P00676,Brio Art Kit Classic,Toys,Aster,149.01,83.98,433,2022-09-12
+P00649,Lumo Football Plus,Sports,Vento,299.16,214.79,102,2022-08-09
+P00775,Kiwa Air Fryer Pro,,Lumo,834.23,553.94,484,2022-10-26
+P00339,Urbanly Jeans Classic,Fashion,Lumo,840.36,556.8,160,2023-10-11
+P00062,Zenix Sneakers Pro,Fashion,Brio,2552.65,1871.66,221,2022-03-09
+P00136,Nova Mixer Lite,Home & Kitchen,Orbit,12424.9,8879.51,407,2022-07-29
+P00574,Orbit Yoga Mat Lite,Sports,Orbit,1661.41,1002.57,120,2023-01-13
+P00799,Zenix Peanut Butter Classic,Grocery,Aster,112.61,93.39,299,2023-08-09
+P00863,Aster Moisturizer Max,Beauty,Lumo,1755.28,1344.53,234,2023-02-05
+P00513,Zenix Olive Oil Plus,Grocery,Pyrex,132.7,81.05,135,2023-11-03
+P00524,Vento Board Game Max,Toys,Zenix,158.17,101.07,222,2022-10-29
+P00174,Urbanly Lipstick Plus,Beauty,Nova,1296.7,1045.14,488,2023-01-25
+P00239,Zenix Green Tea Pro,Grocery,Zenix,40.61,22.97,381,2022-11-26
+P00064,Orbit Face Wash Max,Beauty,Lumo,1973.85,1360.5,219,2023-09-28
+P00220,Lumo Football Max,Sports,Nova,10410.03,6891.28,57,2022-12-13
+P00803,Orbit Power Bank Lite,Electronics,Aster,14808.68,11926.55,98,10/06/2023
+P00888,Aster Cookbook Plus,Books,Lumo,135.37,99.6,470,2023-05-05
+P00403,Vento Racket Plus,Sports,Zenix,323.12,250.94,201,2022-05-09
+P00841,Kiwa Lipstick Mini,Beauty,Urbanly,1722.85,1100.36,31,2022-07-19
+P00665,Lumo Smartwatch Plus,Electronics,Kiwa,1179.82,855.74,393,2022-12-01
+P00922,Pyrex Comic Plus,Books,Nova,828.74,519.14,36,2022-09-16
+P00698,Vento Water Bottle Pro,Home & Kitchen,Vento,2838.64,1870.09,117,2023-12-12
+P00642,Vento Dumbbell Set Lite,Sports,Urbanly,3336.01,2598.27,109,2022-11-11
+P00805,Lumo Biography Pro,Books,Brio,115.39,89.43,388,2023-11-04
+P00832,Brio Air Fryer Mini,Home & Kitchen,Lumo,773.48,567.34,306,2022-05-13
+P00323,Vento Peanut Butter Lite,Grocery,Vento,69.05,47.01,145,2023-11-07
+P00861,Brio Serum Classic,,Kiwa,1371.26,1118.94,418,2022-11-07
+P00730,Vento Peanut Butter Max,Grocery,Orbit,33.97,27.74,198,2022-09-25
+P00463,Vento Football Pro,Sports,Vento,314.22,180.12,104,2022-11-30
+P00903,Nova Mixer Mini,Home & Kitchen,Nova,225.23,168.79,228,2023-11-07
+P00521,Kiwa Cricket Bat Max,Sports,Pyrex,10634.33,7490.07,439,2022-03-25
+P00066,Urbanly Keyboard Lite,Electronics,Orbit,13044.44,7667.45,260,2022-09-20
+P00795,Aster Racket Max,Sports,Pyrex,3131.51,2040.45,89,2022-10-24
+P00453,Vento Workbook Max,Books,Orbit,668.49,511.91,393,2023-06-16
+P00295,Nova T-Shirt Mini,Fashion,Lumo,894.33,619.85,444,2022-02-08
+P00007,Lumo Building Blocks Plus,Toys,Urbanly,1285.98,721.55,171,2023-02-04
+P00025,Lumo Olive Oil Mini,Grocery,Zenix,73.77,61.78,455,2023-03-30
+P00561,Aster Lamp Mini,Home & Kitchen,Lumo,1708.84,1277.34,461,2022-02-04
+P00034,Urbanly Novel Lite,Books,Kiwa,146.66,113.76,300,2022-08-31
+P00195,Orbit Backpack Lite,Fashion,Zenix,326.72,234.07,409,2022-11-18
+P00041,Vento Keyboard Pro,Electronics,Brio,750.24,432.82,357,2022-05-06
+P00738,Pyrex Olive Oil Mini,Grocery,Brio,36.68,23.81,291,2023-06-05
+P00825,Aster Board Game Max,Toys,Pyrex,2432.42,1667.8,72,2023-01-30
+P00875,Pyrex Racket Lite,Sports,Aster,1410.36,1054.36,190,2023-07-19
+P00779,Urbanly Gym Gloves Lite,Sports,Zenix,299.66,199.08,288,2022-03-01
+P00257,Brio Honey Classic,Grocery,Orbit,681.01,487.1,418,2023-03-29
+P00574,Orbit Yoga Mat Lite,Sports,Orbit,1661.41,1002.57,120,2023-01-13
+P00924,Vento Doll House Plus,Toys,Vento,464.15,334.3,101,2022-09-30
+P00421,Kiwa Yoga Mat Lite,Sports,Lumo,5433.62,4220.53,215,2022-03-07
+P00196,Orbit Jeans Classic,Fashion,Nova,299.28,172.49,131,2022-02-05
+P00322,Vento Oats Mini,Grocery,Aster,62.55,36.53,90,2023-04-15
+P00354,Lumo Backpack Max,Fashion,Aster,1187.81,943.14,101,2022-07-21
+P00904,Pyrex Yoga Mat Classic,Sports,Nova,2325.05,1684.82,59,2023-07-28
+P00275,Pyrex Oats Max,Grocery,Lumo,62.8,45.88,325,2022-12-08
+P00240,Brio Lipstick Pro,Beauty,Lumo,166.38,100.74,485,2023-05-19
+P00707,Aster RC Car Pro,Toys,Lumo,161.16,129.15,130,2022-04-26
+P00940,Aster Oats Pro,Grocery,Pyrex,173.03,117.81,228,2023-03-11
+P00555,Nova Comic Plus,Books,Lumo,104.08,64.3,96,2022-10-07
+P00591,Urbanly Workbook Pro,Books,Kiwa,437.16,315.31,155,2023-09-23
+P00757,Brio Board Game Plus,Toys,Zenix,908.35,643.35,21,2022-07-12
+P00022,Vento RC Car Pro,Toys,Zenix,149.0,100.62,293,2022-11-14
+P00713,Orbit Board Game Mini,Toys,Vento,739.61,599.91,341,2023-01-27
+P00586,Pyrex Cricket Bat Plus,,Zenix,1147.83,836.46,182,2022-02-07
+P00426,Nova Face Wash Plus,Beauty,Lumo,99.11,71.41,442,2022-03-15
+P00091,Brio Racket Mini,Sports,Vento,8871.06,6592.05,402,2022-10-11
+P00512,Orbit Bedsheet Lite,Home & Kitchen,Orbit,211.91,171.18,401,2022-11-28
+P00390,Brio Olive Oil Lite,Grocery,Zenix,680.2,492.37,359,2022-12-18
+P00772,Kiwa Puzzle Max,Toys,Nova,153.38,88.21,355,2022-03-11
+P00732,Urbanly Gym Gloves Lite,Sports,Aster,2145.27,1733.34,359,2022-09-10
+P00272,Pyrex Backpack Plus,Fashion,Brio,392.66,311.46,364,2022-03-20
+P00241,Urbanly Yoga Mat Classic,Sports,Zenix,736.08,555.66,394,2022-05-14
+P00720,Aster Dumbbell Set Max,Sports,Urbanly,5054.09,3285.81,315,2023-07-06
+P00765,Lumo Guide Mini,Books,Brio,716.4,438.05,449,2023-11-01
+P00052,Nova Lamp Mini,Home & Kitchen,Kiwa,6343.14,5165.22,373,2022-10-08
+P00557,Vento Football Classic,Sports,Nova,795.79,446.45,427,2023-08-23
+P00462,Zenix Guide Plus,Books,Vento,933.9,714.9,307,2022-08-29
+P00108,Kiwa Peanut Butter Plus,Grocery,Orbit,199.61,162.44,235,2023-04-19
+P00902,Urbanly Olive Oil Classic,Grocery,Aster,29.23,20.24,259,2022-09-07
+P00763,Kiwa Guide Plus,Books,Nova,99.0,83.77,423,2022-08-22
+P00547,Kiwa Guide Mini,Books,Zenix,954.93,620.51,344,2022-11-21
+P00465,Aster Cricket Bat Max,Sports,Aster,2915.48,2015.2,498,2022-10-29
+P00898,Zenix Lamp Lite,Home & Kitchen,Kiwa,7021.19,4577.96,349,2023-08-21
+P00857,Nova Water Bottle Pro,Home & Kitchen,Orbit,1126.38,714.6,284,2023-01-19
+P00259,Pyrex Yoga Mat Max,Sports,Nova,337.19,231.93,417,2022-06-30
+P00583,Orbit Speaker Lite,Electronics,Vento,2779.57,2206.56,372,2023-04-11
+P00049,Kiwa Cookbook Max,Books,Aster,574.49,322.31,252,2023-12-22
+P00087,Lumo Building Blocks Plus,Toys,Lumo,2304.07,1881.53,292,2022-06-10
+P00293,Brio Headphones Plus,Electronics,Brio,2352.3,1970.34,256,2022-07-19
+P00437,Lumo Serum Classic,Beauty,Zenix,541.21,387.37,26,2023-02-01
+P00132,Aster Building Blocks Plus,Toys,Aster,1502.81,1116.71,389,2022-02-10
+P00282,Orbit Jeans Pro,Fashion,Nova,808.65,533.36,40,2022-09-08
+P00138,Kiwa Olive Oil Plus,Grocery,Orbit,33.23,22.75,325,2022-07-26
+P00716,Vento Puzzle Max,Toys,Lumo,780.57,585.99,13,2022-08-10
+P00396,Kiwa Bedsheet Mini,Home & Kitchen,Urbanly,14819.32,9443.47,16,2023-04-30
+P00740,Aster Keyboard Pro,Electronics,Urbanly,21986.47,16141.48,271,2023-02-28
+P00737,Zenix Guide Mini,,Pyrex,864.2,587.01,391,2022-05-17
+P00519,Brio Power Bank Plus,Electronics,Aster,27390.37,21920.43,18,2022-11-26
+P00709,Orbit Kurta Plus,Fashion,Kiwa,302.27,245.08,340,2023-05-22
+P00392,Nova Water Bottle Plus,Home & Kitchen,Orbit,1699.85,1219.54,83,2022-11-07
+P00499,Aster Green Tea Classic,Grocery,Lumo,731.28,427.61,237,2022-11-23
+P00515,Pyrex Serum Max,Beauty,Aster,261.23,203.45,365,2022-04-21
+P00886,Kiwa T-Shirt Pro,Fashion,Zenix,4349.29,2778.04,106,2022-07-10
+P00804,Zenix Workbook Plus,Books,Nova,951.36,538.09,122,2023-12-19
+P00520,Brio Honey Lite,Grocery,Vento,539.21,425.12,279,2023-05-27
+P00436,Lumo Hair Dryer Plus,Beauty,Kiwa,896.93,499.08,28,2022-01-27
+P00010,Urbanly Honey Pro,Grocery,Aster,770.22,483.64,259,2022-12-29
+P00895,Vento Honey Classic,Grocery,Zenix,425.69,266.47,60,2023-12-16
+P00184,Brio Power Bank Classic,Electronics,Nova,37015.9,26767.95,226,2023-12-14
+P00427,Vento Football Lite,Sports,Kiwa,373.45,269.3,242,2023-05-28
+P00928,Aster Keyboard Classic,Electronics,Brio,500.06,317.67,123,2022-08-25
+P00968,Nova Smartwatch Max,Electronics,Orbit,2153.71,1309.67,409,2022-06-05
+P00977,Urbanly RC Car Pro,Toys,Lumo,3008.4,2020.98,221,2022-06-07
+P00729,Pyrex Power Bank Max,Electronics,Vento,38020.36,27198.54,290,2022-07-16
+P00056,Lumo Keyboard Max,Electronics,Aster,1777.43,980.34,99,2022-12-09
+P00959,Kiwa Board Game Lite,Toys,Lumo,320.9,268.88,125,2022-05-30
+P00597,Vento Almonds Plus,Grocery,Aster,111.94,72.3,421,2023-04-01
+P00953,Lumo Doll House Mini,Toys,Lumo,1191.2,972.78,238,2023-10-25
+P00219,Vento Building Blocks Lite,,Urbanly,3157.02,2084.0,68,2023-06-11
+P00077,Kiwa Perfume Classic,Beauty,Nova,165.52,107.91,283,2022-09-09
+P00329,Nova Speaker Mini,Electronics,Orbit,500.22,322.76,87,2023-08-09
+P00955,Pyrex Cookware Set Pro,Home & Kitchen,Kiwa,2084.34,1192.29,188,2022-11-02
+P00083,Brio Moisturizer Mini,Beauty,Orbit,99.44,81.12,107,25/03/2022
+P00556,Brio Perfume Classic,Beauty,Pyrex,115.12,72.45,250,2022-12-30
+P00244,Kiwa Smartwatch Classic,Electronics,Pyrex,12507.64,10351.95,38,2023-07-14
+P00537,Vento RC Car Mini,Toys,Urbanly,298.91,243.61,431,2022-08-08
+P00748,Kiwa RC Car Pro,Toys,Nova,169.13,123.45,293,2022-07-01
+P00921,Aster Moisturizer Classic,Beauty,Pyrex,124.26,82.32,200,2023-05-11
+P00550,Brio Water Bottle Lite,Home & Kitchen,Vento,1489.25,1001.93,325,2022-01-04
+P00508,Vento Gym Gloves Lite,Sports,Zenix,1125.65,631.29,10,2023-06-24
+P00943,Kiwa Almonds Classic,Grocery,Nova,66.36,38.34,356,2023-07-21
+P00292,Orbit Comic Pro,Books,Orbit,99.55,84.21,247,2022-02-16
+P00725,Lumo Jacket Lite,Fashion,Aster,1993.41,1415.02,203,2022-05-17
+P00498,Brio Yoga Mat Lite,Sports,Urbanly,2176.65,1825.94,459,2022-10-22
+P00404,Pyrex Peanut Butter Max,Grocery,Zenix,260.97,150.16,138,2023-10-28
+P00833,Aster Guide Lite,Books,Aster,134.72,96.94,242,2022-03-06
+P00587,Urbanly Peanut Butter Pro,Grocery,Nova,40.85,31.37,324,2023-05-21
+P00971,Aster Football Plus,Sports,Orbit,3044.7,2184.79,455,2022-12-05
+P00080,Orbit Bedsheet Classic,Home & Kitchen,Urbanly,12538.11,7341.67,451,2022-05-14
+P00495,Kiwa T-Shirt Max,Fashion,Urbanly,4340.13,3025.97,312,2022-08-02
+P00098,Nova Lamp Classic,Home & Kitchen,Zenix,3049.8,2134.68,337,2022-12-30
+P00674,Lumo Power Bank Pro,Electronics,Aster,500.02,329.07,158,2022-03-08
+P00493,Zenix Smartwatch Lite,Electronics,Orbit,51382.24,34059.37,482,2022-08-14
+P00418,Pyrex Doll House Classic,Toys,Nova,327.87,236.99,474,2023-06-04
+P00643,Vento Workbook Pro,,Brio,128.5,106.43,107,2023-08-08
+P00987,Pyrex Lamp Mini,Home & Kitchen,Brio,5165.77,3296.26,361,2023-02-15
+P00285,Nova Keyboard Lite,Electronics,Zenix,13622.07,9112.04,216,2023-11-28
+P00505,Vento Yoga Mat Classic,Sports,Zenix,324.24,256.38,46,2023-12-23
+P00277,Orbit Serum Max,Beauty,Vento,264.07,191.02,355,2022-08-13
+P00929,Orbit Perfume Mini,Beauty,Aster,784.76,629.56,77,2022-01-24
+P00467,Vento Racket Classic,Sports,Aster,1858.43,1546.18,193,2023-08-20
+P00816,Nova Board Game Plus,Toys,Orbit,892.75,722.68,31,2023-03-30
+P00818,Urbanly Moisturizer Lite,Beauty,Aster,1093.9,849.84,116,2022-06-16
+P00271,Nova Air Fryer Classic,Home & Kitchen,Brio,4841.28,3570.09,146,2022-12-23
+P00038,Nova Perfume Mini,Beauty,Nova,1490.99,1169.84,275,2023-03-10
+P00468,Nova Power Bank Classic,Electronics,Urbanly,17378.38,14537.95,490,2022-08-18
+P00307,Pyrex Serum Pro,Beauty,Aster,268.74,185.37,328,02/07/2023
+P00542,Aster Biography Mini,Books,Zenix,130.89,95.82,17,2023-10-25
+P00543,Lumo Novel Classic,Books,Brio,336.79,212.94,29,2023-08-09
+P00237,Brio Honey Classic,Grocery,Kiwa,81.09,49.99,218,2023-05-06
+P00567,Vento Cookbook Mini,Books,Nova,726.22,427.72,170,2022-02-25
+P00636,Urbanly Kurta Mini,Fashion,Kiwa,806.12,588.05,153,2023-08-06
+P00431,Orbit Cookbook Mini,Books,Orbit,99.38,69.57,204,2023-09-26
+P00986,Kiwa Backpack Plus,Fashion,Zenix,874.08,583.9,173,2023-11-12
+P00490,Urbanly Biography Pro,Books,Kiwa,451.47,346.82,167,2022-06-10
+P00207,Kiwa Lamp Pro,Home & Kitchen,Urbanly,9907.08,6569.85,496,2022-08-16
+P00134,Kiwa Webcam Classic,Electronics,Kiwa,44841.48,32842.75,195,2023-06-18
+P00037,Vento Backpack Lite,Fashion,Brio,369.25,266.03,228,2022-03-27
+P00319,Kiwa Power Bank Classic,Electronics,Vento,1121.73,877.55,307,2023-01-22
+P00014,Kiwa Cricket Bat Max,Sports,Urbanly,1910.8,1134.95,217,2023-02-26
+P00368,Kiwa Power Bank Max,Electronics,Kiwa,1070.75,745.56,174,2022-08-02
+P00892,Urbanly Sneakers Max,Fashion,Aster,368.46,229.33,240,2022-02-05
+P00967,Kiwa Mixer Mini,Home & Kitchen,Lumo,241.57,152.85,112,2022-02-12
+P00661,Urbanly Kurta Lite,Fashion,Vento,4645.82,3734.73,44,2023-08-11
+P00236,Kiwa Smartwatch Max,Electronics,Zenix,1722.11,1265.65,46,2022-02-22
+P00153,Nova Workbook Pro,Books,Urbanly,99.0,56.52,356,2023-03-04
+P00746,Urbanly Smartwatch Pro,Electronics,Vento,19433.28,10761.64,167,2023-01-29
+P00045,Pyrex Bedsheet Mini,Home & Kitchen,Urbanly,1242.89,977.15,332,2023-10-29
+P00372,Kiwa T-Shirt Max,Fashion,Nova,2243.04,1413.18,243,2023-11-09
+P00812,Urbanly Face Wash Classic,Beauty,Zenix,1469.74,1133.1,174,2023-09-25
+P00254,Aster Cricket Bat Pro,Sports,Vento,3262.34,2052.7,68,2023-02-23
+P00518,Lumo Lipstick Max,Beauty,Vento,100.71,77.24,290,2022-08-27
+P00110,Nova Oats Lite,Grocery,Nova,206.62,169.43,375,2023-03-19
+P00079,Kiwa Jacket Max,Fashion,Kiwa,481.14,317.98,190,2023-11-08
+P00796,Vento Cookbook Lite,Books,Nova,99.94,67.42,272,2023-09-26
+P00703,Kiwa Board Game Lite,Toys,Lumo,2013.19,1343.4,99,2022-09-12
+P00073,Zenix Board Game Lite,Toys,Zenix,2402.43,1781.71,354,2022-08-24
+P00588,Aster Oats Classic,Grocery,Orbit,577.52,359.93,422,2023-06-21
+P00095,Vento Smartwatch Max,Electronics,Kiwa,6756.82,4176.24,383,2022-08-03
+P00227,Pyrex Guide Max,Books,Nova,100.16,59.29,382,2023-03-21
+P00889,Zenix Power Bank Plus,Electronics,Aster,19135.95,10702.97,358,2023-04-30
+P00660,Pyrex Cricket Bat Mini,Sports,Aster,6071.06,4494.48,376,2022-03-19
+P00270,Urbanly T-Shirt Mini,Fashion,Nova,519.23,313.31,271,2022-12-09
+P00234,Brio Guide Lite,Books,Lumo,504.66,307.6,361,2022-04-16
+P00296,Pyrex Novel Classic,Books,Urbanly,102.77,85.9,118,09/08/2022
+P00781,Lumo RC Car Classic,Toys,Orbit,2907.59,1936.54,466,2022-09-01
+P00410,Nova Cookbook Mini,Books,Brio,158.59,126.32,348,2023-03-26
+P00382,Zenix Water Bottle Plus,Home & Kitchen,Pyrex,4836.56,3506.25,250,2022-09-11
+P00545,Zenix Kurta Classic,Fashion,Nova,299.26,227.94,90,2022-05-15
+P00760,Vento Green Tea Mini,Grocery,Aster,339.58,256.16,22,2022-08-08
+P00915,Orbit Biography Plus,Books,Pyrex,625.46,439.97,197,2023-12-06
+P00768,Kiwa Mixer Classic,Home & Kitchen,Urbanly,4511.8,2637.52,461,2023-05-16
+P00369,Brio Gym Gloves Max,Sports,Nova,5445.36,4379.93,54,2022-05-14
+P00894,Pyrex Headphones Mini,Electronics,Nova,49219.35,33909.87,356,2023-08-02
+P00238,Zenix Speaker Pro,Electronics,Brio,N/A,5527.26,482,2022-12-26
+P00993,Pyrex Oats Classic,Grocery,Lumo,34.01,26.7,441,2022-11-28
+P00148,Nova Speaker Mini,Electronics,Pyrex,20688.14,17239.0,75,2022-09-18
+P00506,Vento Yoga Mat Classic,Sports,Zenix,9181.47,6478.4,185,2023-07-03
+P00881,Orbit Headphones Plus,Electronics,Vento,8845.38,6628.65,84,2022-08-21
+P00253,Zenix Air Fryer Lite,Home & Kitchen,Kiwa,491.74,349.32,0,2023-10-27
+P00075,Zenix Olive Oil Pro,Grocery,Urbanly,33.82,22.23,284,28/04/2022
+P00948,Pyrex Water Bottle Plus,Home & Kitchen,Nova,2452.21,1461.06,477,2022-07-11
+P00947,Kiwa Water Bottle Classic,Home & Kitchen,Urbanly,394.16,224.76,51,2022-10-03
+P00855,Lumo Doll House Pro,Toys,Zenix,149.04,90.92,18,2022-08-02
+P00379,Orbit Cricket Bat Classic,Sports,Zenix,3321.98,1921.01,257,2023-12-19
+P00534,Kiwa Cookware Set Pro,Home & Kitchen,Orbit,199.0,118.2,84,2023-05-02
+P00078,Nova Lamp Pro,Home & Kitchen,Zenix,310.42,248.16,70,2023-01-24
+P00205,Lumo Football Pro,Sports,Orbit,11736.93,7326.77,138,2022-05-08
+P00777,Brio Lipstick Lite,Beauty,Nova,730.83,521.91,162,2022-02-28
+P00366,Pyrex Cookbook Pro,Books,Brio,129.02,100.62,364,2022-03-26
+P00619,Pyrex Cookware Set Plus,Home & Kitchen,Urbanly,-11462.34,7439.15,355,2022-03-17
+P00965,Pyrex Sneakers Mini,Fashion,Zenix,3541.34,2655.64,280,2023-08-03
+P00917,Brio Jacket Plus,Fashion,Orbit,373.87,263.23,160,2022-11-28
+P00883,Aster Honey Max,Grocery,Urbanly,37.11,22.92,329,2023-04-10
+P00469,Urbanly Peanut Butter Pro,Grocery,Orbit,149.71,103.55,268,2023-06-17
+P00808,Brio Webcam Max,Electronics,Aster,20499.16,13530.23,262,2023-03-11
+P00573,Brio Honey Classic,Grocery,Lumo,385.48,281.05,273,2022-03-15
+P00559,Vento Comic Classic,Books,Brio,107.03,61.78,395,2022-08-04
+P00101,Lumo Almonds Mini,Grocery,Lumo,35.57,21.57,55,2022-12-03
+P00479,Aster Sneakers Max,Fashion,Pyrex,2194.31,1694.47,223,2022-10-24
+P00252,Zenix Kurta Lite,Fashion,Brio,322.55,181.19,75,2022-10-12
+P00612,Kiwa Cookware Set Max,Home & Kitchen,Kiwa,1618.81,1047.07,150,08/03/2022
+P00755,Kiwa Olive Oil Plus,Grocery,Nova,363.36,248.67,101,2022-10-27
+P00634,Zenix Cookware Set Lite,Home & Kitchen,Kiwa,2311.0,1677.1,297,2023-05-04
+P00810,Pyrex Guide Pro,Books,Aster,99.52,80.46,458,2022-04-27
+P00026,Nova Guide Pro,Books,Orbit,341.53,252.4,395,2023-12-26
+P00353,Kiwa Peanut Butter Lite,Grocery,Urbanly,46.59,33.47,366,2023-09-15
+P00809,Nova Olive Oil Classic,Grocery,Brio,301.79,216.0,250,2022-10-16
+P00675,Brio Green Tea Classic,Grocery,Urbanly,681.6,507.88,414,2023-02-04
+P00485,Pyrex Cookbook Lite,Books,Brio,117.48,97.72,132,2023-09-13
+P00156,Lumo Hair Dryer Classic,Beauty,Orbit,149.61,87.19,325,2022-06-20
+P00598,Pyrex Cookware Set Mini,Home & Kitchen,Nova,1658.05,1246.68,130,2023-02-17
+P00621,Orbit RC Car Mini,Toys,Zenix,1296.24,1008.99,75,2023-06-19

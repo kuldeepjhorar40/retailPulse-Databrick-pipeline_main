@@ -1,0 +1,7 @@
+table,bronze_rows,silver_rows,rejected_rows,reject_rate_pct,reconciled
+customers,1236,1200,36,2.91,True
+products,1020,987,33,3.24,True
+orders,5100,4787,313,6.14,True
+payments,5405,5040,365,6.75,True
+deliveries,4491,4186,305,6.79,True
+website_events,12240,11916,324,2.65,True
